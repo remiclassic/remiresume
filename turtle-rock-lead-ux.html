@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lead UX Designer for Turtle Rock Studios · Rémi Couture</title>
+<meta name="description" content="Rémi Couture's application for the Lead UX Designer role at Turtle Rock Studios: proof mapped to the posting, a 22-page UX showcase, and a résumé.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.ico?v=sloth1" sizes="any">
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=sloth1">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=sloth1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="contact-reveal.css?v=1">
+<script src="contact-reveal.js?v=1" defer></script>
+<script src="analytics.js?v=20260924-dismiss" defer></script>
+<style>
+:root{
+  --paper:#f7f6f0;--ink:#252b23;--muted:#5d6358;--green:#45633e;--sage:#e5eadb;--line:#d9ddcf;
+  --card:#ffffff;--dark:#1d231c;--dark-ink:#eef1e8;--accent:#c8d9b4;
+  --font:'DM Sans',Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 var(--font);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,video{max-width:100%;display:block}
+p{margin:0 0 14px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.skip-link{position:absolute;left:-999px}.skip-link:focus{left:16px;top:16px;background:var(--ink);color:var(--paper);padding:8px 12px;border-radius:8px;z-index:9}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
+
+/* nav */
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0}
+.wordmark{font-weight:700;text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
+.wordmark span{color:var(--green);margin-left:4px}
+.nav-links{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+.nav-links a,.nav-links button{text-decoration:none;color:var(--muted);background:none;border:0;font:inherit;cursor:pointer;padding:0}
+.nav-links a:hover,.nav-links button:hover{color:var(--ink)}
+
+/* hero */
+.hero{padding:48px 0 60px}
+.hero-grid{display:grid;grid-template-columns:1.5fr .72fr;gap:48px;align-items:start}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin:0 0 18px}
+h1{font-size:clamp(38px,5.6vw,66px);line-height:1.04;letter-spacing:-.035em;margin:0 0 22px;font-weight:700;max-width:15ch;text-wrap:balance}
+h1 em{font-style:normal;color:var(--green)}
+.lede{font-size:clamp(18px,2vw,21px);color:var(--muted);max-width:60ch;margin:0 0 30px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid var(--ink);background:none;color:inherit;font-family:inherit;cursor:pointer;line-height:1.3}
+.btn-primary{background:var(--ink);color:var(--paper)}
+.btn:hover{transform:translateY(-1px)}
+.me{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px}
+.me-top{display:flex;gap:14px;align-items:center;margin-bottom:16px}
+.me img{width:76px;height:76px;border-radius:50%;object-fit:cover;flex:none}
+.me b{display:block;font-size:19px;letter-spacing:-.01em;line-height:1.25}
+.me span{font-size:14px;color:var(--muted);line-height:1.4;display:block}
+.me blockquote{margin:0;font-size:16px;line-height:1.55;border-left:3px solid var(--green);padding-left:14px}
+.me cite{display:block;font-style:normal;font-size:13.5px;color:var(--muted);margin-top:8px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:48px}
+.fact{background:var(--paper);padding:20px}
+.fact b{display:block;font-size:25px;letter-spacing:-.02em;line-height:1.15}
+.fact span{font-size:14px;color:var(--muted);line-height:1.45;display:block;margin-top:4px}
+
+/* dark band */
+.dark{background:var(--dark);color:var(--dark-ink);padding:68px 0;border-radius:28px;margin:0 12px}
+.dark h2{color:#fff;max-width:20ch}
+.dark .eyebrow{color:var(--accent)}
+.dark .intro{color:#c3c9bb;max-width:68ch;font-size:18px}
+.leads{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.lead{border:1px solid #3a4337;border-radius:18px;padding:24px}
+.lead b{display:block;color:#fff;font-size:19px;margin-bottom:8px;line-height:1.3}
+.lead p{color:#c3c9bb;font-size:15.5px;margin:0}
+.bridge{margin-top:18px;border:1px dashed #56634f;border-radius:18px;padding:22px 26px;color:#dfe4d7}
+.bridge b{color:#fff}
+
+/* sections */
+section.block{padding:84px 0 8px}
+h2{font-size:clamp(29px,3.9vw,43px);line-height:1.08;letter-spacing:-.03em;margin:0 0 18px;max-width:23ch;text-wrap:balance}
+.num{font-size:14px;font-weight:700;color:var(--green);letter-spacing:.08em;margin:0 0 10px}
+.intro{font-size:18px;color:var(--muted);max-width:68ch;margin:0 0 26px}
+
+/* keyword chips */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 38px;padding:0;list-style:none}
+.chips a{display:inline-block;font-size:14px;font-weight:600;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 13px;color:var(--ink)}
+.chips a::before{content:"✓ ";color:var(--green)}
+.chips a:hover{border-color:var(--green);background:var(--sage)}
+
+/* point-by-point rows */
+.map{border:1px solid var(--line);border-radius:20px;background:var(--card);overflow:hidden}
+.map-head{background:var(--sage);color:var(--green);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:13px 24px;display:grid;grid-template-columns:300px 1fr;gap:32px}
+.row{display:grid;grid-template-columns:300px 1fr;gap:32px;padding:26px 24px;border-top:1px solid var(--line);scroll-margin-top:16px}
+.row:target{background:#fbfcf7;box-shadow:inset 4px 0 0 var(--green)}
+.ask b{display:block;font-size:19px;letter-spacing:-.01em;line-height:1.3;margin-bottom:6px}
+.ask span{font-size:14.5px;color:var(--muted);line-height:1.5;display:block}
+.ask i{font-style:normal;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--green);display:block;margin-bottom:6px}
+.ans p{font-size:16px;margin:0 0 10px}
+.ans p:last-child{margin-bottom:0}
+.ans .see{font-size:14.5px;display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px}
+.ans .see a,.ans p > a{color:var(--green);font-weight:600;text-decoration:none}
+.ans .see a:hover,.ans p > a:hover{text-decoration:underline}
+.ans q{font-style:italic}
+.ans .said{font-size:15px;color:var(--muted);border-left:3px solid var(--line);padding-left:12px;margin-top:12px}
+.map + .map{margin-top:26px}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+.gallery figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;grid-column:span 4}
+.gallery figure.w6{grid-column:span 6}
+.gallery img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#e9ebe2}
+.gallery img.contain{object-fit:contain;background:#16181a}
+.gallery figcaption{font-size:13.5px;color:var(--muted);padding:10px 13px;line-height:1.45}
+.gallery figcaption b{color:var(--ink)}
+.gallery a{display:block}
+
+/* showcase viewer */
+.deck{background:var(--dark);border-radius:22px;padding:18px;margin-top:8px}
+.deck-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:12px;scrollbar-width:thin;scrollbar-color:#56634f transparent}
+.deck-track figure{margin:0;flex:0 0 100%;scroll-snap-align:center}
+.deck-track img{width:100%;height:auto;aspect-ratio:16/9;border-radius:12px;background:#2a3128}
+.deck-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:14px;color:#c3c9bb;font-size:14.5px}
+.deck-nav{display:flex;align-items:center;gap:10px}
+.deck-nav button{width:44px;height:44px;border-radius:50%;border:1.5px solid #56634f;background:none;color:#fff;font:600 18px var(--font);cursor:pointer}
+.deck-nav button:hover{background:#2c3429}
+.deck-nav button:disabled{opacity:.35;cursor:default}
+.deck-count{min-width:5.5em;text-align:center;font-variant-numeric:tabular-nums;color:#fff;font-weight:600}
+.deck-title{flex:1;min-width:200px}
+.deck .btn{border-color:#dfe4d7;color:#fff}
+.deck .btn-primary{background:var(--accent);border-color:var(--accent);color:var(--dark)}
+.deck :focus-visible{outline-color:var(--accent)}
+.deck-extra{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;margin-top:30px}
+.deck-extra video{width:100%;border-radius:16px;background:#0b0e0a;aspect-ratio:16/9}
+.lessons{margin:0;padding-left:22px;font-size:16px}
+.lessons li{margin:5px 0}
+
+/* resume */
+.cv-sec{padding:84px 0 8px}
+.cv-headrow{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+.cv-headrow h2{margin:0}
+.cv{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:44px 48px;font-size:15.5px;line-height:1.55}
+.cv-top{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:18px;margin-bottom:18px}
+.cv-name{font-size:34px;font-weight:700;letter-spacing:-.03em;line-height:1.1;margin:0}
+.cv-name small{display:block;font-size:13px;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:4px}
+.cv-title{font-size:20px;font-weight:700;color:var(--green);margin:8px 0 0;letter-spacing:-.01em}
+.cv-contact{font-size:14px;color:var(--muted);text-align:right;line-height:1.6;margin:0}
+.cv-contact a{text-decoration:none;color:var(--ink);font-weight:500}
+.cv-contact button{font:inherit;color:var(--ink);font-weight:500;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline}
+.cv-sum{font-size:16.5px;margin:0 0 6px;max-width:none}
+.cv h3{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin:26px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.cv-ach{display:grid;grid-template-columns:1fr 1fr;gap:14px 28px;margin:0;padding:0;list-style:none}
+.cv-ach li{border-left:3px solid var(--green);padding-left:14px;break-inside:avoid}
+.cv-ach b{display:block;font-size:16px;line-height:1.3}
+.cv-ach em{font-style:normal;font-size:13px;color:var(--muted);display:block;margin:1px 0 5px}
+.cv-ach p{margin:0 0 3px;font-size:14.5px;line-height:1.5}
+.cv-ach p i{font-style:normal;font-weight:700;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--green);margin-right:5px}
+.cv-stats{display:flex;flex-wrap:wrap;gap:6px 22px;margin:16px 0 0;padding:12px 16px;background:var(--sage);border-radius:12px;font-size:14.5px;list-style:none}
+.cv-stats b{font-weight:700}
+.cv-job{margin:0 0 16px;break-inside:avoid}
+.cv-job-h{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:baseline}
+.cv-job-h b{font-size:16.5px}
+.cv-job-h b span{font-weight:500;color:var(--muted)}
+.cv-job-h time{font-size:13.5px;color:var(--muted);white-space:nowrap}
+.cv-job .ctx{font-size:13.5px;color:var(--muted);margin:0 0 5px}
+.cv-job ul{margin:0;padding-left:18px}
+.cv-job li{margin:3px 0;font-size:15px}
+.cv-early{margin:0;padding:0;list-style:none}
+.cv-early li{display:grid;grid-template-columns:118px 1fr;gap:14px;padding:5px 0;font-size:14.5px;break-inside:avoid}
+.cv-early time{color:var(--muted);font-size:13.5px}
+.cv-skills{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;margin:0;font-size:14.5px}
+.cv-skills dt{font-weight:700}
+.cv-skills dd{margin:0}
+.cv-two{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.cv-quote{font-size:14.5px;margin:0 0 8px}
+.cv-quote cite{font-style:normal;color:var(--muted)}
+.cv-note{font-size:14px;color:var(--muted);margin-top:14px}
+.cv-note a{color:var(--green);font-weight:600}
+
+/* close */
+.close{margin:84px 12px 24px;background:var(--sage);border-radius:28px;padding:64px 0}
+.close h2{max-width:22ch}
+.logistics{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:8px 0 34px}
+.log{border-top:2px solid var(--ink);padding-top:14px}
+.log b{display:block;font-size:18px;margin-bottom:4px}
+.log span{color:var(--muted);font-size:15px}
+footer{padding:28px 0 48px;color:var(--muted);font-size:14px}
+
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+  .leads{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr 1fr}
+  .row,.map-head{grid-template-columns:1fr;gap:12px}
+  .map-head span + span{display:none}
+  .gallery figure,.gallery figure.w6{grid-column:span 6}
+  .deck-extra{grid-template-columns:1fr}
+  .cv{padding:30px 26px}
+  .cv-ach,.cv-two{grid-template-columns:1fr}
+  .cv-contact{text-align:left}
+}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  .hero{padding:28px 0 44px}
+  .dark,.close{margin-left:0;margin-right:0;border-radius:0}
+  .nav{flex-wrap:wrap;gap:8px 16px;padding:16px 0}
+  .nav-links{gap:6px 14px;font-size:14px}
+  .gallery figure,.gallery figure.w6{grid-column:1/-1}
+  .logistics{grid-template-columns:1fr}
+  .row{padding:22px 16px}
+  .map-head{padding:12px 16px}
+  .deck{padding:10px;border-radius:16px}
+  .deck-title{display:none}
+  .cv{padding:24px 18px;border-radius:16px}
+  .cv-name{font-size:28px}
+  .cv-early li{grid-template-columns:1fr;gap:0}
+  .cv-skills{grid-template-columns:1fr;gap:0}
+  .cv-skills dd{margin-bottom:8px}
+  section.block,.cv-sec{padding-top:60px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+
+/* Printing this page prints the résumé only. The PDF download is made from this layout. */
+@page{size:Letter;margin:10mm 12mm 9mm}
+@media print{
+  body > *:not(#resume){display:none !important}
+  html,body{background:#fff}
+  body{font-size:9pt;line-height:1.38;color:#1c211a}
+  .cv-sec{padding:0}
+  .cv-sec > .wrap{max-width:none;padding:0}
+  .cv-headrow,.no-print{display:none !important}
+  .cv{border:0;border-radius:0;padding:0;font-size:9pt;line-height:1.38}
+  .cv-top{padding-bottom:6pt;margin-bottom:7pt;border-bottom-width:1.2pt;flex-wrap:nowrap;align-items:flex-end}
+  .cv-name{font-size:22pt}
+  .cv-name small{font-size:8pt;margin-top:2pt}
+  .cv-title{font-size:12pt;margin-top:3pt}
+  .cv-contact{font-size:8.4pt;text-align:right;line-height:1.5;white-space:nowrap}
+  .cv-sum{font-size:9.3pt;margin-bottom:0}
+  .cv h3{font-size:7.8pt;margin:8pt 0 5pt;padding-bottom:2.5pt;break-after:avoid}
+  .cv-ach{grid-template-columns:1fr 1fr;gap:6pt 16pt}
+  .cv-ach li{border-left-width:1.6pt;padding-left:8pt}
+  .cv-ach b{font-size:9.3pt}
+  .cv-ach em{font-size:7.8pt;margin-bottom:1.5pt}
+  .cv-ach p{font-size:8.2pt;line-height:1.33;margin-bottom:1pt}
+  .cv-ach p i{font-size:6.6pt}
+  .cv-stats{font-size:8.3pt;margin-top:6pt;padding:4pt 9pt;border-radius:5pt;gap:2pt 14pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .cv-job{margin-bottom:6pt}
+  .cv-job-h b{font-size:9.5pt}
+  .cv-job-h time,.cv-job .ctx{font-size:8pt}
+  .cv-job .ctx{margin-bottom:1.5pt}
+  .cv-job li{font-size:8.6pt;margin:1pt 0}
+  .cv-job ul{padding-left:12pt}
+  .cv-early li{font-size:8.5pt;padding:1.3pt 0;grid-template-columns:62pt 1fr;gap:8pt}
+  .cv-early time{font-size:8pt}
+  .cv-skills{font-size:8.5pt;grid-template-columns:96pt 1fr;gap:2.5pt 8pt}
+  .cv-two{grid-template-columns:1fr}
+  .cv-quote{font-size:8.5pt;margin-bottom:2pt;display:inline}
+  .cv-quote + .cv-quote::before{content:" · "}
+  a{text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to the proof</a>
+<div class="wrap">
+  <nav class="nav" aria-label="Primary navigation">
+    <a class="wordmark" href="index.html">remi couture<span aria-hidden="true">✳</span></a>
+    <div class="nav-links">
+      <a href="#proof">Your posting</a>
+      <a href="#work">Work</a>
+      <a href="#showcase">UX showcase</a>
+      <a href="#resume">Résumé</a>
+      <a href="portfolio.html">Portfolio</a>
+      <button type="button" data-reveal-email aria-label="Reveal email address">Reveal email ↗</button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">For Turtle Rock Studios · Lead UX Designer · PC and console</p>
+        <h1>I lead the UX. <em>Then I open Unreal and prove it.</em></h1>
+        <p class="lede">You're hiring a hands-on Lead UX Designer for your next PC and console game. I've designed game interfaces for twenty years, led designers as a Lead and as a UX Director, and worked on the HUDs, menus and front ends of Squad, MechWarrior 5: Mercenaries and Dauntless. I still build in UMG myself. Below is your posting, line by line, with the work that answers it.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#proof">Your posting, answered ↓</a>
+          <a class="btn" href="#showcase">UX showcase · 22 pages ↓</a>
+          <a class="btn" href="turtle-rock-assets/remi-couture-lead-ux-designer-resume.pdf" download>Résumé · PDF ↓</a>
+        </div>
+      </div>
+      <aside class="me" aria-label="About Rémi Couture">
+        <div class="me-top">
+          <img src="remi-photo.jpg" alt="Rémi Couture" width="400" height="400">
+          <div><b>Rémi Couture</b><span>Game UX/UI designer<br>Greater Montréal · Eastern Time</span></div>
+        </div>
+        <blockquote>“UI, UX, illustration and implementation Remi was a one stop shop to get stuff done. Strong recommend, would hire again.”<cite>Keith Kawahata · hired and managed Rémi at AppLovin</cite></blockquote>
+      </aside>
+    </div>
+    <div class="facts" role="list">
+      <div class="fact" role="listitem"><b>20 years</b><span>of game UX and UI, with 40+ shipped games and apps</span></div>
+      <div class="fact" role="listitem"><b>Lead and Director</b><span>Lead UX/UI at Frima, UX Director across 9 studios at AppLovin</span></div>
+      <div class="fact" role="listitem"><b>Unreal since UE4</b><span>MechWarrior 5, Dauntless, Squad, and my own UE5 plugin on Fab</span></div>
+      <div class="fact" role="listitem"><b>Remote, Eastern Time</b><span>Canadian, in Greater Montréal, on distributed teams since 2020</span></div>
+    </div>
+  </header>
+</div>
+
+<section class="dark" aria-labelledby="why-title">
+  <div class="wrap">
+    <p class="eyebrow">Why this role</p>
+    <h2 id="why-title">Co-op shooters are a shared-screen problem. That's the kind I like.</h2>
+    <p class="intro">Left 4 Dead, Evolve and Back 4 Blood all ask the interface to do the same hard thing: tell a whole team what is happening, at the same moment, without pulling anyone's eyes off the fight. Who is ready, who needs help, what the objective is, what to do next. A lot of my work has lived on the screens around that moment: getting a team equipped, ready and into a match.</p>
+    <div class="leads">
+      <div class="lead"><b>Team and co-op front ends</b><p>Three years on Squad at Offworld: the main menu, faction customization and the team's component library. Hunt matchmaking for co-op hunts on Dauntless. Party lobby, mode select and match-found flows for a Valorant front-end exploration.</p></div>
+      <div class="lead"><b>A lead who has sat in the director's seat</b><p>Lead UX/UI Designer at Frima. UX Director across nine studios at AppLovin. Art director at Sprung Studios. I know what a UI/UX Director needs from a lead because I have been the one asking for it: options with trade-offs, early, and no surprises in the build.</p></div>
+      <div class="lead"><b>Hands in the engine</b><p>In Unreal since UE4 on MechWarrior 5 and Dauntless, then three years on Squad. In UE5 I wrote and shipped Focusrail, a C++ plugin for UMG that is live on Fab, and I'm building an in-engine storefront in CommonUI and UMG.</p></div>
+    </div>
+    <div class="bridge"><b>What that gives you:</b> a lead who can work through the UX vision with your UI/UX Director, put a working prototype in front of the team instead of a slide, and bring the other designers along while doing it.</div>
+  </div>
+</section>
+
+<main id="main">
+<div class="wrap">
+
+  <section class="block" id="proof" aria-labelledby="proof-title">
+    <p class="num">YOUR POSTING · MY PROOF</p>
+    <h2 id="proof-title">Every line of the role, answered with work.</h2>
+    <p class="intro">Your terms on the left, what I have actually done on the right. Each keyword below jumps to the evidence for it.</p>
+    <ul class="chips" aria-label="Keywords from the posting, linked to evidence">
+      <li><a href="#r-system">HUDs</a></li>
+      <li><a href="#r-system">Menus</a></li>
+      <li><a href="#r-system">Gameplay flows</a></li>
+      <li><a href="#q-input">Controller navigation</a></li>
+      <li><a href="#q-input">Mouse and keyboard</a></li>
+      <li><a href="#q-input">PC and console</a></li>
+      <li><a href="#r-proto">Wireframes</a></li>
+      <li><a href="#r-proto">User flows</a></li>
+      <li><a href="#r-proto">Interactive prototypes</a></li>
+      <li><a href="#r-system">Design system</a></li>
+      <li><a href="#r-engine">Unreal Engine</a></li>
+      <li><a href="#r-engine">UMG</a></li>
+      <li><a href="#r-engine">Blueprints</a></li>
+      <li><a href="#q-ue5">Common UI</a></li>
+      <li><a href="#q-years">Shooters</a></li>
+      <li><a href="#r-access">Accessibility</a></li>
+      <li><a href="#r-access">Usability and readability</a></li>
+      <li><a href="#r-access">Competitive analysis</a></li>
+      <li><a href="#q-craft">Information architecture</a></li>
+      <li><a href="#q-craft">Visual hierarchy</a></li>
+      <li><a href="#r-lead">Mentoring</a></li>
+      <li><a href="#r-vision">UX vision</a></li>
+      <li><a href="#q-tools">Figma</a></li>
+      <li><a href="#q-tools">Adobe Creative Suite</a></li>
+    </ul>
+
+    <div class="map" role="table" aria-label="Responsibilities mapped to evidence">
+      <div class="map-head" role="row"><span role="columnheader">Responsibilities</span><span role="columnheader">What I've done</span></div>
+
+      <div class="row" id="r-vision" role="row">
+        <div class="ask" role="cell"><i>01</i><b>UX vision and direction</b><span>Carry the vision set with the UI/UX Director and keep the experience coherent across features.</span></div>
+        <div class="ans" role="cell">
+          <p>At AppLovin I was the UX Director. I set up the UX review process and the design standards that kept nine studios' games consistent and on-IP, across Unity and Unreal. At Hothead Games I co-defined the studio's UX vision, and at Piranha Games I wrote the UX Style Guide the MechWarrior front end was built on.</p>
+          <p>Having held the director's seat, I know how to carry someone else's vision without bending it: write it down, turn it into states and components, and review every feature against it.</p>
+          <p class="see"><a href="portfolio-showcase.html#mechwarrior/1">MechWarrior 5 screens ↗</a><a href="#resume">Résumé ↓</a></p>
+        </div>
+      </div>
+
+      <div class="row" id="r-engine" role="row">
+        <div class="ask" role="cell"><i>02</i><b>In-engine implementation</b><span>Functional, interactive prototypes in Unreal Engine with UMG and Blueprints, to validate interactions and iterate quickly.</span></div>
+        <div class="ans" role="cell">
+          <p>I work in the Widget Blueprint myself. Layout, styling and widget animation stay in Blueprint, where they can be iterated quickly. Behaviour that ticks or is shared moves to C++ or a base class. Input goes through CommonUI so mouse, keyboard and gamepad behave the same way.</p>
+          <p>In studio productions I have been the designer inside the engine since UE4: MechWarrior 5 with the UI engineers at Piranha, Dauntless at Phoenix Labs, and three years on Squad at Offworld, where I owned the pipeline from wireframe to Unreal implementation.</p>
+          <p>In UE5 I wrote and shipped <b>Focusrail</b>, a C++ plugin for UMG that is live on Fab, and I'm building <b>MarketForge</b>, a storefront whose store screen is a CommonUI activatable widget with UMG list entries (UE 5.7 / 5.8, in development).</p>
+          <p class="see"><a href="https://www.fab.com/listings/47a56c00-ab32-4c20-8aba-04935b4a2578" target="_blank" rel="noopener">Focusrail on Fab ↗</a><a href="services.html#engines">How I build in Unreal ↗</a><a href="portfolio.html#build">Motion and build work ↗</a></p>
+        </div>
+      </div>
+
+      <div class="row" id="r-proto" role="row">
+        <div class="ask" role="cell"><i>03</i><b>Design and prototyping</b><span>Wireframes, user flows and interactive prototypes that fit the game mechanics and the player's needs.</span></div>
+        <div class="ans" role="cell">
+          <p>The showcase below is 22 pages of this, from real working files. For NZM, a Tencent mobile shooter, I mapped the whole front end (lobby, character, weapons, friends, store, backpack), grey-boxed every screen with a panel of its control states, wired the grey-box into a clickable prototype, then wrote the specs beside each frame.</p>
+          <p>A mobile card battler went through four prototype rounds before its visual pass. On my portfolio you can click through prototypes for a repair-and-deploy flow, a party-readiness flow and a loadout flow.</p>
+          <p class="see"><a href="#showcase">UX showcase ↓</a><a href="portfolio-showcase.html#multiplayer/flow">Party readiness prototype ↗</a><a href="portfolio-showcase.html#mechwarrior/flow">Repair and deploy prototype ↗</a><a href="portfolio-showcase.html#vanguard/flow">Loadout prototype ↗</a></p>
+        </div>
+      </div>
+
+      <div class="row" id="r-system" role="row">
+        <div class="ask" role="cell"><i>04</i><b>Interaction and design system</b><span>Lead UX across HUDs, menus, control schemes and gameplay flows, from concept to implementation, and contribute to a scalable design system.</span></div>
+        <div class="ans" role="cell">
+          <p>HUDs, screen layouts and interaction flows on Dauntless. The main menu and faction customization on Squad. The MechWarrior 5 front end, from star map to contract briefing to mech bay.</p>
+          <p>For Squad I built and maintained the team's Figma component library: variants for every state (default, hover, focused, selected, locked, owned), tokens for colour and type, and auto-layout that mirrored how the widgets are built in UMG. When the Figma structure matches the widget hierarchy, implementation becomes translation instead of reinterpretation. Earlier, at DeNA, one base structure carried three games.</p>
+          <p class="see"><a href="services.html#lab">A HUD you can play with a gamepad ↗</a><a href="services.html#figma-deep">My real Figma working files ↗</a><a href="portfolio-showcase.html#squad/1">Squad customization ↗</a></p>
+        </div>
+      </div>
+
+      <div class="row" id="r-collab" role="row">
+        <div class="ask" role="cell"><i>05</i><b>Collaboration</b><span>Partner with game designers, engineers, UI artists, UI tech art and producers. Turn validated designs into production-ready experiences. Represent UX in planning.</span></div>
+        <div class="ans" role="cell">
+          <p>At Offworld I worked daily with engineers and producers to catch usability issues before they reached production. At Piranha I worked with the UI engineers through in-engine implementation. At AppLovin I was the primary design contact between the company and its partner studios, turning business requirements into design briefs.</p>
+          <p>Because I build UI myself, I can tell a UI artist why a 9-slice beats a full-resolution texture, and tell tech art which part of an effect is worth a custom material.</p>
+          <p class="said"><q>He interpreted feedback effectively and without ego.</q> Dylan Scott, who managed me directly</p>
+        </div>
+      </div>
+
+      <div class="row" id="r-access" role="row">
+        <div class="ask" role="cell"><i>06</i><b>Accessibility and research</b><span>Set the standard for accessible design, usability, readability and controller interactions. Run user testing and competitive analysis. Turn feedback into priorities. Playtest with the team.</span></div>
+        <div class="ans" role="cell">
+          <p>My standing rules: focus states are designed as first-class states, status is never carried by colour alone (“3 / 4 ready”, in words), text has to hold up at living-room distance, and motion respects a reduce-motion setting. The HUD on my site has subtitles, HUD scale and reduce-motion options and plays on mouse, keyboard or gamepad.</p>
+          <p>For controller interactions I built Focusrail, which turns focus order and focus recovery into something a team can inspect in the editor instead of discovering in QA.</p>
+          <p>For research, I map a live game before proposing changes to it. My publisher UX reviews in 2022 covered Crystal Blast, Clockmaker and six more titles. I prepare style tests that change one variable at a time, and I write the test plan (tasks, participants, what to record) before I claim a result.</p>
+          <p class="see"><a href="portfolio-showcase.html#vanguard/flow">A case study with its test plan ↗</a><a href="services.html#lab">Live HUD with accessibility options ↗</a></p>
+        </div>
+      </div>
+
+      <div class="row" id="r-prod" role="row">
+        <div class="ask" role="cell"><i>07</i><b>Production awareness</b><span>Scope and estimate UX work, break experiences down to ship value incrementally, and trade fidelity against functionality.</span></div>
+        <div class="ans" role="cell">
+          <p>Grey-box first, art only after the structure holds. That is a scoping decision as much as a design one, because it answers the cheap questions first. On an AI game-creation platform I delivered a deliberately cut-down first-run flow, labelled as a draft, to start the discussion early.</p>
+          <p>As UX Director I managed task delegation and design quality for nine studios at once. In co-development I plan with producers, size the work to the milestone, and bring trade-offs early and in writing, with options instead of a no.</p>
+        </div>
+      </div>
+
+      <div class="row" id="r-lead" role="row">
+        <div class="ask" role="cell"><i>08</i><b>Team leadership</b><span>Mentor and support UX designers and guide day-to-day priorities.</span></div>
+        <div class="ans" role="cell">
+          <p><b>Lead UX/UI Designer at Frima:</b> led UX/UI across several projects at once in Unity and Unreal, set the visual and interaction standards for the team, and mentored its designers.</p>
+          <p><b>UX Director at AppLovin:</b> task delegation and design quality for nine studios. <b>UX/UI Art Director at Sprung Studios:</b> daily client reviews and mentoring junior designers.</p>
+          <p>I also taught game UX at Vancouver Film School, led UX reviews and mentored teammates at DeNA, and ran internal UX workshops at Hothead Games.</p>
+          <p class="said"><q>Rémi is a talented UI/UX artist and director.</q> Victor Malcervelli, teammate at AppLovin Central Creative</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="map" role="table" aria-label="Requirements mapped to evidence">
+      <div class="map-head" role="row"><span role="columnheader">Requirements</span><span role="columnheader">Where I stand</span></div>
+
+      <div class="row" id="q-years" role="row">
+        <div class="ask" role="cell"><i>01</i><b>Years, shooters and a lead role</b><span>Long experience in UX for AAA games, ideally shooters, including time leading other designers.</span></div>
+        <div class="ans" role="cell">
+          <p>Twenty years in game UX and UI, and more than forty shipped games and apps. On PC and console: MechWarrior Online and MechWarrior 5: Mercenaries at Piranha Games, Dauntless at Phoenix Labs, three years on Squad at Offworld, and agency work for clients including Riot, Sony and Tencent.</p>
+          <p><b>Shooters:</b> Squad (military tactical shooter), a Valorant front-end exploration, NZM (Tencent mobile shooter) and GunKings (mobile sniper duels, taken to soft launch).</p>
+          <p><b>Lead seats:</b> Lead UX/UI Designer at Frima (2019 to 2020), UX Director at AppLovin (2021 to 2022) and UX/UI Art Director at Sprung Studios (2018).</p>
+          <p class="see"><a href="services.html#credits">Twenty years of credits, in order ↗</a></p>
+        </div>
+      </div>
+
+      <div class="row" id="q-ue5" role="row">
+        <div class="ask" role="cell"><i>02</i><b>Hands-on Unreal Engine 5</b><span>Prototype and iterate independently in-engine with UMG and Blueprints. Working knowledge of Common UI, data binding and input mapping.</span></div>
+        <div class="ans" role="cell">
+          <p>I prototype on my own in UMG and Widget Blueprints, and I write C++ when a widget needs it. My UE5 work is public: Focusrail is on Fab, and MarketForge is built on CommonUI in UE 5.7 / 5.8.</p>
+          <p>CommonUI input routing so gamepad, mouse and keyboard share one path. UI bound to real state instead of faked in a mockup. Controller focus and navigation, which I know well enough to have written the tool for it. My studio Unreal experience runs from UE4 on MechWarrior 5 through three years on Squad. <a href="#r-engine">More under in-engine implementation ↑</a></p>
+        </div>
+      </div>
+
+      <div class="row" id="q-input" role="row">
+        <div class="ask" role="cell"><i>03</i><b>PC and console UX</b><span>Controller navigation, mouse and keyboard interactions, and accessibility.</span></div>
+        <div class="ans" role="cell">
+          <p>Dauntless is a PC and console game, and its screens were designed around controller prompts. Squad and MechWarrior 5 are mouse-and-keyboard first. Focusrail exists because controller focus is one of the most common ways polished UI breaks when it reaches a console.</p>
+          <p>My credits cover PC, console, mobile and VR, and every component I draw gets its focused state alongside hover and selected.</p>
+        </div>
+      </div>
+
+      <div class="row" id="q-tools" role="row">
+        <div class="ask" role="cell"><i>04</i><b>Figma and Adobe Creative Suite</b><span>Or similar prototyping tools.</span></div>
+        <div class="ans" role="cell">
+          <p>Figma for flows, wireframes, component libraries and clickable prototypes. Photoshop, Illustrator and XD throughout my career, plus Framer and Rive. Forty-four close-ups from my real Figma working files are on my site, not tidied up for a portfolio.</p>
+          <p class="see"><a href="services.html#figma-deep">Figma working files ↗</a></p>
+        </div>
+      </div>
+
+      <div class="row" id="q-portfolio" role="row">
+        <div class="ask" role="cell"><i>05</i><b>A portfolio</b><span>Outstanding UX solutions, shipped game interfaces, and hands-on interactive prototyping.</span></div>
+        <div class="ans" role="cell">
+          <p>UX solutions: the showcase on this page. Shipped game interfaces: credits back to 2006, with screens. Interactive prototypes: playable in your browser, including a HUD that takes a gamepad.</p>
+          <p class="see"><a href="#showcase">UX showcase ↓</a><a href="portfolio.html">Full portfolio ↗</a><a href="services.html#credits">Shipped credits ↗</a><a href="services.html#lab">Playable HUD ↗</a></p>
+        </div>
+      </div>
+
+      <div class="row" id="q-craft" role="row">
+        <div class="ask" role="cell"><i>06</i><b>UX craft</b><span>Interaction design, information architecture, visual hierarchy, usability and player-centered design.</span></div>
+        <div class="ans" role="cell">
+          <p>Seven habits I work by, each shown with real files in the showcase: start with the decision, not the screen. Design the way back. Put context beside the decision. Make every state readable. Plan the test before you claim the result. Say what the room is reviewing. Carry the intent into the build.</p>
+          <p class="said"><q>His perspective on player journey and advocacy is fresh and just what we needed.</q> Dana Dispenza, client</p>
+        </div>
+      </div>
+
+      <div class="row" id="q-drive" role="row">
+        <div class="ask" role="cell"><i>07</i><b>Leading designers, aligned with a director</b><span>Drive UX decisions and stay aligned with the UI/UX Director.</span></div>
+        <div class="ans" role="cell">
+          <p>I have led designers as a Lead, an Art Director and a UX Director. I drive a decision by showing it working, with the trade-off written down, so the director is choosing between real options. <a href="#r-lead">More under team leadership ↑</a></p>
+        </div>
+      </div>
+
+      <div class="row" id="q-pace" role="row">
+        <div class="ask" role="cell"><i>08</i><b>Scope, estimate, prototype, iterate</b><span>Efficiently, in a fast-paced production environment.</span></div>
+        <div class="ans" role="cell">
+          <p>Four prototype rounds on one card battler before any final art. Agency deadlines for Riot, Sony and Twitch at UX Magicians. Twenty-seven shipped games in four years at Gogii Games. Nine studios at once at AppLovin.</p>
+        </div>
+      </div>
+
+      <div class="row" id="q-comm" role="row">
+        <div class="ask" role="cell"><i>09</i><b>Communication, collaboration and a love of games</b><span>Across disciplines, with an eye on where UX is going.</span></div>
+        <div class="ans" role="cell">
+          <p>Eleven recommendations on LinkedIn from managers, clients and teammates. Remote and asynchronous since 2020. English and French.</p>
+          <p>I make games on my own time too: Tropic Tumble is live on Google Play, and Norman Ascension, an online medieval dynasty RPG, is in development for Steam. I build tools for other UI teams, and I use AI-assisted workflows where they shorten the path to a testable prototype.</p>
+          <p class="see"><a href="https://www.linkedin.com/in/remicouture/details/recommendations/" target="_blank" rel="noopener">Recommendations on LinkedIn ↗</a><a href="portfolio.html#own-game">My own games ↗</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="work" aria-labelledby="work-title">
+    <p class="num">SELECTED WORK</p>
+    <h2 id="work-title">Front ends, HUDs and the files behind them.</h2>
+    <p class="intro">Studio work, client work and my own tools. Each image is labelled with what it is.</p>
+    <div class="gallery">
+      <figure class="w6"><a href="services.html#credits"><img class="contain" src="services-assets/media/services/figma/squad-main-menu.webp" alt="Squad main menu in Figma, with Servers, Training, Customize, Store and Settings tabs and a Find Match button" loading="lazy" width="800" height="617"></a><figcaption><b>Squad · Offworld.</b> Main menu, from my Figma working file. Military tactical shooter, PC, Unreal Engine.</figcaption></figure>
+      <figure class="w6"><a href="services.html#credits"><img src="services-assets/media/services/portfolio/hunt-found.webp" alt="Dauntless Hunt Found screen showing activity, location, rewards and possible behemoths, with controller button prompts for Go Now and Close" loading="lazy" width="1600" height="900"></a><figcaption><b>Dauntless · Phoenix Labs.</b> Hunt matchmaking, with controller prompts. PC and console, Unreal Engine.</figcaption></figure>
+      <figure><a href="portfolio-showcase.html#mechwarrior/1"><img src="services-assets/media/services/portfolio/mw5-mechbay.webp" alt="MechWarrior 5 mech bay with component labels anchored to the mech and repair cost panels" loading="lazy" width="1600" height="900"></a><figcaption><b>MechWarrior 5: Mercenaries · Piranha Games.</b> Mech bay: status on the machine, cost beside it.</figcaption></figure>
+      <figure><a href="services.html#credits"><img src="services-assets/media/services/portfolio/mw5-states.webp" alt="MechWarrior 5 button state sheet: normal, over, down, selected and disabled for main, secondary and top bar controls" loading="lazy" width="1600" height="816"></a><figcaption><b>MechWarrior 5 state sheet.</b> Normal, over, down, selected, disabled, for every control.</figcaption></figure>
+      <figure><a href="https://www.fab.com/listings/47a56c00-ab32-4c20-8aba-04935b4a2578" target="_blank" rel="noopener"><img src="services-assets/media/services/portfolio/ue-widget-editor.webp" alt="Unreal Engine widget blueprint editor with Focusrail's numbered focus rail drawn over four menu buttons" loading="lazy" width="1372" height="841"></a><figcaption><b>Focusrail · my UE5 plugin on Fab.</b> Controller focus order drawn on the Widget Blueprint.</figcaption></figure>
+      <figure><a href="services.html#credits"><img src="services-assets/media/services/portfolio/tac-wire-lobby.webp" alt="Grey-box wireframe of a party lobby with party slots in the centre and store and progression at the sides" loading="lazy" width="1600" height="739"></a><figcaption><b>Valorant front-end exploration · client work at UX Magicians.</b> Party lobby, grey-box.</figcaption></figure>
+      <figure><a href="services.html#credits"><img src="services-assets/media/services/portfolio/tac-lobby.webp" alt="The same party lobby in colour with a featured agent and squad slots" loading="lazy" width="1600" height="740"></a><figcaption><b>The same lobby, colour pass.</b> Structure reviewed first, mood second.</figcaption></figure>
+      <figure><a href="services.html#figma-deep"><img src="services-assets/media/services/figma/deep/nzm-wire-prototype-s.webp" alt="NZM wireframe prototype frames in Figma with prototype connections between screens" loading="lazy" width="900" height="600"></a><figcaption><b>NZM · Tencent mobile shooter, client project.</b> Grey-box wired into a clickable prototype.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="block" id="showcase" aria-labelledby="showcase-title">
+    <p class="num">UX SHOWCASE · 22 PAGES</p>
+    <h2 id="showcase-title">The flows, the wireframes, and the thinking behind them.</h2>
+    <p class="intro">Real working files from ten client and studio projects: journey maps, sitemaps, flow maps, grey-box wireframes, prototypes and specs. Each page shows the decision the artifact was built to answer. Later proposals are marked as proposals, and no user-testing results are claimed.</p>
+
+    <div class="deck" data-deck>
+      <div class="deck-track" data-deck-track tabindex="0" role="group" aria-roledescription="slide deck" aria-label="UX showcase, 22 pages. Use the arrow keys or the buttons to move.">
+        <figure><img src="turtle-rock-assets/showcase/slide-01.webp" width="1600" height="900" alt="Cover. The flows, the wireframes, and the thinking behind them. Portfolio presentation on UX process by Rémi Couture."></figure>
+        <figure><img src="turtle-rock-assets/showcase/slide-02.webp" width="1600" height="900" loading="lazy" alt="Start here: a five and a half minute video walkthrough of seven lessons shown through real work."></figure>
+        <figure><img src="turtle-rock-assets/showcase/slide-03.webp" width="1600" height="900" loading="lazy" alt="How I work: seven stages from understand, audit, structure and flow to wireframe, prototype and test, and specify."></figure>
+        <figure><img src="turtle-rock-assets/showcase/slide-04.webp" width="1600" height="900" loading="lazy" alt="Contents: ten projects shown through their working files, from Game Genius and NZM to MechWarrior 5 and Bingo Story."></figure>
+        <figure><img src="turtle-rock-assets/showcase/slide-05.webp" width="1600" height="900" loading="lazy" alt="Game Genius, an AI game-creation platform: persona and journey map with tasks, mindsets, pain points and opportunities."></figure>
+        <figure><img src="turtle-rock-assets/showcase/slide-06.webp" width="1600" height="900" loading="lazy" alt="Game Genius: from sitemap to page-by-page wireframes for desktop and mobile."></figure>
+        <figure><img src="turtle-rock-assets/showcase/slide-07.webp" width="1600" height="900" loading="lazy" alt="Game Genius: a first-run flow with one decision per screen, including a save and exit path."></figure>
+        <figure><img src="turtle-rock-assets/showcase/slide-08.webp" width="1600" height="900" loading="lazy" alt="NZM, a Tencent mobile shooter: flow map and grey-box wireframes for loadout, friends and backpack, each with a state panel."></figure>
+        <figure><img src="turtle-rock-assets/showcase/slide-09.webp" width="1600" height="900" loading="lazy" alt="NZM: wireframe prototype, screen descriptions, a UI kit per screen and the specified backpack system."></figure>
+        <figure><img src="turtle-rock-assets/showcase/slide-10.webp" width="1600" height="900" loading="lazy" alt="TNT, a mobile card battler: the whole meta game drawn as one line, then a grey-box wireframe flow."></figure>
+        <figure><img src="turtle-rock-assets/showcase/slide-11.webp" width="1600" height="900" loading="lazy" alt="TNT: four prototype rounds, then the visual pass, with skinned card flows shown above their wireframes."></figure>
+        <figure><img src="turtle-rock-assets/showcase/slide-12.webp" width="1600" height="900" loading="lazy" alt="Kryss, a live crossword game: every state of the reveal, timer and replace power-ups, step by step."></figure>
+        <figure><img src="turtle-rock-assets/showcase/slide-13.webp" width="1600" height="900" loading="lazy" alt="Kryss: the asynchronous turn designed as a flow, including the wait for the opponent, with five annotated turn states."></figure>
+        <figure><img src="turtle-rock-assets/showcase/slide-14.webp" width="1600" height="900" loading="lazy" alt="Live-game teardowns from publisher UX reviews in 2022: flow maps of Crystal Blast and Clockmaker built from captures of the live games."></figure>
+        <figure><img src="turtle-rock-assets/showcase/slide-15.webp" width="1600" height="900" loading="lazy" alt="Stardust Canvas: core loop flowchart with win and loss branches, and a sitemap showing the way back."></figure>
+        <figure><img src="turtle-rock-assets/showcase/slide-16.webp" width="1600" height="900" loading="lazy" alt="MechWarrior 5 at Piranha Games: star map, briefing and mech bay, with a preparation flow and recovery paths proposed later."></figure>
+        <figure><img src="turtle-rock-assets/showcase/slide-17.webp" width="1600" height="900" loading="lazy" alt="Multiplayer lobby: grey-box layout, visual target, mode selection study and match found screen, with a proposed party readiness flow."></figure>
+        <figure><img src="turtle-rock-assets/showcase/slide-18.webp" width="1600" height="900" loading="lazy" alt="Mobile iteration: five visual styles of the same pause flow prepared for testing, and a family of power-up popups."></figure>
+        <figure><img src="turtle-rock-assets/showcase/slide-19.webp" width="1600" height="900" loading="lazy" alt="Bingo Story web shop: a style guide derived from the game, then the shop designed at five breakpoints."></figure>
+        <figure><img src="turtle-rock-assets/showcase/slide-20.webp" width="1600" height="900" loading="lazy" alt="Focusrail, my Unreal Engine plugin on Fab: the Focus Doctor panel in the Unreal editor, making controller navigation problems visible."></figure>
+        <figure><img src="turtle-rock-assets/showcase/slide-21.webp" width="1600" height="900" loading="lazy" alt="The common thread across ten projects: map it first, design every state, say what is being reviewed."></figure>
+        <figure><img src="turtle-rock-assets/showcase/slide-22.webp" width="1600" height="900" loading="lazy" alt="Thank you. Which flow is hardest for your users? Links to the portfolio, the video walkthrough and the Figma archive."></figure>
+      </div>
+      <div class="deck-bar">
+        <div class="deck-nav">
+          <button type="button" data-deck-prev aria-label="Previous page">←</button>
+          <span class="deck-count" data-deck-count aria-live="polite">1 / 22</span>
+          <button type="button" data-deck-next aria-label="Next page">→</button>
+        </div>
+        <span class="deck-title">Swipe, scroll or use the arrow keys.</span>
+        <div class="actions">
+          <a class="btn btn-primary" href="turtle-rock-assets/remi-couture-ux-showcase.pdf" download>Download the PDF · 8 MB ↓</a>
+          <a class="btn" href="turtle-rock-assets/remi-couture-ux-showcase.pdf" target="_blank" rel="noopener">Open full screen ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="deck-extra">
+      <video controls playsinline preload="none" poster="ux-walkthrough-assets/ux-walkthrough-video-poster.jpg" aria-label="Video walkthrough: the thinking behind the interface, five and a half minutes, with sound">
+        <source src="ux-walkthrough-assets/ux-walkthrough-video.mp4" type="video/mp4">
+        <a href="ux-walkthrough-assets/ux-walkthrough-video.mp4">Watch the video walkthrough</a>
+      </video>
+      <div>
+        <p class="num">PREFER TO WATCH? · 5:30, WITH SOUND</p>
+        <ol class="lessons">
+          <li>Start with the decision, not the screen</li>
+          <li>Design the way back</li>
+          <li>Put context beside the decision</li>
+          <li>Make every state readable</li>
+          <li>Plan the test before you claim the result</li>
+          <li>Say what the room is reviewing</li>
+          <li>Carry the intent into the build</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+</div>
+</main>
+
+<section class="cv-sec" id="resume" aria-labelledby="resume-title">
+  <div class="wrap">
+    <div class="cv-headrow">
+      <div><p class="num">RÉSUMÉ · WRITTEN FOR THIS ROLE</p><h2 id="resume-title">Lead UX Designer.</h2></div>
+      <div class="actions">
+        <a class="btn btn-primary" href="turtle-rock-assets/remi-couture-lead-ux-designer-resume.pdf" download>Download the PDF ↓</a>
+        <button class="btn" type="button" onclick="window.print()">Print ↓</button>
+      </div>
+    </div>
+
+    <article class="cv">
+      <header class="cv-top">
+        <div>
+          <p class="cv-name">Rémi Couture<small>Guillaume (Rémi) Couture</small></p>
+          <p class="cv-title">Lead UX Designer · Games · PC and console · Unreal Engine</p>
+        </div>
+        <p class="cv-contact">Greater Montréal, Canada · Eastern Time · Remote<br>
+          <a href="tel:+14189078783">+1 418 907 8783</a> · <a href="https://www.linkedin.com/in/remicouture/">linkedin.com/in/remicouture</a><br>
+          <a href="https://remiclassic.github.io/remiresume/">remiclassic.github.io/remiresume</a><span class="no-print"> · <button type="button" data-reveal-email aria-label="Reveal email address">Reveal email</button></span></p>
+      </header>
+
+      <p class="cv-sum">Hands-on UX lead with twenty years in games. I shape the UX vision with directors, lead and mentor designers, and stay in the work myself: wireframes, user flows, interactive prototypes, and UMG widgets in Unreal Engine. HUDs, menus, controller navigation and front ends for shooters and action games on PC and console, including Squad, MechWarrior 5: Mercenaries and Dauntless.</p>
+
+      <h3>Key achievements</h3>
+      <ul class="cv-ach">
+        <li><b>One UX practice across nine game studios</b><em>UX Director · AppLovin Central Creative · 2021–2022</em>
+          <p><i>Problem</i>Nine partner studios on Unity and Unreal, each with its own IP and its own quality bar.</p>
+          <p><i>Decision</i>Set up a UX review process and shared design standards, delegated the work per studio, and acted as the single design contact.</p>
+          <p><i>Result</i>IP alignment and consistent UX across all nine portfolios. My manager wrote: “Strong recommend, would hire again.”</p></li>
+        <li><b>Flows to Unreal implementation on a tactical shooter</b><em>Senior UX/UI Designer · Offworld · Squad · 2022–2025</em>
+          <p><i>Problem</i>On a distributed team, designs drift when the Figma file and the widget tree are structured differently.</p>
+          <p><i>Decision</i>Owned UX from wireframes and user flows to Unreal Engine implementation, and built a scalable Figma component library that mirrors the UMG widget hierarchy.</p>
+          <p><i>Result</i>Reduced design-to-handoff friction across the team, on work including the main menu and faction customization.</p></li>
+        <li><b>A UX workflow that outlived my time there</b><em>UX/UI Designer · Phoenix Labs · Dauntless · 2018</em>
+          <p><i>Problem</i>A co-op action game in Unreal Engine, and a studio with no UX workflow or pipeline “in any form”.</p>
+          <p><i>Decision</i>Built the pipeline while designing the quest system UX, HUDs, screen layouts and interaction flows.</p>
+          <p><i>Result</i>A teammate wrote in 2020 that the workflows were “still in use today”.</p></li>
+        <li><b>A front end for dense systems, and its style guide</b><em>UX/UI Designer · Piranha Games · MechWarrior 5: Mercenaries · 2016–2018</em>
+          <p><i>Problem</i>Star map, contracts and mech repair: systems a player has to read before every mission.</p>
+          <p><i>Decision</i>One decision per screen with the previous answer kept in view, a written UX Style Guide with every control state, and implementation alongside the UI engineers in UE4.</p>
+          <p><i>Result</i>A connected front end from star map to mech bay, built on one documented set of states.</p></li>
+        <li><b>Controller navigation made visible in UE5</b><em>Founder · Strategic Sloth · Focusrail plugin on Fab</em>
+          <p><i>Problem</i>Controller focus is where polished UI breaks on console, and a wireframe cannot show focus order.</p>
+          <p><i>Decision</i>Wrote a C++ plugin for UMG that draws navigation order on the Widget Blueprint and flags broken or missing navigation.</p>
+          <p><i>Result</i>Shipped on Fab. Designers and engineers read the same report in the editor.</p></li>
+        <li><b>Led UX/UI design across parallel projects</b><em>Lead UX/UI Designer · Frima Studio · 2019–2020</em>
+          <p><i>Problem</i>Several Unity and Unreal projects running at once for licensed properties.</p>
+          <p><i>Decision</i>Set the visual and interaction standards for the team, mentored its designers, and kept the documentation that made handoff to engineering clear.</p>
+          <p><i>Result</i>One standard across connected-toy, VR and AR projects for properties including Pokémon and Star Wars.</p></li>
+      </ul>
+      <ul class="cv-stats">
+        <li><b>20 years</b> in game UX and UI</li>
+        <li><b>40+</b> shipped games and apps</li>
+        <li><b>12</b> studios</li>
+        <li><b>9</b> studios directed at once</li>
+        <li><b>Lead, Art Director and UX Director</b> roles</li>
+      </ul>
+
+      <h3>Experience</h3>
+
+      <div class="cv-job">
+        <div class="cv-job-h"><b>Rémi Couture Consulting · Strategic Sloth <span>· UX/UI and Product Design Consultant, Founder</span></b><time>Aug 2025 – Present</time></div>
+        <ul>
+          <li>UX/UI consulting for game studios and training-simulation clients: UX strategy, design systems, and Unreal Engine and Unity implementation.</li>
+          <li>Shipped Focusrail (UE5, C++ and UMG) on Fab. Building MarketForge, an in-engine storefront on CommonUI and UMG in UE 5.7 / 5.8.</li>
+        </ul>
+      </div>
+
+      <div class="cv-job">
+        <div class="cv-job-h"><b>Offworld <span>· Senior UX/UI Designer</span></b><time>Sep 2022 – Aug 2025 · Remote</time></div>
+        <p class="ctx">Squad · military tactical shooter · PC · Unreal Engine</p>
+        <ul>
+          <li>Led UX/UI design for a remote-first studio, owning the pipeline from wireframes and user flows through to Unreal Engine implementation, so validated designs reached production without a handoff gap.</li>
+          <li>Defined and maintained a scalable design system in Figma: components with every state (default, hover, focused, selected, locked, owned), structured to match the UMG widget hierarchy, with animation specs and interaction documentation for a distributed team.</li>
+          <li>Partnered daily with engineers and producers to find usability issues early and resolve them before production.</li>
+          <li>Championed player-centered design in cross-functional reviews, improving screen clarity and reducing onboarding friction.</li>
+        </ul>
+      </div>
+
+      <div class="cv-job">
+        <div class="cv-job-h"><b>AppLovin, Central Creative <span>· UX Director</span></b><time>Jul 2021 – Jun 2022 · Québec</time></div>
+        <ul>
+          <li>Directed UX/UI across a portfolio of nine game studios at once, managing task delegation and design quality for each.</li>
+          <li>Established UX review processes and design standards that kept Unity and Unreal Engine titles consistent and on-IP.</li>
+          <li>Ran publisher UX reviews: mapped live games screen by screen (Crystal Blast, Clockmaker and six more) and proposed changes from that evidence.</li>
+          <li>Primary design contact between AppLovin and partner studios, translating business requirements into design briefs.</li>
+        </ul>
+      </div>
+
+      <div class="cv-job">
+        <div class="cv-job-h"><b>UX Magicians <span>· Senior UX/UI Product Designer</span></b><time>Sep 2020 – Jul 2021 · Québec</time></div>
+        <ul>
+          <li>UX and UI for AAA game and entertainment clients including Riot, Tencent, Sony, Universal Studios, Hasbro and Twitch, across Unity and Unreal Engine pipelines and tight client deadlines.</li>
+          <li>Valorant front-end exploration following the PC flow, from grey-box wireframes to a colour pass: agent select, party lobby, queue, match found, modes, shop and collection.</li>
+        </ul>
+      </div>
+
+      <div class="cv-job">
+        <div class="cv-job-h"><b>Frima Studio <span>· Lead UX/UI Designer</span></b><time>Jan 2019 – Sep 2020 · Québec</time></div>
+        <ul>
+          <li>Led UX/UI design across multiple simultaneous projects in Unity and Unreal Engine, setting the visual and interaction standards for the team.</li>
+          <li>Mentored designers and gave art direction to hold output to the studio's quality bar. Maintained the UI design documentation used for handoff to engineering.</li>
+        </ul>
+      </div>
+
+      <div class="cv-job">
+        <div class="cv-job-h"><b>Sprung Studios <span>· UX/UI Art Director (contract)</span></b><time>Jun 2018 – Aug 2018 · Vancouver</time></div>
+        <ul><li>Directed client-facing UI projects in co-development, led stakeholder reviews, and mentored junior designers.</li></ul>
+      </div>
+
+      <div class="cv-job">
+        <div class="cv-job-h"><b>Phoenix Labs <span>· UX/UI Designer</span></b><time>Feb 2018 – Jun 2018 · Vancouver</time></div>
+        <p class="ctx">Dauntless · co-op action game · PC and console · Unreal Engine</p>
+        <ul><li>Designed HUDs, screen layouts and interaction flows: quest system, crafting, hunt matchmaking and item comparison. Resolved usability issues with engineers and producers, and created the studio's UX workflow.</li></ul>
+      </div>
+
+      <div class="cv-job">
+        <div class="cv-job-h"><b>Piranha Games <span>· UX/UI Designer</span></b><time>Dec 2016 – Feb 2018 · Vancouver</time></div>
+        <p class="ctx">MechWarrior Online · MechWarrior 5: Mercenaries · PC · Unreal Engine 4</p>
+        <ul><li>Owned 2D and 3D UI for MechWarrior Online and the front end for MechWarrior 5: Mercenaries. Authored the UX Style Guide and worked with UI engineers through in-engine implementation.</li></ul>
+      </div>
+
+      <h3>Earlier experience</h3>
+      <ul class="cv-early">
+        <li><time>2015 – 2016</time><span><b>Hothead Games</b> · Senior UX/UI Designer. End-to-end UX for mobile games in Unity, including GunKings, a sniper shooter taken to soft launch. Co-defined the studio's UX vision and led internal workshops.</span></li>
+        <li><time>2016</time><span><b>Vancouver Film School</b> · UX/UI Instructor. Developed and taught a game UX curriculum: wireframes, user flows, prototyping and usability.</span></li>
+        <li><time>2014 – 2015</time><span><b>DeNA</b> · UX/UI Designer. One base UI structure for three mobile games. Led UX reviews and mentored team members.</span></li>
+        <li><time>2013 – 2014</time><span><b>Cupcake Digital</b> · UX/UI Designer. Shipped 13+ kids' apps for clients including DreamWorks, BBC Kids and Nickelodeon.</span></li>
+        <li><time>2009 – 2013</time><span><b>Gogii Games</b> · UX/UI Designer. Shipped 27 games in four years.</span></li>
+        <li><time>2006 – 2009</time><span><b>Walt Disney (Club Penguin) · Learning Library</b> · Illustrator and Product Designer.</span></li>
+      </ul>
+
+      <h3>Skills</h3>
+      <dl class="cv-skills">
+        <dt>UX design</dt><dd>Interaction design, information architecture, visual hierarchy, usability, player-centered design, wireframes, user flows, interactive prototypes, design systems, accessibility</dd>
+        <dt>Game UI</dt><dd>HUDs, menus, in-game navigation, controller navigation, mouse and keyboard, front ends, onboarding, PC, console, mobile and VR</dd>
+        <dt>Unreal Engine</dt><dd>Unreal Engine 4 and 5, UMG, Widget Blueprints, CommonUI input routing, controller focus, C++ for UI. Also Unity.</dd>
+        <dt>Tools</dt><dd>Figma, Adobe Creative Suite (Photoshop, Illustrator, XD), Framer, Rive</dd>
+        <dt>Leadership</dt><dd>Mentoring designers, UX reviews, design standards, task delegation, planning with producers</dd>
+      </dl>
+
+      <div class="cv-two">
+        <div class="no-print">
+          <h3>What colleagues say</h3>
+          <p class="cv-quote">“Remi created an entire UX workflow and pipeline neither of which previously existed in any form at the studio.” <cite>Andrew Gearhart, teammate, Phoenix Labs</cite></p>
+          <p class="cv-quote">“UI, UX, illustration and implementation Remi was a one stop shop to get stuff done.” <cite>Keith Kawahata, manager, AppLovin</cite></p>
+        </div>
+        <div>
+          <h3>Education and languages</h3>
+          <p class="cv-quote"><b>Centre for Arts and Technology</b>, Kelowna, BC · Digital Arts and Design · 2004–2005</p>
+          <p class="cv-quote">English and French</p>
+        </div>
+      </div>
+    </article>
+    <p class="cv-note no-print">This résumé is written for the Lead UX Designer role. Employment titles and dates are the same as on <a href="index.html">my full résumé</a>.</p>
+  </div>
+</section>
+
+<section class="close" aria-labelledby="close-title">
+  <div class="wrap">
+    <p class="eyebrow">Thanks for reading</p>
+    <h2 id="close-title">Which flow in your game is the hardest one? I'd like to work on that.</h2>
+    <div class="logistics">
+      <div class="log"><b>Eastern Time</b><span>Based in Greater Montréal. Your 9 a.m. in Irvine is my noon.</span></div>
+      <div class="log"><b>Remote since 2020</b><span>Distributed teams at Offworld, AppLovin and UX Magicians. Async by default.</span></div>
+      <div class="log"><b>Canadian</b><span>Working from Canada, inside your North America remote policy.</span></div>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn btn-primary" data-reveal-email aria-label="Reveal email address">Reveal email ↗</button>
+      <a class="btn" href="https://www.linkedin.com/in/remicouture/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" href="portfolio.html">Full portfolio ↗</a>
+      <a class="btn" href="turtle-rock-assets/remi-couture-lead-ux-designer-resume.pdf" download>Résumé · PDF ↓</a>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><footer>Guillaume (Rémi) Couture · game UX/UI designer · Greater Montréal, Eastern Time. Third-party titles and artwork belong to their owners. This page is a job application and is not affiliated with or endorsed by Turtle Rock Studios.</footer></div>
+
+<script>
+// Showcase deck: buttons, counter and arrow keys on top of a native scroll-snap track.
+(() => {
+  const deck = document.querySelector('[data-deck]');
+  if (!deck) return;
+  const track = deck.querySelector('[data-deck-track]');
+  const slides = [...track.children];
+  const prev = deck.querySelector('[data-deck-prev]');
+  const next = deck.querySelector('[data-deck-next]');
+  const count = deck.querySelector('[data-deck-count]');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  let index = 0;
+  const left = s => s.offsetLeft - track.offsetLeft;
+  const nearest = () => {
+    let best = 0, dist = Infinity;
+    slides.forEach((s, i) => { const d = Math.abs(left(s) - track.scrollLeft); if (d < dist) { dist = d; best = i; } });
+    return best;
+  };
+  const render = () => {
+    count.textContent = `${index + 1} / ${slides.length}`;
+    prev.disabled = index === 0;
+    next.disabled = index === slides.length - 1;
+  };
+  const go = i => {
+    index = Math.max(0, Math.min(slides.length - 1, i));
+    track.scrollTo({ left: left(slides[index]), behavior: calm.matches ? 'auto' : 'smooth' });
+    render();
+  };
+  prev.addEventListener('click', () => go(index - 1));
+  next.addEventListener('click', () => go(index + 1));
+  track.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(index + 1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(index - 1); }
+    if (e.key === 'Home') { e.preventDefault(); go(0); }
+    if (e.key === 'End') { e.preventDefault(); go(slides.length - 1); }
+  });
+  let t;
+  track.addEventListener('scroll', () => { clearTimeout(t); t = setTimeout(() => { index = nearest(); render(); }, 120); }, { passive: true });
+  render();
+})();
+</script>
+</body>
+</html>
