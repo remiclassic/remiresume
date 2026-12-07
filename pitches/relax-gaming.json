@@ -1,0 +1,46 @@
+{
+  "slug": "relax-gaming",
+  "company": "Relax Gaming",
+  "industry": "Online slots and iGaming",
+  "metaDescription": "Work examples and a proposal from Remi Couture for Relax Gaming: game UI, reward feedback and motion, designed and built by one senior UX/UI designer.",
+  "hero": {
+    "headline": "Game UI where every reward",
+    "headlineAccent": "reads in a glance.",
+    "intro": "I design game interfaces and build them: the layout, the feedback when something lands, and the motion that carries a player from one moment to the next. Below are two mobile games I made end to end, a set of live UI components and a credited mobile title, chosen for how closely they sit to slot UI production.",
+    "media": {"type": "video", "src": "runefjord/media/trailer.mp4", "poster": "runefjord/media/trailer-poster.webp", "alt": "Trailer for Runefjord, a Viking themed mobile merge game designed and built by Remi Couture", "caption": "Runefjord, my own mobile game, recorded from the running build"}
+  },
+  "context": [
+    {"title": "What I see", "text": "A studio releasing new titles through the year, from Money Train 5 to seasonal Dream Drop games with a side bet layer. Each release needs UI that explains a new feature on a phone screen without slowing the game down."},
+    {"title": "Where I fit", "text": "Twenty years of game UI, including UX Director at AppLovin across nine mobile studios. I work on the craft layer: layout, feedback, motion and the build. My credits are in video games, not real-money gaming, so the game maths and rules stay with your team."},
+    {"title": "About the examples", "text": "Two are my own games, one is my own component library, and one is credited studio work. Each is labelled. The footage and stills come from running builds."}
+  ],
+  "examplesTitle": "Four pieces of work that map to slot UI production.",
+  "examplesIntro": "I picked these for the parts of a slot where interface craft carries the most weight: the moment a reward lands, a new theme on a proven game, reusable feedback components, and UI that ships on mobile.",
+  "examples": [
+    {"eyebrow": "Own game · reward feedback", "title": "Tropic Tumble", "relevance": "A win has to be felt and understood in the same second. This is where I have worked that problem hardest: escalating feedback for combos, a reward reveal, and all of it readable on a small phone.", "body": "A mobile sticker merge game I designed and built end to end: rules, levels, economy, interface, sound and code. It is live on Google Play and playable in the browser. Finishing a scene pays a reward, levels the player up and opens an animated chest.", "points": ["A match sound that climbs a note with every step of a combo", "Sparkle bursts, confetti, light rays and a chest that hops until it is tapped", "One layout that measures its space and adapts from small phones to tablets", "A slower phone is detected in the first seconds and gets a lighter look"], "media": {"type": "image", "src": "tropictumble/media/shot-4-chest.webp", "alt": "Tropic Tumble level up screen with a reward banner and an open treasure chest full of coins and gems", "caption": "Level up reward screen from Tropic Tumble, my own game"}, "link": {"label": "Play it in the browser", "href": "tropictumble/index.html"}},
+    {"eyebrow": "Own game · new theme, same build", "title": "Runefjord", "relevance": "A catalogue with series and seasonal editions often puts new art on a proven game. Runefjord is that job done in full, so the cost and the method are visible.", "body": "Tropic Tumble rebuilt as a Viking game. The rules, levels, economy and code are the same. The art, menus, music, words and store identity are new. It went from a copy of the original to a signed Android build on a Google Play test track in four days.", "points": ["Each new picture was made at the size and shape of the one it replaced", "Almost no screen had to be rearranged", "Playable through the whole reskin, so art could arrive in any order"], "media": {"type": "image", "src": "runefjord/media/shot-7-pass.webp", "alt": "Runefjord Saga Pass screen with a season timer, a progress bar and a claim rewards button in carved wood and gold", "caption": "Saga Pass screen from Runefjord, my own game"}, "link": {"label": "Compare it with the original", "href": "runefjord/index.html"}},
+    {"eyebrow": "Own library · components", "title": "Live game UI components", "relevance": "Win presentations, meters and reveals repeat across a catalogue. Built once as components with defined states and motion, they stop being redrawn for every title.", "body": "Twenty game UI components from SliceForge React UI, my own library, each running in the browser with its states, motion and keyboard support. The loot reveal covers the open, the burst and the rarity tier. None of them are slot components, the method is what carries over.", "points": ["Loot reveal: open, burst and rarity", "XP bar, shop card, cooldown ring and floating numbers", "React and TypeScript, written to be extended by another team"], "media": {"type": "image", "src": "services-assets/media/services/components/loot-reveal.webp", "alt": "Loot reveal component showing a closed gold trimmed chest labelled Legendary Cache with a click to open prompt", "caption": "Loot reveal component from SliceForge React UI, my own library"}, "link": {"label": "Use the components live", "href": "services.html"}},
+    {"eyebrow": "Credited studio work · mobile", "title": "Boom Boom Football", "relevance": "Shipped mobile UI made inside a studio team, with the production discipline that implies: button construction, flows and hand off to engineers.", "body": "A card-collecting football game for mobile from Hothead Games, where I was Senior UX/UI Designer in 2015 and 2016. I worked on the interface, the button construction and the user flows.", "points": ["Credited role: Senior UX/UI Designer", "One of more than 40 shipped games and apps across my career"], "media": {"type": "image", "src": "services-assets/media/services/credits/full/boom-boom-football-1.webp", "alt": "Boom Boom Football title screen on a phone held in landscape, with start game and recover team buttons", "caption": "Boom Boom Football, Hothead Games. Credited studio work"}, "link": {"label": "See all credited work", "href": "services.html"}}
+  ],
+  "offer": {
+    "title": "Three ways I could help your game teams.",
+    "intro": "These are starting hypotheses based on what is public about your releases, not assumptions about your roadmap or your pipeline. I would rather hear where production is actually tight.",
+    "items": [
+      {"title": "Game UI production support", "text": "Extra senior hands on a title in production: HUD and panel layout, feature and bonus screens, states for every button, and assets delivered the way your engineers want them."},
+      {"title": "Reward feedback and motion", "text": "Timing, escalation and readability for the moments that matter in a game: a feature triggering, a meter filling, a total counting up. Delivered as motion specs or as working prototypes."},
+      {"title": "Mobile clarity review", "text": "A review of one game on small portrait screens: what a first-time player can read, where a new mechanic needs a clearer cue, and which fixes are cheapest."}
+    ]
+  },
+  "plan": {
+    "title": "Start small. Scale when it works.",
+    "steps": [
+      {"title": "A paid UI review of one game", "text": "I play one released or in-production title on a phone and return annotated screens and recordings, with problems ranked by impact and cost."},
+      {"title": "One feature, designed and moving", "text": "I take one feature screen or reward sequence through layout, motion and a working prototype your team can judge in the game."},
+      {"title": "Embedded in production", "text": "I join a game team as UI support through release, working in your tools and to your schedule, with clean hand over."}
+    ]
+  },
+  "cta": {
+    "title": "Worth a 20-minute conversation?",
+    "text": "I can walk you through any example on this page, the decisions behind it, and how I would approach one screen in one of your games. I work remotely from Greater Montreal with teams worldwide."
+  }
+}

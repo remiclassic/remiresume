@@ -1,0 +1,158 @@
+{
+  "slug": "light-and-wonder",
+  "company": "Light & Wonder",
+  "industry": "Cross-platform games",
+  "metaDescription": "Work examples and a proposal from Remi Couture for Light & Wonder: game interface production and UI tooling from a senior UX/UI designer who also builds.",
+  "hero": {
+    "headline": "Game interfaces that keep their feel",
+    "headlineAccent": "on every screen.",
+    "intro": "I design and build game UI: the layout, the motion, the reward moment, and the code that runs it. Below are two finished casual mobile games and two production tools of my own, chosen for a company that carries one game family from the casino floor to online and social play.",
+    "media": {
+      "type": "video",
+      "src": "tropictumble/media/trailer.mp4",
+      "poster": "tropictumble/media/trailer-poster.webp",
+      "alt": "Trailer for Tropic Tumble, a sticker merge mobile game designed and built by Remi Couture",
+      "caption": "Tropic Tumble, my own mobile game, recorded from the running build"
+    }
+  },
+  "context": [
+    {
+      "title": "What I see",
+      "text": "Your game families travel: a title that starts on a cabinet later appears in online casinos and in social play. Each move means the interface is rebuilt for a different screen, input and session length, and the feel has to survive the trip."
+    },
+    {
+      "title": "Where I fit",
+      "text": "Twenty years of game UI, including UX Director at AppLovin across nine mobile studios and 27 shipped games at Gogii Games. I can take interface work from wireframe to running build, as extra production capacity for your teams."
+    },
+    {
+      "title": "About the examples",
+      "text": "These are my own games and tools, not client work. I have no real-money gaming credits and will not pretend otherwise. What transfers is the craft: readable layouts, reward feedback and fast production."
+    }
+  ],
+  "examplesTitle": "Four pieces of work that map to game production at scale.",
+  "examplesIntro": "Two are complete games you can play in the browser. Two are tools I built to make UI production faster and safer. All four are my own work, shown as they run today.",
+  "examples": [
+    {
+      "eyebrow": "Game feel and reward feedback",
+      "title": "Tropic Tumble",
+      "relevance": "The moment a win lands is the core of any casual game. This one shows how I pace anticipation, reveal and celebration on a phone screen.",
+      "body": "A sticker merge mobile game I designed and built end to end: rules, levels, economy, interface, sound and code. It is live on Google Play and playable in the browser in five device sizes.",
+      "points": [
+        "An animated chest, confetti and a match sound that climbs a note with each combo step",
+        "Timed events, a 28-day season pass, a shop and a daily reward streak",
+        "One layout that measures its space and adapts from small phones to tablets",
+        "Difficulty tuned by simulated players at three skill levels before people play"
+      ],
+      "media": {
+        "type": "image",
+        "src": "tropictumble/game/chest-sprite.webp",
+        "alt": "Three frames of the Tropic Tumble reward chest: closed, opening, and open with coins and gems",
+        "caption": "Reward chest animation frames from Tropic Tumble, my own game: closed, opening, open"
+      },
+      "link": {
+        "label": "Play it in the browser",
+        "href": "tropictumble/index.html"
+      }
+    },
+    {
+      "eyebrow": "One game, a second theme",
+      "title": "Runefjord",
+      "relevance": "A games company with a large library re-themes and re-platforms proven mechanics all the time. This is that job done once, with a clear record of what was kept and what was new.",
+      "body": "Tropic Tumble rebuilt as a Viking game. The rules, levels, economy and code are the same. The stickers, paintings, menus, music, words and store identity are new. It went from a copy to a signed Android build on a Google Play test track in four days.",
+      "points": [
+        "Every screen has a twin in the original with the same layout and different art",
+        "Art swapped in one piece at a time without touching game logic",
+        "Currently in testing, playable in the browser"
+      ],
+      "media": {
+        "type": "video",
+        "src": "runefjord/media/trailer.mp4",
+        "poster": "runefjord/media/trailer-poster.webp",
+        "alt": "Trailer for Runefjord, a Viking themed reskin of Tropic Tumble",
+        "caption": "Runefjord, my own game in testing, recorded from the running build"
+      },
+      "link": {
+        "label": "Compare it with the original",
+        "href": "runefjord/index.html"
+      }
+    },
+    {
+      "eyebrow": "UI production tooling",
+      "title": "SliceForge",
+      "relevance": "When many studios produce interfaces for many screens, the cost sits in the repeated steps between a mockup and a working screen. I built a tool for exactly that gap.",
+      "body": "My own web app for game UI production. It turns a reference into an editable interface with component states, lets you play the result as an interactive preview, and exports a UI kit. Frames are built in layers so border, corners and fill stretch cleanly.",
+      "points": [
+        "Edit, preview and export in one workspace",
+        "Component states defined once and reused across screens",
+        "Export to Unreal UMG is shown on my services page"
+      ],
+      "media": {
+        "type": "video",
+        "src": "services-assets/media/services/editor/sf-edit-preview-export.mp4",
+        "poster": "services-assets/media/services/editor/sf-edit-preview-export.jpg",
+        "alt": "SliceForge editor showing a potion crafting interface in interactive play mode",
+        "caption": "SliceForge, my own game UI production tool: edit, preview, export"
+      },
+      "link": {
+        "label": "See the tools in context",
+        "href": "services.html"
+      }
+    },
+    {
+      "eyebrow": "Input and validation",
+      "title": "Focusrail",
+      "relevance": "Games that leave a touch screen for buttons, a controller or a keyboard need navigation that never strands the player. This applies wherever your teams build in Unreal Engine.",
+      "body": "My controller navigation plugin for Unreal Engine 5 UMG, written in C++ and available on Fab. It adds focus memory, navigation rails and a Focus Doctor that finds broken navigation before a player does.",
+      "points": [
+        "Validation that finds a duplicate navigation order and offers the fix",
+        "Focus order previewed in the editor, not discovered in QA",
+        "Shows how I approach tooling: catch the error where the work is made"
+      ],
+      "media": {
+        "type": "image",
+        "src": "services-assets/media/services/focusrail-editor.png",
+        "alt": "Focusrail plugin running inside the Unreal Engine editor",
+        "caption": "Focusrail, my own Unreal Engine plugin, captured in the editor"
+      }
+    }
+  ],
+  "offer": {
+    "title": "Three ways I could help your game teams.",
+    "intro": "These are starting hypotheses based on what is public about your business, not assumptions about your roadmap or your pipeline. I would rather hear where production really slows down.",
+    "items": [
+      {
+        "title": "Game interface production",
+        "text": "Extra capacity for the interface layer of a title: layouts, feature and bonus screens, meters, win presentation and motion, designed and built to your specifications and reviewed by your own teams."
+      },
+      {
+        "title": "Adapting a title to a new screen",
+        "text": "Taking an interface made for one format and reworking it for another, portrait phones included, so the hierarchy, touch targets and celebration timing still read the way the original intended."
+      },
+      {
+        "title": "Cross-platform UI tooling",
+        "text": "Component libraries, layout rules and small validation tools that let the same interface parts be reused across platforms and studios, built from what I learned making SliceForge and Focusrail."
+      }
+    ]
+  },
+  "plan": {
+    "title": "Start small. Scale when it works.",
+    "steps": [
+      {
+        "title": "A paid interface review",
+        "text": "I review the interface of one title on one platform and return annotated screens with a prioritised list of changes to layout, feedback and motion."
+      },
+      {
+        "title": "One title or one tool, built",
+        "text": "I produce the interface for a single game adaptation, or prototype one tooling idea, so your team can judge the result in a running build."
+      },
+      {
+        "title": "Embedded production",
+        "text": "I join a studio's sprints as a UI team member, working in your repository and your review process, with clean handover."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Worth a 20-minute conversation?",
+    "text": "I can walk you through either game or either tool, the decisions behind them, and how I would approach one title in your library. I work remotely from Greater Montreal with teams worldwide."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "simformotion",
+  "company": "Simformotion",
+  "industry": "Heavy equipment simulator training",
+  "metaDescription": "Work examples and a proposal from Remi Couture for Simformotion: trainee-facing simulator UI, exercise feedback and progress screens, designed and built in engine.",
+  "hero": {
+    "headline": "Simulator screens a new operator",
+    "headlineAccent": "can read mid-task.",
+    "intro": "I design and build the interface layer around a simulation: the briefing before an exercise, the feedback during it, and the debrief and progress screens after. Below are shipped vehicle and systems UI from MechWarrior 5 and training prototypes of my own, chosen for how closely they sit to an operator training session.",
+    "media": {"type": "video", "src": "portfolio-media/mission-control/mission-control.mp4", "poster": "portfolio-media/mission-control/mission-control.jpg", "alt": "Mission control training prototype moving from mission list to briefing to results, recorded from the working build", "caption": "My own training prototype (cyber themed), recorded from the working build"}
+  },
+  "context": [
+    {"title": "What I see", "text": "Cat Simulators pair real machine controls with simulated worksites, and SimU Campus measures each session against benchmarks. Between the two sits the screen layer a trainee reads: what to do, how it is going, what to fix."},
+    {"title": "Where I fit", "text": "Game UI is the craft of keeping dense machine and task information readable while someone's hands are busy. I bring that to exercise screens, feedback and records, and I build what I design in engine."},
+    {"title": "About the examples", "text": "I have no heavy equipment credits and I will not pretend otherwise. What follows is shipped vehicle UI from a mech simulation game, plus my own training prototypes with sample content."}
+  ],
+  "examplesTitle": "Five pieces of work that map to a training session.",
+  "examplesIntro": "They follow the order a trainee meets them: knowing the machine, reading the task, getting feedback, seeing progress over time, and practising a skill with consequences. Two are credited studio work, three are my own.",
+  "examples": [
+    {"eyebrow": "Machine status", "title": "MechWarrior 5: mech bay", "relevance": "A walkaround inspection or a machine status screen has the same problem: many components, each with a condition, and a trainee who must find the one that matters.", "body": "Credited studio work at Piranha Games, where I was UX/UI designer on MechWarrior 5: Mercenaries, built in Unreal. The mech bay ties each component of a large machine to its condition, repair time and cost, with callouts anchored to the 3D model and a detail panel for the selected part.", "points": ["Callouts anchored to the machine, so status is read in place", "One selected component, one detail panel, no hunting", "I also wrote the UX style guide and worked with UI engineers through implementation"], "media": {"type": "image", "src": "portfolio-imgs/mw5-mechbay.png", "alt": "MechWarrior 5 mech bay repair screen with component callouts around a 3D mech and a status panel", "caption": "Mech bay repair screen design, MechWarrior 5: Mercenaries (Piranha Games)"}, "link": {"label": "More game UI work", "href": "services.html"}},
+    {"eyebrow": "Exercise briefing", "title": "MechWarrior 5: mission briefing", "relevance": "Before a trainee touches the controls they need the task, the site and the conditions in one look. A briefing screen is where an exercise is understood or misread.", "body": "From the same shipped game. One screen holds the objective, a terrain map with the target marked, the environment and weather, the assigned machines, and primary and optional objectives, ending in a single launch action.", "points": ["Objective, site and conditions in one view", "Primary and optional objectives separated clearly", "One unambiguous action to begin"], "media": {"type": "image", "src": "portfolio-imgs/mw5-mission.png", "alt": "MechWarrior 5 mission briefing screen with terrain map, objectives, environment panel and launch button", "caption": "Mission briefing screen design, MechWarrior 5: Mercenaries (Piranha Games)"}},
+    {"eyebrow": "Debrief", "title": "A debrief that accounts for the score", "relevance": "Benchmark scoring only teaches when the trainee can see which actions cost them points and which earned them. That is a layout and wording problem as much as a data one.", "body": "My own design spec for the results screen of a training platform prototype. It shows the grade, then explains it: time bands from optimal to failed, each deduction listed with its count, and each bonus earned or missed.", "points": ["Grade first, reasons directly underneath", "Deductions itemised by cause, not hidden in a total", "Sample content in a cyber theme; the structure carries to any scored exercise"], "media": {"type": "image", "src": "portfolio-media/mission-control/spec-mission-debrief.webp", "alt": "Debrief design spec showing a grade, time bands, points deducted and bonus points earned", "caption": "Debrief design spec from my own Mission Control prototype, sample data"}, "link": {"label": "See the full case study", "href": "cyber-games.html"}},
+    {"eyebrow": "Records and progress", "title": "Trainee progress panel", "relevance": "Session records serve the instructor. The trainee needs a simpler view of the same data: where they are strong, where they are not, and what to do next.", "body": "From my own Mission Control prototype: a profile panel with overall progress, a mastery bar per skill area, current goals and earned milestones. I designed the screens, states, motion and copy.", "points": ["Per-skill mastery readable at a glance", "Goals with a visible count and deadline", "Built as a working front-end prototype with sample progress"], "media": {"type": "image", "src": "portfolio-media/mission-control/11-player-progression-panel.webp", "alt": "Progress panel with experience bar, five skill mastery bars, active goals and achievements", "caption": "Progress panel from my own Mission Control prototype, sample data"}},
+    {"eyebrow": "Practice with consequences", "title": "Network Defense: Keep Finance Online", "relevance": "The subject is different, the loop is the one a simulator exercise runs on: act, watch the consequence play out, then read why it went that way.", "body": "One of eight training games I designed and built. The learner sets rules and watches them succeed or fail on live traffic over three rounds, then gets a debrief that replays their decisions. It runs in a browser in about five minutes.", "points": ["Every important mistake gets an explanation", "Tests prove the lazy strategy cannot win: 209 across the eight games"], "media": {"type": "video", "src": "portfolio-media/my-games/network-defense.mp4", "poster": "portfolio-media/my-games/network-defense.jpg", "alt": "Network Defense training game gameplay", "caption": "My own game, real gameplay from the working build"}, "link": {"label": "Play it in the browser", "href": "training-demos/network-defense/index.html"}}
+  ],
+  "offer": {
+    "title": "Three ways I could help your simulators.",
+    "intro": "These are starting hypotheses based on what is public about Cat Simulators, not assumptions about your software or roadmap. I have not used your systems, so I would rather hear where trainees and instructors really get stuck.",
+    "items": [
+      {"title": "Trainee-facing simulator UI", "text": "Exercise selection, briefing, on-screen guidance and in-exercise feedback designed as one flow, readable from the seat while both hands are on the controls."},
+      {"title": "Feedback and debrief", "text": "Results screens that turn benchmark data into a clear account of what went well, what cost points and what to practise next, for the trainee and the instructor."},
+      {"title": "Built in engine", "text": "I implement what I design: Unreal UMG and CommonUI, Unity or a web front end, working inside your build with your engineers and handing over cleanly."}
+    ]
+  },
+  "plan": {
+    "title": "Start small. Scale when it works.",
+    "steps": [
+      {"title": "A paid UX review", "text": "I review one trainee journey on one simulator model, from exercise selection to results, and return annotated screens with a prioritised list of fixes."},
+      {"title": "One exercise flow, prototyped", "text": "I design and prototype briefing, feedback and debrief for a single exercise, so your trainers can try it with real trainees."},
+      {"title": "Embedded through production", "text": "I join your development team as the UI designer who carries the work into the build across more models."}
+    ]
+  },
+  "cta": {
+    "title": "Worth a 20-minute conversation?",
+    "text": "I can walk you through any example on this page, the decisions behind it, and how I would approach one exercise in your simulators. Since 2025 I have consulted for enterprise and government training simulation clients. I work remotely from Greater Montreal with teams worldwide."
+  }
+}

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<base href="../">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.ico?v=sloth1" sizes="any">
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=sloth1">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=sloth1">
+<title>For Cloud Range | Remi Couture, UX/UI design and build</title>
+<meta name="description" content="Work examples and a proposal from Remi Couture for Cloud Range: learner-facing interfaces around live-fire missions, from briefing to debrief, designed and built.">
+<meta property="og:title" content="For Cloud Range | Remi Couture, UX/UI design and build">
+<meta property="og:description" content="Work examples and a proposal from Remi Couture for Cloud Range: learner-facing interfaces around live-fire missions, from briefing to debrief, designed and built.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://remiclassic.github.io/remiresume/for/cloud-range.html">
+<meta property="og:image" content="https://remiclassic.github.io/remiresume/portfolio-media/mission-control/mission-control.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="resume.css?v=20260922-career">
+<link rel="stylesheet" href="portfolio-hub.css?v=training-video2">
+<link rel="stylesheet" href="pitch.css?v=1">
+<link rel="stylesheet" href="contact-reveal.css?v=1"><script src="contact-reveal.js?v=1" defer></script>
+</head>
+<body class="pt">
+<a class="skip-link" href="for/cloud-range.html#main">Skip to content</a>
+<nav class="site-nav" aria-label="Primary navigation"><a class="wordmark" href="index.html">remi couture<span aria-hidden="true">✳</span></a><div class="nav-links"><a href="portfolio.html">Portfolio</a><a href="services.html">Services</a><button type="button" data-reveal-email>Reveal email ↗</button></div></nav>
+<header class="pt-stage"><div class="pt-stage-inner">
+<div class="pt-hero-copy">
+<p class="eyebrow">PREPARED FOR CLOUD RANGE / CYBER RANGE TRAINING</p>
+<h1>The mission is the hard part. <span>The screens should not be.</span></h1>
+<p class="pt-lead">I am a senior UX/UI designer with 20 years in games, and I build what I design. A live-fire mission asks a SOC team to think under pressure. The briefing before it, the hub that leads into it and the debrief after it should cost them no thought at all. Below are a mission hub prototype and cyber training games I designed and built, chosen for how closely they sit to that journey.</p>
+<div class="pt-actions"><button class="button button-primary" type="button" data-reveal-email>Start a conversation ↗</button><a class="button" href="for/cloud-range.html#work">See the work ↓</a></div>
+<p class="pt-byline">Remi Couture · UX/UI designer who also builds · 20 years in games and products · Greater Montreal, working remotely</p>
+</div>
+<figure class="pt-hero-media"><video controls muted loop playsinline preload="none" poster="portfolio-media/mission-control/mission-control.jpg" aria-label="Walkthrough of my Mission Control prototype, a mission hub for a cyber training platform"><source src="portfolio-media/mission-control/mission-control.mp4" type="video/mp4"><a href="portfolio-media/mission-control/mission-control.mp4">Walkthrough of my Mission Control prototype, a mission hub for a cyber training platform</a></video><figcaption>Mission Control, my own prototype, recorded from the working front end with sample data · Press play to load</figcaption></figure>
+</div></header>
+<main class="hub" id="main">
+<section class="pt-facts" aria-label="Context">
+<div><h2>What I see from outside</h2><p>From what is public, your teams reach FlexRange missions, FlexLabs and assessments through the Performance Portal, which recently gained a Metrics Dashboard and a MITRE ATT&amp;CK map. That is a lot of surface for one learner to read between a login and a mission.</p></div>
+<div><h2>Where I fit</h2><p>Game UI is the craft of making dense, time-critical systems readable at a glance. I apply it to hubs, briefings, scoring and debriefs, and I carry the design into React and TypeScript myself, so nothing is lost in handover.</p></div>
+<div><h2>About the examples</h2><p>Everything here is my own work: games and prototypes under neutral branding with sample content, recorded from working builds. I have not worked on your products, and none of this uses your content.</p></div>
+</section>
+
+<section class="pt-block" id="work" aria-labelledby="work-title">
+<div class="pt-head"><div><p class="eyebrow">WORK EXAMPLES / CHOSEN FOR CLOUD RANGE</p><h2 id="work-title">Five pieces of work, in the order a learner meets them.</h2></div><p>Hub, short practice, guided investigation, a playable drill, then the debrief. Each is my own design and build, and each can be watched or tried today. I chose them for the points where a range program depends on interface clarity.</p></div>
+<article class="pt-row">
+<figure class="pt-row-media"><a href="portfolio-media/mission-control/01-mission-control-default.webp" target="_blank" rel="noopener"><img src="portfolio-media/mission-control/01-mission-control-default.webp" alt="Mission Control default view: mission list on the left, map with numbered markers, current objective card with a Load Mission button" loading="lazy"></a><figcaption>Mission Control default state, from my working prototype (sample data)</figcaption></figure>
+<div class="pt-row-copy">
+<p class="eyebrow">01 / THE HUB BEFORE THE MISSION</p>
+<h3>Mission Control: one screen that answers what to do next</h3>
+<p class="pt-why"><b>Why it matters here:</b> A portal that holds simulations, labs, assessments and learning plans has to tell each learner which one matters today. This prototype is my answer to that exact screen.</p>
+<p>A home screen for a gamified cyber training platform, designed and built as a working front end. Every element sits in one of three layers: what to do, who you are, and what is happening. The start control is a single button whose label is the state, because starting a mission spins up a live environment that takes time and can fail.</p>
+<ul><li>Three-step first-run tutorial the learner completes by doing, over the live screen</li><li>One start button with four states: idle, loading, ready, continue</li><li>Learning paths compared in place, with duration and scope shown before commitment</li><li>Built in React, TypeScript, Vite and Tailwind, no game engine</li></ul>
+<a class="pt-link" href="cyber-games.html">Read the Mission Control case study ↗</a>
+</div>
+</article>
+<article class="pt-row pt-flip">
+<figure class="pt-row-media"><video controls muted loop playsinline preload="none" poster="portfolio-media/my-games/triage.jpg" aria-label="Incident Triage Race gameplay: an alert triage board with priority lanes"><source src="portfolio-media/my-games/triage.mp4" type="video/mp4"><a href="portfolio-media/my-games/triage.mp4">Incident Triage Race gameplay: an alert triage board with priority lanes</a></video><figcaption>My own game, real gameplay from the working build · Press play to load</figcaption></figure>
+<div class="pt-row-copy">
+<p class="eyebrow">02 / SOC PRACTICE BETWEEN MISSIONS</p>
+<h3>Incident Triage Race: The Busy Morning</h3>
+<p class="pt-why"><b>Why it matters here:</b> Triage under load is what a SOC team comes to a range to practise. A five-minute version keeps the skill warm between scheduled live-fire sessions.</p>
+<p>An alert board where the learner sets priority from evidence and business impact, links alerts that belong to one incident, and revises when new facts arrive. The quietest alert in the queue turns out to be the one that matters, and the game explains why.</p>
+<ul><li>Scoring never accepts the severity tag as a justification</li><li>Revising on new evidence is rewarded, time is reported separately</li><li>13 tests guard the learning rules</li></ul>
+
+</div>
+</article>
+<article class="pt-row">
+<figure class="pt-row-media"><video controls muted loop playsinline preload="none" poster="portfolio-media/my-games/soc.jpg" aria-label="SOC Dashboard Challenge gameplay: a case view with login activity, endpoint events, outbound traffic and an evidence timeline"><source src="portfolio-media/my-games/soc.mp4" type="video/mp4"><a href="portfolio-media/my-games/soc.mp4">SOC Dashboard Challenge gameplay: a case view with login activity, endpoint events, outbound traffic and an evidence timeline</a></video><figcaption>My own game, real gameplay from the working build · Press play to load</figcaption></figure>
+<div class="pt-row-copy">
+<p class="eyebrow">03 / A WARM-UP BEFORE A HANDS-ON LAB</p>
+<h3>SOC Dashboard Challenge: A Strange Login</h3>
+<p class="pt-why"><b>Why it matters here:</b> Real tooling in a range is unforgiving for newer analysts. A short guided case can teach the reasoning first, so lab time goes to the tools.</p>
+<p>An investigation case with login, endpoint and outbound traffic evidence on one screen. The learner pays time for each piece of evidence, cites what supports the decision, and responds in proportion while data is leaving. Two variants share the same opening, so pattern matching does not win.</p>
+<ul><li>Each call is judged on what the learner knew at the time, not on the outcome</li><li>Evidence timeline, decision and reasoning stay visible together</li><li>A static page with no backend, made to embed in a course</li></ul>
+
+</div>
+</article>
+<article class="pt-row pt-flip">
+<figure class="pt-row-media"><video controls muted loop playsinline preload="none" poster="portfolio-media/my-games/network-defense.jpg" aria-label="Network Defense gameplay: an isometric network with traffic flowing between services"><source src="portfolio-media/my-games/network-defense.mp4" type="video/mp4"><a href="portfolio-media/my-games/network-defense.mp4">Network Defense gameplay: an isometric network with traffic flowing between services</a></video><figcaption>My own game, real gameplay from the working build · Press play to load</figcaption></figure>
+<div class="pt-row-copy">
+<p class="eyebrow">04 / TRY ONE YOURSELF</p>
+<h3>Network Defense: Keep Finance Online</h3>
+<p class="pt-why"><b>Why it matters here:</b> Live-fire training works because people see consequences. This shows the same loop in miniature, and it is the quickest way to judge my work: play it.</p>
+<p>An isometric strategy game about routes, dependencies and access rules. The learner watches a rule succeed or fail on live traffic, then reads a debrief that replays the decisions. Blocking everything keeps the attacker out and takes the business down with it, and the score says so.</p>
+<ul><li>Three rounds and a debrief in about five minutes</li><li>Scored 40% service delivered, 40% prohibited activity denied, 20% efficiency</li><li>32 tests, including one proving blanket blocking cannot earn the best result</li></ul>
+<a class="pt-link" href="training-demos/network-defense/index.html">Play it in the browser ↗</a>
+</div>
+</article>
+<article class="pt-row">
+<figure class="pt-row-media"><a href="portfolio-media/mission-control/spec-mission-debrief.webp" target="_blank" rel="noopener"><img src="portfolio-media/mission-control/spec-mission-debrief.webp" alt="Mission debrief design spec: grade, mission duration bands, points deducted, bonus points earned and work-role XP breakdown" loading="lazy"></a><figcaption>Mission debrief, a design spec from my Mission Control prototype (sample data)</figcaption></figure>
+<div class="pt-row-copy">
+<p class="eyebrow">05 / AFTER THE MISSION</p>
+<h3>Debrief and work-role progression</h3>
+<p class="pt-why"><b>Why it matters here:</b> Readiness metrics serve the leader. The learner needs the same data as a debrief that accounts for the score and shows which work role it advanced.</p>
+<p>A design spec from the Mission Control prototype. The debrief shows the grade, then explains it: what was lost to hints, wrong attempts and time, and what was earned. Progress is split into a player level for motivation and work-role XP for meaning, so one mission can advance a learner as a Cyber Defense Analyst and as an Incident Responder.</p>
+<ul><li>Letter grade with four time bands, from optimal to failed</li><li>Deductions and bonuses listed in plain categories</li><li>Three exits: leave, retry, or play the next mission</li></ul>
+<a class="pt-link" href="cyber-games.html">See all eight training games ↗</a>
+</div>
+</article>
+</section>
+
+<section class="pt-block" id="offer" aria-labelledby="offer-title">
+<div class="pt-head"><div><p class="eyebrow">WHAT I CAN OFFER</p><h2 id="offer-title">Three places I could be useful to your team.</h2></div><p>These are hypotheses drawn from public material about your platform, not claims about your roadmap or your gaps. I have only seen what anyone can see from outside, and I would rather hear where the friction really is.</p></div>
+<div class="pt-cards">
+<article><h3>Learner journey around a mission</h3><p>Portal entry, briefing, mission start and debrief designed as one flow, so a team always knows the objective, the state of the environment and the next step. Screens, states, motion and copy.</p></article>
+<article><h3>Short practice between sessions</h3><p>Single-skill games of three to five minutes that embed in a course as static pages, each with authored scenarios, an explanation for every important mistake, and tests that prove the lazy strategy loses.</p></article>
+<article><h3>Prototype to production UI</h3><p>Clickable prototypes in days, then front-end work in React and TypeScript inside your repository, with components and specs your engineers can keep using after I leave.</p></article>
+</div>
+<div class="pt-plan">
+<div><p class="eyebrow">HOW WE COULD START</p><h3>Start small. Scale when it works.</h3></div>
+<ol><li><b>A paid review of one journey</b><span>I walk one path as a new learner, for example login to first mission to debrief, and return annotated screens with a prioritised list of fixes.</span></li><li><b>One fix, designed and running</b><span>I design and prototype the highest-value item from that list as a working front end your team can put in front of real learners.</span></li><li><b>Embedded through production</b><span>I join your sprints as the UI team member who carries design through to shipped code, working daily with product, content and engineering.</span></li></ol>
+</div>
+</section>
+
+<section class="pt-block" id="about" aria-labelledby="about-title">
+<div class="pt-head"><div><p class="eyebrow">WHO YOU WOULD WORK WITH</p><h2 id="about-title">One senior designer. Design through build.</h2></div><p>I own the interface from the first flow to the last widget: UX, UI art, motion, and the implementation in engine or in code. You get one accountable person, working in your repository and your sprints.</p></div>
+<div class="pt-stats">
+<div><b>20 years</b><span>in game UI, UX and product design, since Club Penguin in 2006</span></div>
+<div><b>40+ shipped</b><span>games and apps across PC, console, mobile, VR and web</span></div>
+<div><b>9 studios</b><span>directed at once as UX Director at AppLovin</span></div>
+<div><b>5 runtimes</b><span>Unreal, Unity, Godot, PlayCanvas and web</span></div>
+</div>
+<div class="pt-about">
+<div><h3>Background</h3><p>Studio roles at Piranha Games (MechWarrior 5), Offworld, Phoenix Labs, Frima Studio and AppLovin. Agency work for Riot Games, Sony, Tencent, Universal Studios, Hasbro and Twitch. Consulting for enterprise and government training simulation clients since 2025.</p><a href="index.html#experience">See my full experience ↗</a></div>
+<div><h3>How I work</h3><p>Daily with engineers and producers, early with subject experts, and in code when a prototype answers the question faster than a meeting. Design files, components and source are handed over clean.</p><a href="services.html">See services and process ↗</a></div>
+<div><h3>What people say</h3><p>Eleven recommendations from managers, clients and teammates are public on LinkedIn, and my UX work is available as a deck.</p><a href="https://www.linkedin.com/in/remicouture/details/recommendations/" target="_blank" rel="noopener">Read the recommendations ↗</a></div>
+</div>
+</section>
+
+<section class="pt-contact" aria-labelledby="cta-title"><h2 id="cta-title">Worth a 20-minute conversation?</h2><p>I can walk your team through any example here, the decisions behind it, and how I would approach one learner journey in your platform. If someone else owns product or learner experience, I am glad to be pointed to them. I work remotely from Greater Montreal with teams worldwide.</p>
+<div class="pt-actions"><button class="button button-primary" type="button" data-reveal-email>Email me ↗</button><a class="button" href="https://www.linkedin.com/in/remicouture/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a><a class="button" href="presentations/remi-couture-ux-work-short.pdf" target="_blank" rel="noopener">UX deck (PDF) ↗</a><a class="button" href="index.html">Résumé ↗</a></div>
+</section>
+<footer class="pt-foot"><p>This page was prepared by Remi Couture as an independent proposal for the team at Cloud Range. It is not affiliated with or endorsed by Cloud Range; company and product names belong to their owners. The examples are my own games, prototypes and credited studio work, shown with sample content.</p></footer>
+</main>
+</body></html>

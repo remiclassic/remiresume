@@ -1,0 +1,46 @@
+{
+  "slug": "hack-the-box",
+  "company": "Hack The Box",
+  "industry": "Hands-on cyber upskilling",
+  "metaDescription": "Work examples and a proposal from Remi Couture for Hack The Box and LetsDefend: hands-on lab interfaces, SOC simulation and debrief UX, designed and built.",
+  "hero": {
+    "headline": "Hands-on labs and SOC practice,",
+    "headlineAccent": "clear from brief to debrief.",
+    "intro": "I am a senior UX/UI designer who also builds. I come from 20 years of game UI, where dense, time-critical screens have to be readable at a glance. Below are SOC and investigation training games and a lab console prototype I designed and built, chosen for how closely they sit to offensive labs on one side and LetsDefend-style SOC simulation on the other.",
+    "media": {"type": "video", "src": "portfolio-media/my-games/soc.mp4", "poster": "portfolio-media/my-games/soc.jpg", "alt": "SOC Dashboard Challenge gameplay: an active case with login, endpoint and outbound traffic evidence panels and a timeline", "caption": "SOC Dashboard Challenge: A Strange Login. My own training game, recorded from the working build"}
+  },
+  "context": [
+    {"title": "What I see", "text": "With LetsDefend joining, one platform now serves the person popping a shell and the person working an alert queue. Both need the same thing from the interface: the task, the evidence and the next action in view, and a result that explains itself."},
+    {"title": "Where I fit", "text": "Game UI is the craft of keeping complex systems legible under time pressure. I bring that to lab consoles, SOC simulation views, scoring and debriefs, and I can carry a design into React and TypeScript myself."},
+    {"title": "About the examples", "text": "These are my own games and prototypes, shown under neutral branding with sample content. None of it is work for Hack The Box or LetsDefend. The footage is recorded from working builds."}
+  ],
+  "examplesTitle": "Four pieces of work, from the lab console to the SOC debrief.",
+  "examplesIntro": "The first two are about the hands-on learning interface around a lab. The last two are about SOC work: triage, investigation, and feedback that judges reasoning instead of only the final answer.",
+  "examples": [
+    {"eyebrow": "Hands-on interface", "title": "Mission Control: the lab console", "relevance": "A hands-on lab loses people in the gaps: waiting for an environment to start, tabbing away to re-read the task, wondering if a hint is worth it. This prototype is my answer to those gaps.", "body": "A working front-end prototype of a cyber training hub and its mission console. The task, the progress and the terminal share one screen. Starting a mission is a single button whose label is the state, because spinning up a live environment takes time and can fail.", "points": ["Idle, loading, ready, continue: four labels on one control, with progress inside it", "Answer box and hint sit under the task, so the learner never leaves the terminal view", "First-run tutorial of three steps, completed by doing each one", "Built in React, TypeScript, Vite and Tailwind with sample data"], "media": {"type": "image", "src": "portfolio-media/mission-control/07-mission-console.webp", "alt": "Mission console prototype: learning modules rail, answer box with hint and check buttons, and a terminal showing packet analysis", "caption": "Mission console, from my working prototype (sample content)"}, "link": {"label": "Read the Mission Control case study", "href": "cyber-games.html"}},
+    {"eyebrow": "Debrief UX", "title": "A debrief that accounts for the score", "relevance": "A grade with no explanation teaches nothing, whether the session was a single lab or a SOC shift. This is the debrief I specified for the same prototype.", "body": "The debrief shows the grade, then accounts for it: what was deducted for hints, wrong attempts and time, and what was earned for first-try accuracy and streaks. Progress is split into a player level for motivation and work-role XP for meaning, so one mission can count toward more than one role.", "points": ["Letter grade with four time bands, from optimal to failed", "Work-role XP broken down per role, such as Cyber Defense Analyst and Incident Responder", "Three exits: leave, retry or next mission. A fail still awards partial XP and points to review material"], "media": {"type": "image", "src": "portfolio-media/mission-control/spec-mission-debrief.webp", "alt": "Mission debrief design spec: grade, duration bands, points deducted, bonus points earned and work-role XP", "caption": "Mission debrief, design spec from the Mission Control prototype"}},
+    {"eyebrow": "SOC simulation", "title": "Incident Triage Race: The Busy Morning", "relevance": "Working an alert queue is the core loop of a SOC simulator. This game isolates the judgement inside that loop: which alert matters, and why.", "body": "An alert board where the learner sets priority from evidence and business impact, links alerts that belong to one incident, and revises when new facts arrive. The quietest alert in the queue turns out to be the serious one, and the game explains why after the call.", "points": ["The severity tag is never accepted as a justification", "Revising on new evidence is rewarded. Needless escalations cost points", "Time is reported separately from the score"], "media": {"type": "video", "src": "portfolio-media/my-games/triage.mp4", "poster": "portfolio-media/my-games/triage.jpg", "alt": "Incident Triage Race gameplay: an alert triage board", "caption": "My own training game. Real gameplay from the working build"}, "link": {"label": "See all eight training games", "href": "cyber-games.html"}},
+    {"eyebrow": "Investigation", "title": "Query Hunt: Unusual Access", "relevance": "A SIEM-style environment asks learners to query logs and then say what the result proves. The second half is where feedback design matters most.", "body": "A log investigation with real SQL in the browser. The learner filters, aggregates and joins log tables, collects evidence cards, then states a conclusion. The game separates a suspicious observation from a confirmed finding and stops the learner from over-claiming.", "points": ["Equivalent queries written differently are accepted", "A right conclusion without its evidence scores zero", "Hints are counted, never deducted"], "media": {"type": "video", "src": "portfolio-media/my-games/queryhunt.mp4", "poster": "portfolio-media/my-games/queryhunt.jpg", "alt": "Query Hunt gameplay: SQL log investigation", "caption": "My own training game. Real gameplay from the working build"}}
+  ],
+  "offer": {
+    "title": "Three ways I could help the product team.",
+    "intro": "These are starting hypotheses based on what is public about Hack The Box and LetsDefend, not assumptions about your roadmap. I would rather hear where learners and enterprise admins really get stuck.",
+    "items": [
+      {"title": "Hands-on learning interfaces", "text": "The screens around a lab or module: environment start and failure states, task and terminal layout, hints, progress and what to do next, designed as one flow for a first-time learner and a returning one."},
+      {"title": "SOC simulation and debrief UX", "text": "Alert queue, case view, evidence and playbook steps laid out for reading under load, followed by a debrief that shows the analyst which decision cost them and what a stronger call looked like."},
+      {"title": "Prototype to production", "text": "Clickable prototypes in days to test a direction with real learners, then production front-end work in React and TypeScript inside your repository, with clean handover."}
+    ]
+  },
+  "plan": {
+    "title": "Start small. Scale when it works.",
+    "steps": [
+      {"title": "A paid UX review", "text": "I review one journey, for example a learner's first SOC alert from queue to debrief, and return a prioritised list of fixes with annotated screens."},
+      {"title": "One journey, designed and running", "text": "I design and prototype the highest-value fix from that review so your team can test it with real learners before committing engineering time."},
+      {"title": "Embedded through production", "text": "I join your sprints as the designer who also ships front end, across the offensive and defensive sides of the platform."}
+    ]
+  },
+  "cta": {
+    "title": "Worth a 20-minute conversation?",
+    "text": "I can walk you through any example on this page, the decisions behind it, and how I would approach one learner journey in your product. I work remotely from Greater Montreal with teams worldwide."
+  }
+}

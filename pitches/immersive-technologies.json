@@ -1,0 +1,46 @@
+{
+  "slug": "immersive-technologies",
+  "company": "Immersive Technologies",
+  "industry": "Mining operator training",
+  "metaDescription": "Work examples and a proposal from Remi Couture for Immersive Technologies: trainee-facing simulator UI, trainer tools and debriefs, designed and built in engine.",
+  "hero": {
+    "headline": "Simulator screens an operator",
+    "headlineAccent": "can read from the seat.",
+    "intro": "I design and build the interface layer around complex machines and training: system status, the briefing before a session, the feedback during it, and the debrief after. Below is shipped vehicle UI from MechWarrior 5 and my own training prototypes, chosen for how they map to operator training on equipment simulators.",
+    "media": {"type": "video", "src": "portfolio-media/disciplines/build-trailer.mp4", "poster": "portfolio-media/disciplines/build-trailer-poster.jpg", "alt": "Timelapse of a menu being implemented in the Unreal Engine widget editor with controller navigation", "caption": "Motion and implementation timelapse: a menu built in Unreal Engine UMG"}
+  },
+  "context": [
+    {"title": "What I see", "text": "Your simulators put a trainee in a replica cab while a trainer runs the session and the debrief. The on-screen layer is where the trainee learns what they did and where the trainer spends attention, often across several sessions at once."},
+    {"title": "Where I fit", "text": "Game UI is the craft of making dense machine and mission data readable at a glance. I bring that to trainee guidance, trainer tools, scoring and debriefs, and I implement what I design in engine."},
+    {"title": "About the examples", "text": "MechWarrior 5 is shipped studio work. The training pieces are my own prototypes and games on cyber subjects, shown for their structure. I have no mining credits and do not claim any."}
+  ],
+  "examplesTitle": "Four pieces of work that map to a simulator session.",
+  "examplesIntro": "They follow the order of a session: the machine and its state, the briefing, the result explained, and practice where a mistake has a visible consequence. The subject matter differs from mining. The interface problems are close.",
+  "examples": [
+    {"eyebrow": "Machine status / shipped, Unreal", "title": "MechWarrior 5: mech bay", "relevance": "A trainee has to connect a number on a screen to a part of a very large machine. This screen solves that problem for a vehicle with many components and damage states.", "body": "Shipped work as UX/UI designer at Piranha Games. Component labels anchor to the machine itself, and the panels beside it expose repair status, cost and time, so an abstract maintenance decision points at a visible part.", "points": ["System data tied to the component it describes", "Dense status tables that still scan top to bottom", "Designed and carried through in Unreal with UI engineers"], "media": {"type": "image", "src": "portfolio-imgs/mw5-mechbay.png", "alt": "MechWarrior 5 mech bay screen with component callouts on the machine and a repair status panel", "caption": "Mech bay, MechWarrior 5: Mercenaries (Piranha Games)"}, "link": {"label": "See the MechWarrior 5 case study", "href": "portfolio-showcase.html#mechwarrior/flow"}},
+    {"eyebrow": "Pre-session briefing / shipped, Unreal", "title": "MechWarrior 5: mission briefing", "relevance": "Before a scenario starts, an operator needs the task, the site conditions and the machine on one screen. A briefing tool such as SimMentor carries the same job.", "body": "Mission details, terrain map, environment conditions and the assigned machines share one view, with objectives listed in priority order. The player reviews the conditions of the job beside what they are taking into it.", "points": ["Context stays beside the commitment", "Primary and optional objectives separated clearly", "Weather, terrain and time of day shown before launch"], "media": {"type": "image", "src": "portfolio-imgs/mw5-mission.png", "alt": "MechWarrior 5 mission briefing screen with terrain map, contract terms, environment and objectives", "caption": "Mission briefing, MechWarrior 5: Mercenaries (Piranha Games)"}},
+    {"eyebrow": "Debrief and scoring / own prototype", "title": "Mission Control: the debrief", "relevance": "A score an operator cannot trace back to their own actions teaches nothing. This is how I account for a result on one screen.", "body": "Part of my own mission-control prototype for a cyber range. The debrief shows a grade, then explains it: time bands from optimal to failed, points deducted by cause, bonus points earned, and progression. The subject is cyber, the structure is general.", "points": ["A grade followed by the reasons for it", "Deductions grouped in plain categories", "A clear route to try again"], "media": {"type": "image", "src": "portfolio-media/mission-control/spec-mission-debrief.webp", "alt": "Mission debrief design spec with a grade, duration bands, points deducted and bonus points earned", "caption": "Debrief design spec from my mission control prototype, sample content"}, "link": {"label": "See the full case study", "href": "cyber-games.html"}},
+    {"eyebrow": "Feedback in the loop / own game", "title": "Network Defense: Keep Finance Online", "relevance": "Shows the loop simulator training depends on: act, watch the consequence on a live system, then read why it happened.", "body": "A short strategy game I designed and built. The learner makes a decision, watches it succeed or fail on live traffic, and gets a debrief that replays their choices. The numbers in the feedback come from the simulation, so the explanation matches what the learner did.", "points": ["Three rounds and a debrief in about five minutes", "32 tests prove the lazy strategy cannot win", "Playable in the browser today"], "media": {"type": "video", "src": "portfolio-media/my-games/network-defense.mp4", "poster": "portfolio-media/my-games/network-defense.jpg", "alt": "Network Defense gameplay on an isometric network map", "caption": "Real gameplay from the working build"}, "link": {"label": "Play it in the browser", "href": "training-demos/network-defense/index.html"}}
+  ],
+  "offer": {
+    "title": "Three ways I could help your simulator team.",
+    "intro": "These are starting hypotheses based on what is public about your products, not assumptions about your roadmap or how SimControl is built. I would rather hear where trainees and trainers lose time today.",
+    "items": [
+      {"title": "Trainee-facing simulator UI", "text": "On-screen guidance, alerts and in-session feedback designed for someone seated at the controls with their eyes on the pit: large, sparse, and clear about what to correct next."},
+      {"title": "Trainer tools and debrief", "text": "Session setup, live monitoring and debrief screens designed as one flow, so a trainer running several simulators sees who needs attention and can explain each result."},
+      {"title": "Built in your engine", "text": "I prototype in days and implement UI in engine, with experience in Unreal UMG and CommonUI, Unity, and React and TypeScript, working inside your repository with clean handover."}
+    ]
+  },
+  "plan": {
+    "title": "Start small. Scale when it works.",
+    "steps": [
+      {"title": "A paid UX review", "text": "I review one journey, for example a trainer setting up, running and debriefing a session, and return prioritised fixes with annotated screens."},
+      {"title": "One journey, designed and running", "text": "I design and prototype the highest-value fix, such as the debrief or the in-session guidance, so your trainers can test it with real operators."},
+      {"title": "Embedded through a release", "text": "I join your team for a release cycle as the UI member who carries design through to implemented, tested screens."}
+    ]
+  },
+  "cta": {
+    "title": "Worth a 20-minute conversation?",
+    "text": "I can walk you through any example on this page, the decisions behind it, and how I would approach one trainee or trainer journey in your simulators. I work remotely from Greater Montreal with teams worldwide."
+  }
+}

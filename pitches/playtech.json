@@ -1,0 +1,47 @@
+{
+  "slug": "playtech",
+  "company": "Playtech Live",
+  "industry": "Live casino and game shows",
+  "metaDescription": "Work examples and a proposal from Remi Couture for Playtech Live: fast interactive prototypes of live game interface overlays, built in web tech.",
+  "hero": {
+    "headline": "Live game overlays, prototyped",
+    "headlineAccent": "before the studio is booked.",
+    "intro": "I design game interfaces and build them in web tech. For a live format that means a working overlay you can click through early: round state, the countdown, bet confirmation and the result, tested for readability before anyone builds a set. Below is work of mine chosen for timed decisions, feedback and small screens.",
+    "media": {"type": "video", "src": "portfolio-media/my-games/triage.mp4", "poster": "portfolio-media/my-games/triage.jpg", "alt": "Incident Triage Race, a timed decision game, recorded from the working browser build", "caption": "One of my own timed decision games, recorded from the working browser build. A training game, not a casino product."}
+  },
+  "context": [
+    {"title": "What I see", "text": "Formats like Adventures Beyond Wonderland and Family Feud Live put a wheel, a host, bonus rounds and a betting window on one screen. The overlay has to tell a player what is open, what they staked and what just happened, in a glance."},
+    {"title": "Where I fit", "text": "Twenty years of game UI, including shipped HUD and systems work in Unreal. I build what I design in React and TypeScript, so a format idea can become something clickable in days."},
+    {"title": "About the examples", "text": "I have no live casino or real-money gaming credits, and I will not pretend otherwise. These are my own games, a shipped studio credit and one labelled concept, picked for transferable craft."}
+  ],
+  "examplesTitle": "Five pieces of work that map to a live game overlay.",
+  "examplesIntro": "None of these is a casino game. Each one shows a part of the overlay problem: a visible clock, a clear commitment step, reward feedback that reads on a phone, and one interface that takes several skins.",
+  "examples": [
+    {"eyebrow": "Decisions against a clock", "title": "Phishing Speed Drill", "relevance": "A betting window is a timed decision with a visible clock. This game is built around the same pressure: a timer, a streak, a score, and three large actions that stay in the same place every round.", "body": "One of eight browser games I designed and built for cyber training. The player works through an inbox against a countdown, picks an action, and gets an immediate explanation of the result. Each game is a static web page with no install.", "points": ["Timer, progress, streak and score share one status bar that reads in a glance", "Primary actions are large, labelled and mapped to single keys", "209 automated tests across the eight games, all passing"], "media": {"type": "video", "src": "portfolio-media/my-games/phishing.mp4", "poster": "portfolio-media/my-games/phishing.jpg", "alt": "Phishing Speed Drill gameplay showing a countdown, streak and score above an inbox with three action buttons", "caption": "My own game. Real gameplay from the working build."}, "link": {"label": "See all eight games", "href": "cyber-games.html"}},
+    {"eyebrow": "Reward feedback on mobile", "title": "Tropic Tumble", "relevance": "Game show bonus rounds live on anticipation and payoff. This is my own casual game, where merges, level ups and an animated chest carry the same job, on a phone screen.", "body": "A mobile merge game I designed and built end to end: rules, levels, economy, interface, sound and code. One build re-lays itself out for small phones, tall phones and tablets, and runs in the browser with no engine download.", "points": ["A wrong move gets a wobble and a line saying why, not a silent failure", "Timed events and a pass screen, designed as complete systems", "Touch first, built on pointer input"], "media": {"type": "video", "src": "tropictumble/media/trailer.mp4", "poster": "tropictumble/media/trailer-poster.webp", "alt": "Tropic Tumble trailer showing the title art of a tropical merge game", "caption": "My own game, on Google Play. Trailer cut from the running build."}, "link": {"label": "Play it in the browser", "href": "tropictumble/index.html"}},
+    {"eyebrow": "One overlay, several skins", "title": "Live interactive HUD demo", "relevance": "A provider that ships both network tables and bespoke operator formats needs one overlay structure that takes a new look without being rebuilt. This demo shows that separation working.", "body": "On my services page there is a game HUD running in the browser, not a recording. You can switch screens, change between three skins, scale the HUD, turn on reduced motion and drive it with keyboard or gamepad.", "points": ["Three skins on one component structure", "HUD scale, subtitles and reduced motion as live settings", "States such as a cooldown ring drawn, named and specified"], "media": {"type": "image", "src": "services-assets/media/services/components/cooldown-ring.webp", "alt": "A circular cooldown ring UI component with a flame icon, a key prompt and a ready label", "caption": "Cooldown ring, one of the UI components shown on my services page"}, "link": {"label": "Try the live demo", "href": "services.html#lab"}},
+    {"eyebrow": "Commitment and closed windows", "title": "Current: wallet and exchange", "relevance": "Placing a stake and missing a closed window are the two moments where a player most needs the interface to be exact. This concept treats the equivalent moments in a money product.", "body": "An independent concept for a fictional fintech product, not client work. Amount, fee and total stay distinct, review is a separate step before confirmation, and an expired quote keeps the draft visible while it blocks the action and says that nothing was placed.", "points": ["An expired state is recoverable and never submits on its own", "The disabled action explains itself in plain words", "Independent concept, all figures illustrative"], "media": {"type": "image", "src": "portfolio-imgs/products/exchange.png", "alt": "Exchange screen concept with a price chart, an order panel, a quote expired warning and a disabled confirm button", "caption": "Independent concept. Fictional product, illustrative prices."}, "link": {"label": "See it in the portfolio", "href": "portfolio.html"}},
+    {"eyebrow": "Shipped studio credit", "title": "MechWarrior 5: Mercenaries", "relevance": "Included as proof of shipped work on dense game screens rather than as a close match. Many options, their details and live status have to share one view without the player losing the thread.", "body": "UX/UI work at Piranha Games on a shipped Unreal title. On this screen a persistent navigation frame holds contract listings, planet information and supporting resources, with each contract tied to its location.", "points": ["Credited studio work on a shipped Unreal game", "Options, context and status readable on one screen"], "media": {"type": "image", "src": "portfolio-imgs/s-image21.png", "alt": "MechWarrior 5 star map screen with a contract list linked to points on a planet and a resources panel", "caption": "MechWarrior 5: Mercenaries, Piranha Games. Planet details screen."}}
+  ],
+  "offer": {
+    "title": "Three ways I could help a live format team.",
+    "intro": "These are starting hypotheses based on what is public about your studios and game shows, not assumptions about your roadmap or your tooling. I would rather hear where prototyping is slow today.",
+    "items": [
+      {"title": "Interactive overlay prototypes", "text": "A clickable web prototype of one format's overlay with simulated round state: betting open, closing, closed, result and payout feedback. Something to react to in a format review, on desktop and phone."},
+      {"title": "Readability under time pressure", "text": "A review of an existing overlay against the clock: what a player can read in the last seconds of a window, on a small screen, with video behind the interface. Annotated screens and prioritised fixes."},
+      {"title": "Motion and feedback specs", "text": "Timer, confirmation, win and bonus trigger feedback designed as a set, with timing and states specified so your front-end team can implement them without guessing."}
+    ]
+  },
+  "plan": {
+    "title": "Start small. Scale when it works.",
+    "steps": [
+      {"title": "One overlay review or prototype", "text": "A fixed-price review of one live game's interface, or a small interactive prototype of one new mechanic, delivered in days."},
+      {"title": "One round, start to finish", "text": "I design and prototype a full round for one format, from window opening to result, so your team can test it with players or operators."},
+      {"title": "Embedded with the format team", "text": "I join your sprints as the UI designer who also builds, taking new formats from sketch to a prototype your engineers can read."}
+    ]
+  },
+  "cta": {
+    "title": "Worth a 20-minute conversation?",
+    "text": "I can walk you through any example here, the decisions behind it, and how I would prototype one round of one of your formats. Your team knows live casino and its rules; I bring interface craft and speed. I work remotely from Greater Montreal with teams worldwide."
+  }
+}

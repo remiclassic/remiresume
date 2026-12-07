@@ -1,0 +1,86 @@
+{
+  "slug": "simspace",
+  "company": "SimSpace",
+  "industry": "Cyber range platform",
+  "metaDescription": "Work examples and a proposal from Remi Couture for SimSpace: range dashboards, exercise views and training modules, designed and built by one senior UX/UI designer.",
+  "hero": {
+    "headline": "A realistic range is dense.",
+    "headlineAccent": "The interface should not be.",
+    "intro": "I design and build interfaces for training and simulation: the hub where an exercise starts, the live view a team works in, and the debrief that accounts for the result. Below are working prototypes and games I made, plus shipped game UI, chosen for how closely they sit to a platform that joins learning, testing and performance measurement in one range.",
+    "media": {"type": "video", "src": "portfolio-media/mission-control/mission-control.mp4", "poster": "portfolio-media/mission-control/mission-control.jpg", "alt": "Walkthrough of a mission control prototype for a cyber range, recorded from the working front end", "caption": "Mission control prototype for a cyber range: my own work, recorded from the working build"}
+  },
+  "context": [
+    {"title": "What I see", "text": "Your public material describes one platform for live-fire exercises, testing, validation and performance measurement, with an AI agent for building ranges. That is a lot of state for one operator, one learner and one manager to read, each from a different seat."},
+    {"title": "Where I fit", "text": "Game UI is the craft of making dense, time-critical systems readable at a glance. I have done it for 20 years, on shipped games and on training simulation products, and I build what I design in React and TypeScript or in engine."},
+    {"title": "About the examples", "text": "The cyber pieces are my own games and prototypes, shown under neutral branding with sample content. MechWarrior 5 is credited studio work. I have not worked on your platform, and nothing here uses your product."}
+  ],
+  "examplesTitle": "Five pieces of work, picked for a range platform.",
+  "examplesIntro": "Ordered by how directly they map to a cyber range: an investigation dashboard, starting an environment, explaining a score, a short training module, and a mission briefing from a shipped mech simulation game.",
+  "examples": [
+    {
+      "eyebrow": "Dashboard under time pressure",
+      "title": "SOC Dashboard Challenge: A Strange Login",
+      "relevance": "A range dashboard has the same job as this screen: put several evidence sources side by side so an analyst can tell which signal separates two explanations, while a clock runs.",
+      "body": "An investigation case I designed and built. Login activity, endpoint events and outbound traffic sit in three panels above one evidence timeline. Each extra lookup costs time on the case clock, and the learner has to cite evidence before deciding how to respond.",
+      "points": ["Partial signals are labelled as partial, so nothing reads as more certain than it is", "Each call is judged on what the learner knew at the time, not on how the case ended", "13 tests prove that no single blind opening wins in both variants of the case"],
+      "media": {"type": "video", "src": "portfolio-media/my-games/soc.mp4", "poster": "portfolio-media/my-games/soc.jpg", "alt": "SOC Dashboard Challenge gameplay showing three evidence panels and an evidence timeline", "caption": "My own game. Real gameplay recorded from the working build"},
+      "link": {"label": "See all eight games", "href": "cyber-games.html"}
+    },
+    {
+      "eyebrow": "Starting an environment",
+      "title": "Mission Control: one button that tells the truth",
+      "relevance": "Launching a range exercise means standing up a live environment, which takes time and can fail. How that wait is shown decides whether people trust the product or reload the page.",
+      "body": "A prototype hub for a gamified cyber range, designed and built by me as a working front end. The mission list, the map markers and the current objective card stay in fixed places, and the whole launch process lives in a single control whose label is the state.",
+      "points": ["Idle, loading, ready, continue: four labels on one control, with progress shown inside it", "A long press aborts a launch, and rapid repeat clicks are caught and explained", "Locked missions say why they are locked", "First-run tutorial completes by doing each step on the live screen"],
+      "media": {"type": "image", "src": "portfolio-media/mission-control/06-load-mission-loading-state.webp", "alt": "Mission control hub with a mission list, a map with numbered markers, and an objective card whose button reads Loading", "caption": "My own prototype, sample data. The start button in its loading state"},
+      "link": {"label": "Open the live prototype", "href": "training-demos/mission-map/index.html"}
+    },
+    {
+      "eyebrow": "Performance measurement",
+      "title": "Mission debrief: explain the score",
+      "relevance": "If a range is used to measure readiness, the score screen is the product for the person who has to act on it. A grade with no account of itself teaches nothing.",
+      "body": "A design spec from the same prototype. The debrief shows the grade, then accounts for it in plain categories: time band, points lost to hints and wrong attempts, bonuses earned. Progress is split into a player level for motivation and work-role XP for meaning.",
+      "points": ["Four time bands, from optimal to failed, with the actual duration beside them", "One mission can advance several work roles, shown as a breakdown per role", "Three exits: leave, retry, or go to the next mission"],
+      "media": {"type": "image", "src": "portfolio-media/mission-control/spec-mission-debrief.webp", "alt": "Mission debrief screen with a letter grade, time bands, points deducted, bonus points and work-role XP", "caption": "My own design spec for the mission debrief, sample content"}
+    },
+    {
+      "eyebrow": "Short training module",
+      "title": "Network Defense: Keep Finance Online",
+      "relevance": "A sample of the kind of single-skill module that could sit beside a full exercise: a warm-up before a live-fire event, or a tailored piece for one client audience.",
+      "body": "An isometric strategy game I designed and built about routes, dependencies and access rules. The learner writes a rule, watches it succeed or fail on live traffic, then reads a debrief that replays the decisions. It is a static page with no backend, so it embeds in a course.",
+      "points": ["Three rounds and a debrief in about five minutes", "Scored 40% service delivered, 40% prohibited activity denied, 20% efficiency", "32 tests, including one that proves blanket blocking cannot earn the best result"],
+      "media": {"type": "video", "src": "portfolio-media/my-games/network-defense.mp4", "poster": "portfolio-media/my-games/network-defense.jpg", "alt": "Network Defense gameplay: an isometric network with traffic moving between services", "caption": "My own game. Real gameplay recorded from the working build"},
+      "link": {"label": "Play it in the browser", "href": "training-demos/network-defense/index.html"}
+    },
+    {
+      "eyebrow": "Shipped studio work",
+      "title": "MechWarrior 5: Mercenaries, mission briefing",
+      "relevance": "Evidence that I have carried a dense simulation interface through production with an engineering team, not only prototyped one on my own.",
+      "body": "I was UX/UI Designer at Piranha Games on the front end of this Unreal title, including the UX style guide and implementation with UI engineers. The briefing puts unit loadout, a terrain map, contract terms, conditions and objectives on one screen that leads to a single launch action.",
+      "points": ["Many data types on one screen, with one clear primary action", "A style guide that kept a large front end consistent across screens"],
+      "media": {"type": "image", "src": "portfolio-imgs/mw5-mission.png", "alt": "MechWarrior 5 mission briefing screen with loadout, terrain map, contract terms and objectives", "caption": "MechWarrior 5: Mercenaries, Piranha Games. Credited studio work, mission briefing screen"},
+      "link": {"label": "More shipped work", "href": "services.html"}
+    }
+  ],
+  "offer": {
+    "title": "Three ways I could help your platform team.",
+    "intro": "These are starting hypotheses based on what is public about your product, not assumptions about your roadmap or about what your designers already have in hand. I would rather hear where the friction really is.",
+    "items": [
+      {"title": "Range dashboards", "text": "Exercise status, team activity and scoring views designed so an operator, a participant and a manager each get the reading they need, with clear states for launching, running, degraded and finished."},
+      {"title": "Exercise and simulation UX", "text": "The path from choosing an exercise to briefing, live work and debrief, treated as one flow. Where an AI agent builds or edits a range, the interface should show what it changed and what it is waiting on."},
+      {"title": "Custom training modules", "text": "Short, single-skill modules for a specific client audience: authored scenarios, an explanation for every important mistake, and tests that prove a lazy strategy cannot win. Delivered as static pages or to your content format."}
+    ]
+  },
+  "plan": {
+    "title": "Start small. Scale when it works.",
+    "steps": [
+      {"title": "A paid UX review", "text": "I review one journey in the platform, for example launching and joining an exercise, and return a prioritised list of fixes with annotated screens."},
+      {"title": "One journey, prototyped", "text": "I design the highest-value fix and build it as a clickable front-end prototype, so your team can test it with real range users before committing engineering time."},
+      {"title": "Embedded through production", "text": "I join your sprints alongside your product, UX and engineering people and carry the design through to shipped React and TypeScript, with clean handover."}
+    ]
+  },
+  "cta": {
+    "title": "Worth a 20-minute conversation?",
+    "text": "I can walk you through any example on this page, the decisions behind it, and how I would approach one journey in your platform. If someone else on the team owns this, a pointer to them is just as useful. I work remotely from Greater Montreal with teams worldwide."
+  }
+}

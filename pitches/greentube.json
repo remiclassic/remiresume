@@ -1,0 +1,179 @@
+{
+  "slug": "greentube",
+  "company": "Greentube",
+  "industry": "Online slots and social casino",
+  "metaDescription": "Work examples and a proposal from Remi Couture for Greentube: game UI production capacity, from design through build, by one senior UX/UI designer.",
+  "hero": {
+    "headline": "Extra game UI capacity,",
+    "headlineAccent": "design through build.",
+    "intro": "I am a senior UX/UI designer for games who also writes the front end. Twenty years of game UI across mobile, PC and console, plus games of my own. Below is work I picked for a studio whose catalogue grows on shared mechanics: complete casual games, a full reskin, a React component library and tested web game code.",
+    "media": {
+      "type": "video",
+      "src": "tropictumble/media/trailer.mp4",
+      "poster": "tropictumble/media/trailer-poster.webp",
+      "alt": "Trailer for Tropic Tumble, a mobile sticker merge game designed and built by Remi Couture",
+      "caption": "Tropic Tumble, my own released mobile game. Footage from the build."
+    }
+  },
+  "context": [
+    {
+      "title": "What I see",
+      "text": "A large catalogue built on families such as Diamond Link and Cash Connection, where a proven mechanic returns under new themes. In that model, interface and feedback work repeats with every title, and it has to stay consistent across phones and desktops."
+    },
+    {
+      "title": "Where I fit",
+      "text": "I take a game interface from flow and layout through art, motion and implementation. For a team with a steady release schedule, that could be one external person who can own a title's UI or a shared component set without a handoff in the middle."
+    },
+    {
+      "title": "What I do not claim",
+      "text": "My credits are in video games: casual, mobile, PC and console. I have not shipped a real-money title, so I would work to your game rules, math and compliance requirements, and bring the interface craft and the build."
+    }
+  ],
+  "examplesTitle": "Five pieces of work chosen for a slots and social casino studio.",
+  "examplesIntro": "Two are my own released or in-testing casual games, two are my own front-end work, and one is credited studio work. Each is labelled for what it is. None of it was made for Greentube.",
+  "examples": [
+    {
+      "eyebrow": "Own game, reskinned",
+      "title": "Runefjord: one finished game, a second world",
+      "relevance": "Closest to how a slot family works: the rules and balance stay, the theme changes. This shows how I structure a game so the second title is cheap.",
+      "body": "Runefjord is my sticker merge game Tropic Tumble rebuilt as a Viking game. Rules, levels, economy and code are the same. Stickers, paintings, menus, music, words and store identity are new. It went from a copy of the original to a signed Android build on a Google Play test track in four days.",
+      "points": [
+        "Each new picture was made at the size and shape of the one it replaced, so almost no screen had to be rearranged",
+        "76 new stickers, nine scene paintings and painted menu frames",
+        "A separate app with its own name, icon, save data and store listing"
+      ],
+      "media": {
+        "type": "video",
+        "src": "runefjord/media/trailer.mp4",
+        "poster": "runefjord/media/trailer-poster.webp",
+        "alt": "Trailer for Runefjord, a Viking reskin of the Tropic Tumble merge game",
+        "caption": "Runefjord, my own game, in testing. Footage from the build."
+      },
+      "link": {
+        "label": "Play it and compare with the original",
+        "href": "runefjord/index.html"
+      }
+    },
+    {
+      "eyebrow": "Own game, released",
+      "title": "Tropic Tumble: a complete casual game",
+      "relevance": "Casual game feel on a phone: reward feedback, a chest opening, timed events and a pass. The same moments decide how a win or a bonus round feels.",
+      "body": "A mobile sticker merge game I designed and built end to end: rules, levels, economy, interface, sound and code. It is live on Google Play and playable in the browser. One build measures its space and re-lays itself out for small phones, tall phones and tablets.",
+      "points": [
+        "About 9 MB with no engine download, and it starts before everything has loaded",
+        "Touch first: drag, drop and tap on pointer input, with haptics where supported",
+        "Events, a 28-day season pass, a shop and a guided first session, all wired and working"
+      ],
+      "media": {
+        "type": "image",
+        "src": "tropictumble/media/shot-4-chest.webp",
+        "alt": "Tropic Tumble level up screen with an animated reward chest",
+        "caption": "Level up and chest reward screen, from the released build"
+      },
+      "link": {
+        "label": "Play it in the browser",
+        "href": "tropictumble/index.html"
+      }
+    },
+    {
+      "eyebrow": "Front-end engineering",
+      "title": "A game UI component library in React",
+      "relevance": "For a platform or game front-end team: shared, typed components with every state built are what keep many titles consistent.",
+      "body": "SliceForge React UI is my own library of twenty game interface components, built in React and TypeScript with no UI framework underneath. Each one runs live on my services page with its states, motion and keyboard support, including a reward reveal, a shop card and an XP bar.",
+      "points": [
+        "Motion specified as timing and easing tokens, so the build matches the prototype",
+        "The same component shown in five runtimes, including TypeScript with DOM, CSS, Canvas and WebGL"
+      ],
+      "media": {
+        "type": "image",
+        "src": "services-assets/media/services/components/shop-card.webp",
+        "alt": "Shop card component with rarity, price, discount and buy button",
+        "caption": "Shop card component from my own React library, SliceForge React UI"
+      },
+      "link": {
+        "label": "Use the components live",
+        "href": "services.html"
+      }
+    },
+    {
+      "eyebrow": "Tested web game code",
+      "title": "Network Defense: a browser game with tests",
+      "relevance": "Not a casino game. I include it as evidence of the engineering side: game logic and interface in React and TypeScript, covered by tests.",
+      "body": "One of eight training games I designed and built for the browser with AI-assisted tooling. It is an isometric strategy game with a readable board, evidence panels and a rules editor. The set of eight has 209 passing tests covering the rules of every game, 32 of them here.",
+      "points": [
+        "Tests prove that the lazy strategy cannot earn the best result",
+        "A static page with no backend, playable in the browser"
+      ],
+      "media": {
+        "type": "video",
+        "src": "portfolio-media/my-games/network-defense.mp4",
+        "poster": "portfolio-media/my-games/network-defense.jpg",
+        "alt": "Network Defense gameplay on an isometric board",
+        "caption": "My own game. Real gameplay from the working build."
+      },
+      "link": {
+        "label": "Play it in the browser",
+        "href": "training-demos/network-defense/index.html"
+      }
+    },
+    {
+      "eyebrow": "Credited studio work",
+      "title": "Super Battle Tactics: one structure, three games",
+      "relevance": "Shipped mobile work where one base interface structure carried three titles, which is the same production problem as a game family.",
+      "body": "At DeNA I was UX/UI designer on Super Battle Tactics, TRANSFORMERS: Battle Tactics and Military Masters, three mobile games built on one base structure. Later I was UX Director on the central gaming team at AppLovin, working across nine mobile studios.",
+      "points": [
+        "Wireframes, assets, animation and Unity implementation are part of my mobile studio record",
+        "More credits, including 27 shipped games at Gogii Games, are listed on my services page"
+      ],
+      "media": {
+        "type": "image",
+        "src": "services-assets/media/services/credits/full/super-battle-tactics-4.webp",
+        "alt": "Super Battle Tactics screen with a currency bar, team tabs and a battle button",
+        "caption": "Super Battle Tactics, DeNA. Credited studio work, shipped mobile game."
+      },
+      "link": {
+        "label": "See the full credit list",
+        "href": "services.html"
+      }
+    }
+  ],
+  "offer": {
+    "title": "Three ways I could add capacity.",
+    "intro": "These are hypotheses based on what is public about your catalogue, not assumptions about your roadmap or how your studios are staffed. I would rather hear where the queue really is.",
+    "items": [
+      {
+        "title": "Game UI production",
+        "text": "Interface, feature screens and win feedback for a title or a theme variant, designed and delivered as assets and specs, or built in your game front end if that helps more."
+      },
+      {
+        "title": "Shared UI components",
+        "text": "A component set and motion tokens for the parts every title repeats, such as buttons, meters, popups and reward moments, built in React and TypeScript or to the conventions of your web engine."
+      },
+      {
+        "title": "Lobby and social casino UX",
+        "text": "Flows, onboarding and progression screens for a lobby or a social casino product, prototyped so your team can test them before committing engineering time."
+      }
+    ]
+  },
+  "plan": {
+    "title": "Start small. Scale when it works.",
+    "steps": [
+      {
+        "title": "A paid UI review",
+        "text": "I review the interface of one live title on phone and desktop and return a prioritised list of fixes with annotated screens."
+      },
+      {
+        "title": "One title or one feature",
+        "text": "I design and build the UI for one game or one feature screen inside your pipeline, so you can judge quality, speed and fit."
+      },
+      {
+        "title": "Embedded capacity",
+        "text": "I join your sprints as an external UI designer and front-end developer, working in your repository with a clean handover."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Worth a 20-minute conversation?",
+    "text": "I can walk you through any example on this page and the decisions behind it, and hear where extra UI capacity would help most. I work remotely from Greater Montreal with teams worldwide."
+  }
+}

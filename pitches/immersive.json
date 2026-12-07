@@ -1,0 +1,46 @@
+{
+  "slug": "immersive",
+  "company": "Immersive",
+  "industry": "Cyber exercising and labs",
+  "metaDescription": "Work examples and a proposal from Remi Couture for Immersive: interactive cyber exercises and learner UX, designed and built by one senior UX/UI designer.",
+  "hero": {
+    "headline": "Exercises where every decision",
+    "headlineAccent": "explains itself.",
+    "intro": "I design and build interactive training: the decision in front of the learner, the evidence behind it, and the debrief that accounts for the result. Immersive One brings labs, drills, ranges and crisis simulations into one platform. Below are working games and a prototype of mine that sit close to each of those formats.",
+    "media": {"type": "video", "src": "portfolio-media/my-games/soc.mp4", "poster": "portfolio-media/my-games/soc.jpg", "alt": "SOC Dashboard Challenge: an investigation case with evidence panels, a timeline and a decision area", "caption": "SOC Dashboard Challenge, my own game, recorded from the working build"}
+  },
+  "context": [
+    {"title": "What I see", "text": "One platform now has to serve an analyst in a hands-on lab, a help desk agent in a short drill and an executive in a crisis scenario. Each needs a different pace, and all of them need to know why they scored what they scored."},
+    {"title": "Where I fit", "text": "Game UI is the craft of making dense, time-critical systems readable. I apply it to decision screens, lab consoles, scoring and debriefs, and I build what I design in React and TypeScript."},
+    {"title": "About the examples", "text": "These are my own games and prototypes, shown under neutral branding with sample content. None of this is work for Immersive. The footage is recorded from working builds."}
+  ],
+  "examplesTitle": "Four pieces of work, one for each kind of exercise.",
+  "examplesIntro": "I chose these for range: a decision exercise for non-specialists, a debrief that turns a score into evidence, a hands-on lab in the browser, and a drill for every employee. Each one is my own work and runs today.",
+  "examples": [
+    {"eyebrow": "Decisions under ambiguity", "title": "Cyber Dispatch: First Shift", "relevance": "A crisis scenario asks people to act on incomplete information. This game is built on that tension: every question costs time, and waiting for certainty is not the best run.", "body": "The learner works a dispatcher desk. Reports come in from colleagues, and the learner chooses what to ask, what safe next step to give, and what to hand off. A bad instruction causes visible, recoverable harm, then the learner gets to put it right.", "points": ["Scored in four parts: evidence gathered, priority, guidance and handoff", "Response time is shown but kept out of the score", "24 tests, including one that proves escalating everything scores poorly"], "media": {"type": "video", "src": "portfolio-media/my-games/dispatch.mp4", "poster": "portfolio-media/my-games/dispatch.jpg", "alt": "Cyber Dispatch gameplay: an incoming report, a question list and a handoff panel", "caption": "Cyber Dispatch, my own game, real gameplay from the working build"}, "link": {"label": "See all eight games", "href": "cyber-games.html"}},
+    {"eyebrow": "Debrief and evidence", "title": "Mission Control: the debrief", "relevance": "A readiness platform is only as credible as the score it reports. A learner who cannot see where the points went will not trust the number, and neither will their manager.", "body": "Part of my prototype for the home screen of a gamified cyber training platform. The debrief shows the grade, then accounts for it: points lost to hints, wrong attempts and time, bonuses earned, and XP split by work role so one mission can advance a learner in more than one role.", "points": ["A letter grade with four time bands, from optimal to failed", "Work-role XP shown as a breakdown per role", "Three exits: leave, retry, or play the next mission"], "media": {"type": "image", "src": "portfolio-media/mission-control/spec-mission-debrief.webp", "alt": "Mission debrief screen with a grade, time bands, points deducted, bonus points and work-role XP", "caption": "Mission debrief, a design spec from my Mission Control prototype"}, "link": {"label": "Read the Mission Control case study", "href": "cyber-games.html"}},
+    {"eyebrow": "Hands-on lab", "title": "Query Hunt: Unusual Access", "relevance": "The closest thing here to a hands-on lab: the learner does the real task, with the objective, the tool and the evidence on one screen.", "body": "A log investigation where the learner writes real SQL against synthetic login tables in the browser, pins the evidence the result supports, and is stopped from claiming more than the data shows. Guided blocks are there for people who are new to SQL.", "points": ["Accepts equivalent queries written differently", "Running a query earns nothing by itself: evidence has to be read correctly", "Hints are counted, never deducted"], "media": {"type": "video", "src": "portfolio-media/my-games/queryhunt.mp4", "poster": "portfolio-media/my-games/queryhunt.jpg", "alt": "Query Hunt gameplay: a SQL editor, a challenge prompt and evidence cards", "caption": "Query Hunt, my own game, real gameplay from the working build"}},
+    {"eyebrow": "Whole-workforce drill", "title": "Phishing Speed Drill: The Payroll Request", "relevance": "Exercising people outside the security team needs short sessions that still test judgement, not recall of a policy slide.", "body": "A timed inbox drill. The learner reads the sender, the reply-to and the real link destination, cites the evidence, then decides. A false alarm scores zero, because false alarms slow down real work.", "points": ["Speed bonus only counts after a correct decision", "53 tests prove that always-report and always-safe strategies cannot rate well", "Three to five minutes, as a static page that embeds in a course"], "media": {"type": "video", "src": "portfolio-media/my-games/phishing.mp4", "poster": "portfolio-media/my-games/phishing.jpg", "alt": "Phishing Speed Drill gameplay in a timed inbox", "caption": "Phishing Speed Drill, my own game, real gameplay from the working build"}, "link": {"label": "Play a different game in the browser", "href": "training-demos/network-defense/index.html"}}
+  ],
+  "offer": {
+    "title": "Three ways I could help the exercise experience.",
+    "intro": "These are hypotheses drawn from what is public about Immersive One, not assumptions about your roadmap or your research. Your team knows where learners stall. I would rather start from that.",
+    "items": [
+      {"title": "Learner UX across formats", "text": "One learner journey through a lab, a drill or a crisis scenario, reviewed and redesigned so the objective, the state of play and the next action are always visible."},
+      {"title": "Interactive exercise design", "text": "New exercise mechanics taken from a learning objective to a playable prototype, with authored scenarios, feedback on each important mistake, and scoring that rewards reasoning."},
+      {"title": "Debriefs people can act on", "text": "Results screens for learners and facilitators that explain a score in plain categories, so the evidence behind a readiness report is clear to the person it describes."}
+    ]
+  },
+  "plan": {
+    "title": "Start small. Scale when it works.",
+    "steps": [
+      {"title": "A paid UX review", "text": "I walk one exercise as a first-time learner, from entry to debrief, and return a prioritised list of fixes with annotated screens."},
+      {"title": "One exercise, prototyped", "text": "I design and build a clickable prototype of the highest-value fix, or one new exercise concept, so your team can test it with real learners."},
+      {"title": "Embedded through production", "text": "I join your product team for a set period and carry the design through to shipped front-end code, with clean handover."}
+    ]
+  },
+  "cta": {
+    "title": "Worth a 20-minute conversation?",
+    "text": "I can walk you through any example on this page, the decisions behind it, and how I would approach one exercise in your platform. I have 20 years in game and product UX and work remotely from Greater Montreal with teams worldwide."
+  }
+}

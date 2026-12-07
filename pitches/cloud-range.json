@@ -1,0 +1,106 @@
+{
+  "slug": "cloud-range",
+  "company": "Cloud Range",
+  "industry": "Cyber range training",
+  "metaDescription": "Work examples and a proposal from Remi Couture for Cloud Range: learner-facing interfaces around live-fire missions, from briefing to debrief, designed and built.",
+  "hero": {
+    "headline": "The mission is the hard part.",
+    "headlineAccent": "The screens should not be.",
+    "intro": "I am a senior UX/UI designer with 20 years in games, and I build what I design. A live-fire mission asks a SOC team to think under pressure. The briefing before it, the hub that leads into it and the debrief after it should cost them no thought at all. Below are a mission hub prototype and cyber training games I designed and built, chosen for how closely they sit to that journey.",
+    "media": {"type": "video", "src": "portfolio-media/mission-control/mission-control.mp4", "poster": "portfolio-media/mission-control/mission-control.jpg", "alt": "Walkthrough of my Mission Control prototype, a mission hub for a cyber training platform", "caption": "Mission Control, my own prototype, recorded from the working front end with sample data"}
+  },
+  "context": [
+    {"title": "What I see from outside", "text": "From what is public, your teams reach FlexRange missions, FlexLabs and assessments through the Performance Portal, which recently gained a Metrics Dashboard and a MITRE ATT&CK map. That is a lot of surface for one learner to read between a login and a mission."},
+    {"title": "Where I fit", "text": "Game UI is the craft of making dense, time-critical systems readable at a glance. I apply it to hubs, briefings, scoring and debriefs, and I carry the design into React and TypeScript myself, so nothing is lost in handover."},
+    {"title": "About the examples", "text": "Everything here is my own work: games and prototypes under neutral branding with sample content, recorded from working builds. I have not worked on your products, and none of this uses your content."}
+  ],
+  "examplesTitle": "Five pieces of work, in the order a learner meets them.",
+  "examplesIntro": "Hub, short practice, guided investigation, a playable drill, then the debrief. Each is my own design and build, and each can be watched or tried today. I chose them for the points where a range program depends on interface clarity.",
+  "examples": [
+    {
+      "eyebrow": "The hub before the mission",
+      "title": "Mission Control: one screen that answers what to do next",
+      "relevance": "A portal that holds simulations, labs, assessments and learning plans has to tell each learner which one matters today. This prototype is my answer to that exact screen.",
+      "body": "A home screen for a gamified cyber training platform, designed and built as a working front end. Every element sits in one of three layers: what to do, who you are, and what is happening. The start control is a single button whose label is the state, because starting a mission spins up a live environment that takes time and can fail.",
+      "points": [
+        "Three-step first-run tutorial the learner completes by doing, over the live screen",
+        "One start button with four states: idle, loading, ready, continue",
+        "Learning paths compared in place, with duration and scope shown before commitment",
+        "Built in React, TypeScript, Vite and Tailwind, no game engine"
+      ],
+      "media": {"type": "image", "src": "portfolio-media/mission-control/01-mission-control-default.webp", "alt": "Mission Control default view: mission list on the left, map with numbered markers, current objective card with a Load Mission button", "caption": "Mission Control default state, from my working prototype (sample data)"},
+      "link": {"label": "Read the Mission Control case study", "href": "cyber-games.html"}
+    },
+    {
+      "eyebrow": "SOC practice between missions",
+      "title": "Incident Triage Race: The Busy Morning",
+      "relevance": "Triage under load is what a SOC team comes to a range to practise. A five-minute version keeps the skill warm between scheduled live-fire sessions.",
+      "body": "An alert board where the learner sets priority from evidence and business impact, links alerts that belong to one incident, and revises when new facts arrive. The quietest alert in the queue turns out to be the one that matters, and the game explains why.",
+      "points": [
+        "Scoring never accepts the severity tag as a justification",
+        "Revising on new evidence is rewarded, time is reported separately",
+        "13 tests guard the learning rules"
+      ],
+      "media": {"type": "video", "src": "portfolio-media/my-games/triage.mp4", "poster": "portfolio-media/my-games/triage.jpg", "alt": "Incident Triage Race gameplay: an alert triage board with priority lanes", "caption": "My own game, real gameplay from the working build"}
+    },
+    {
+      "eyebrow": "A warm-up before a hands-on lab",
+      "title": "SOC Dashboard Challenge: A Strange Login",
+      "relevance": "Real tooling in a range is unforgiving for newer analysts. A short guided case can teach the reasoning first, so lab time goes to the tools.",
+      "body": "An investigation case with login, endpoint and outbound traffic evidence on one screen. The learner pays time for each piece of evidence, cites what supports the decision, and responds in proportion while data is leaving. Two variants share the same opening, so pattern matching does not win.",
+      "points": [
+        "Each call is judged on what the learner knew at the time, not on the outcome",
+        "Evidence timeline, decision and reasoning stay visible together",
+        "A static page with no backend, made to embed in a course"
+      ],
+      "media": {"type": "video", "src": "portfolio-media/my-games/soc.mp4", "poster": "portfolio-media/my-games/soc.jpg", "alt": "SOC Dashboard Challenge gameplay: a case view with login activity, endpoint events, outbound traffic and an evidence timeline", "caption": "My own game, real gameplay from the working build"}
+    },
+    {
+      "eyebrow": "Try one yourself",
+      "title": "Network Defense: Keep Finance Online",
+      "relevance": "Live-fire training works because people see consequences. This shows the same loop in miniature, and it is the quickest way to judge my work: play it.",
+      "body": "An isometric strategy game about routes, dependencies and access rules. The learner watches a rule succeed or fail on live traffic, then reads a debrief that replays the decisions. Blocking everything keeps the attacker out and takes the business down with it, and the score says so.",
+      "points": [
+        "Three rounds and a debrief in about five minutes",
+        "Scored 40% service delivered, 40% prohibited activity denied, 20% efficiency",
+        "32 tests, including one proving blanket blocking cannot earn the best result"
+      ],
+      "media": {"type": "video", "src": "portfolio-media/my-games/network-defense.mp4", "poster": "portfolio-media/my-games/network-defense.jpg", "alt": "Network Defense gameplay: an isometric network with traffic flowing between services", "caption": "My own game, real gameplay from the working build"},
+      "link": {"label": "Play it in the browser", "href": "training-demos/network-defense/index.html"}
+    },
+    {
+      "eyebrow": "After the mission",
+      "title": "Debrief and work-role progression",
+      "relevance": "Readiness metrics serve the leader. The learner needs the same data as a debrief that accounts for the score and shows which work role it advanced.",
+      "body": "A design spec from the Mission Control prototype. The debrief shows the grade, then explains it: what was lost to hints, wrong attempts and time, and what was earned. Progress is split into a player level for motivation and work-role XP for meaning, so one mission can advance a learner as a Cyber Defense Analyst and as an Incident Responder.",
+      "points": [
+        "Letter grade with four time bands, from optimal to failed",
+        "Deductions and bonuses listed in plain categories",
+        "Three exits: leave, retry, or play the next mission"
+      ],
+      "media": {"type": "image", "src": "portfolio-media/mission-control/spec-mission-debrief.webp", "alt": "Mission debrief design spec: grade, mission duration bands, points deducted, bonus points earned and work-role XP breakdown", "caption": "Mission debrief, a design spec from my Mission Control prototype (sample data)"},
+      "link": {"label": "See all eight training games", "href": "cyber-games.html"}
+    }
+  ],
+  "offer": {
+    "title": "Three places I could be useful to your team.",
+    "intro": "These are hypotheses drawn from public material about your platform, not claims about your roadmap or your gaps. I have only seen what anyone can see from outside, and I would rather hear where the friction really is.",
+    "items": [
+      {"title": "Learner journey around a mission", "text": "Portal entry, briefing, mission start and debrief designed as one flow, so a team always knows the objective, the state of the environment and the next step. Screens, states, motion and copy."},
+      {"title": "Short practice between sessions", "text": "Single-skill games of three to five minutes that embed in a course as static pages, each with authored scenarios, an explanation for every important mistake, and tests that prove the lazy strategy loses."},
+      {"title": "Prototype to production UI", "text": "Clickable prototypes in days, then front-end work in React and TypeScript inside your repository, with components and specs your engineers can keep using after I leave."}
+    ]
+  },
+  "plan": {
+    "title": "Start small. Scale when it works.",
+    "steps": [
+      {"title": "A paid review of one journey", "text": "I walk one path as a new learner, for example login to first mission to debrief, and return annotated screens with a prioritised list of fixes."},
+      {"title": "One fix, designed and running", "text": "I design and prototype the highest-value item from that list as a working front end your team can put in front of real learners."},
+      {"title": "Embedded through production", "text": "I join your sprints as the UI team member who carries design through to shipped code, working daily with product, content and engineering."}
+    ]
+  },
+  "cta": {
+    "title": "Worth a 20-minute conversation?",
+    "text": "I can walk your team through any example here, the decisions behind it, and how I would approach one learner journey in your platform. If someone else owns product or learner experience, I am glad to be pointed to them. I work remotely from Greater Montreal with teams worldwide."
+  }
+}

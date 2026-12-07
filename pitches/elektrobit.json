@@ -1,0 +1,46 @@
+{
+  "slug": "elektrobit",
+  "company": "Elektrobit",
+  "industry": "Automotive cockpit and HMI software",
+  "metaDescription": "Work examples and a proposal from Remi Couture for Elektrobit: real-time HMI design and prototyping, with game UI craft applied to the cockpit.",
+  "hero": {
+    "headline": "Cockpit screens that",
+    "headlineAccent": "read in a glance.",
+    "intro": "I design and build real-time interfaces in game engines: dense status screens, focus navigation, motion, and the design system underneath. I have no automotive credits and I do not claim automotive safety or standards expertise. What I bring is twenty years of game UI craft, and the examples below are the ones that sit closest to a cluster, a centre display or a head-up display.",
+    "media": {"type": "video", "src": "videos/diagnostic.mp4", "poster": "services-assets/media/services/motion/diagnostic.jpg", "alt": "Starship diagnostic console with subsystem bars, a hull diagram and warning readouts", "caption": "Diagnostic console, a personal motion concept: subsystem status, warnings and repair estimates filling in"}
+  },
+  "context": [
+    {"title": "What I see", "text": "EB GUIDE covers HMI work for instrument clusters, infotainment and head-up displays, and EB civion is publicly described as using Unreal Engine in its HMI stack. That puts cockpit work close to the tools and habits of game UI."},
+    {"title": "Where I fit", "text": "Game UI is the craft of making a complex machine readable while the user is busy doing something else. I design those screens and I build them in Unreal UMG and CommonUI, so a prototype behaves like the real thing."},
+    {"title": "About the examples", "text": "One is credited studio work on a shipped Unreal game. The others are my own plugin, my own component library and my own concept studies. Each is labelled, and none of it is automotive work."}
+  ],
+  "examplesTitle": "Four pieces of work that map to a cockpit HMI.",
+  "examplesIntro": "I picked them for four problems a cockpit shares with a game: showing machine state at a glance, moving focus without a pointer, keeping one design system across surfaces, and keeping overlays quiet over a moving scene.",
+  "examples": [
+    {"eyebrow": "Credited studio work, shipped on Unreal", "title": "MechWarrior 5: a cockpit for complex decisions", "relevance": "A mech is a vehicle with many subsystems, and the player has to judge its condition quickly. That is the nearest thing in my shipped work to vehicle status on a cockpit display.", "body": "UX and UI at Piranha Games. In the mech bay, component labels anchor to the machine itself, and the surrounding panels expose repair status, cost and time. The same visual language carries from a star map to a mission briefing to this maintenance view, so the player stays oriented as the information gets denser.", "points": ["System data connected to the part of the machine it describes", "One navigation frame held across map, briefing and maintenance screens", "Built for Unreal Engine, working with UI engineers through implementation"], "media": {"type": "image", "src": "portfolio-imgs/mw5-mechbay.png", "alt": "MechWarrior 5 mech bay screen with component callouts on a mech and a repair status panel", "caption": "MechWarrior 5 mech bay, Piranha Games. Game title and marks belong to their owners."}, "link": {"label": "See the UX walkthrough", "href": "ux-walkthrough.html"}},
+    {"eyebrow": "My own Unreal plugin, on Fab", "title": "Focusrail: focus navigation for UMG", "relevance": "A cockpit is rarely driven by a pointer. Wherever input comes from buttons or a rotary control, every screen needs a predictable focus order, which is the problem this plugin exists to solve.", "body": "Focusrail is my controller and keyboard navigation plugin for Unreal UMG. It adds focus memory and navigation rails, draws the navigation order on the widget canvas, and includes a Focus Doctor that finds broken navigation before a user does.", "points": ["Navigation order drawn as an overlay on the widget blueprint", "Validation that finds a duplicate navigation order and offers the fix", "A C++ plugin for Unreal Engine 5, available on Fab"], "media": {"type": "video", "src": "portfolio-media/disciplines/build-trailer.mp4", "poster": "portfolio-media/disciplines/build-trailer-poster.jpg", "alt": "Unreal UMG designer showing a menu with a numbered Focusrail navigation order", "caption": "Implementation in Unreal Engine: a sped-up screen-share of my process, with the Focusrail overlay"}, "link": {"label": "Read about Focusrail", "href": "https://www.strategicsloth.com/focusrail/"}},
+    {"eyebrow": "My own component library, running live", "title": "One design system, with motion as tokens", "relevance": "A cockpit programme spreads one visual language across several displays and variants. Components, skins and timing defined once is how that stays consistent.", "body": "The demo at the top of my services page is a live interface, not a video. You can switch screens, change the skin, and drive it with a keyboard or a gamepad. Four timing curves run the whole thing, and the same components are specified for Unreal, Unity, Godot and the web.", "points": ["Three skins on one component set, switched live", "Timing and easing defined as tokens so the build matches the prototype", "Twenty components you can open and use in the browser"], "media": {"type": "image", "src": "services-assets/media/services/components/settings-panel.webp", "alt": "Settings panel component with tabs, sliders, toggles and input prompts", "caption": "Settings panel from SliceForge React UI, my own component library"}, "link": {"label": "Try the live demo", "href": "services.html"}},
+    {"eyebrow": "Concept study, not a released game", "title": "Fieldline: a heads-up overlay over a live scene", "relevance": "A head-up display has the same constraint as a game HUD: the scene behind it matters more than the interface, so every element has to earn its place.", "body": "One of ten complete UI directions I designed in 2026. A heading tape, one objective with distance, a compact map and grouped status bars sit at the edges of the view and leave the centre clear.", "points": ["Heading, objective and distance readable without leaving the scene", "Status grouped by meaning and kept out of the central field of view"], "media": {"type": "image", "src": "services-assets/images/game-ui/fieldline/04-hud.webp", "alt": "Fieldline concept HUD with a heading tape, objective marker, squad list, map and status bars", "caption": "Fieldline HUD, a concept study from my UI collections"}}
+  ],
+  "offer": {
+    "title": "Three ways I could help your cockpit teams.",
+    "intro": "These are starting hypotheses based on what is public about your products, not assumptions about your roadmap or your process. Safety, regulation and standards compliance stay with your experts. I would rather hear where the friction really is.",
+    "items": [
+      {"title": "Real-time HMI prototyping", "text": "Interactive cockpit concepts built in Unreal UMG, with real focus navigation and motion, so a design review looks at behaviour instead of static frames."},
+      {"title": "Design system and motion spec", "text": "Components with every state drawn and named, and transitions specified as timing and easing tokens, ready for your engineers to carry into your toolchain."},
+      {"title": "Demo and showcase interfaces", "text": "Polished interfaces for product demos and trade show cockpits, where the craft of the screen is part of how your tooling is judged."}
+    ]
+  },
+  "plan": {
+    "title": "Start small. Scale when it works.",
+    "steps": [
+      {"title": "A UX review of one flow", "text": "I review one cockpit flow or demo HMI of your choice and return a prioritised list of findings with annotated screens."},
+      {"title": "One journey, prototyped in engine", "text": "I design and build one journey as a running prototype, with focus navigation and motion, for your team to evaluate."},
+      {"title": "Embedded with your HMI team", "text": "I join your sprints and work in your repository alongside your designers and engineers, with a documented handover."}
+    ]
+  },
+  "cta": {
+    "title": "Worth a 20-minute conversation?",
+    "text": "I can walk you through any example on this page, the decisions behind it, and how I would approach one flow in your cockpit work. I work remotely from Greater Montreal with teams worldwide."
+  }
+}
