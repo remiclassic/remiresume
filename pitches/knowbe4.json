@@ -1,0 +1,46 @@
+{
+  "slug": "knowbe4",
+  "company": "KnowBe4",
+  "industry": "Security awareness training",
+  "metaDescription": "Work examples and a proposal from Remi Couture for KnowBe4: awareness-level training games and learner experience design, designed and built by one person.",
+  "hero": {
+    "headline": "Awareness games where the",
+    "headlineAccent": "skill is the controller.",
+    "intro": "I design and build short training games for everyday employees: a suspicious email, an unexpected MFA prompt, a payment request that feels slightly off. Below are working games and a learner-hub prototype I made, chosen for how closely they sit to a security awareness library and the platform that delivers it.",
+    "media": {"type": "video", "src": "portfolio-media/training/film.mp4", "poster": "portfolio-media/training/poster.jpg", "alt": "Short film of my cyber training games, opening on the isometric Network Defense game", "caption": "Short film of my own training games, cut from working builds"}
+  },
+  "context": [
+    {"title": "What I see", "text": "Your library already treats training as something people should want to watch, from The Inside Man to the games in the ModStore. Games are the format where a learner has to make the call, so they are also the hardest to get right."},
+    {"title": "Where I fit", "text": "Twenty years of game UX and UI, including a UX Director role at AppLovin across nine studios. I find the mechanic that is the security skill, design it for a five-minute session, and build it myself."},
+    {"title": "About the examples", "text": "These are my own games and prototypes, shown under neutral branding with sample content. The footage is recorded from working builds. None of it was made for or with KnowBe4."}
+  ],
+  "examplesTitle": "Four pieces of work that map to an awareness program.",
+  "examplesIntro": "I ordered these by how close they are to what an everyday employee is asked to do: judge an email, handle a colleague's report, come back next week, and learn from a mistake instead of being marked wrong.",
+  "examples": [
+    {"eyebrow": "Phishing judgment", "title": "Phishing Speed Drill: The Payroll Request", "relevance": "Simulated phishing tests whether someone clicks. This drills the step before that: reading the sender, the reply-to and the real link destination, and saying which cue decided it.", "body": "A timed inbox where the learner inspects each message, cites up to two cues as evidence, then chooses to report, mark safe or verify by a trusted channel. Legitimate mail is mixed in, so reporting everything is not a winning strategy.", "points": ["A false alarm scores zero, because false alarms slow down real work", "The speed bonus only counts after a correct decision", "53 tests check that always-report, always-safe and always-verify cannot reach the top ratings"], "media": {"type": "video", "src": "portfolio-media/my-games/phishing.mp4", "poster": "portfolio-media/my-games/phishing.jpg", "alt": "Phishing Speed Drill gameplay: an inbox, an open email and an inspector panel for sender, link, tone and request", "caption": "My own game. Real gameplay from the working build"}, "link": {"label": "See all eight games", "href": "cyber-games.html"}},
+    {"eyebrow": "For non-specialists", "title": "Cyber Dispatch: First Shift", "relevance": "Awareness content is for people who are not analysts. This one is about the first safe step and a clean handoff, the part of an incident that belongs to everyone.", "body": "The learner runs a help desk line. Colleagues report things like an MFA prompt they did not start or an emailed request to change payment details. The learner asks the questions that matter, gives a next step, and hands off only what the evidence confirms.", "points": ["Recoverable harm: the learner sees what a bad instruction causes, then gets to put it right", "Response time is shown but kept out of the score", "Sound, motion, larger text and hints are switchable from the top bar"], "media": {"type": "video", "src": "portfolio-media/my-games/dispatch.mp4", "poster": "portfolio-media/my-games/dispatch.jpg", "alt": "Cyber Dispatch gameplay: a chat with a colleague about an unexpected MFA prompt, with questions to ask and a handoff panel", "caption": "My own game. Real gameplay from the working build"}},
+    {"eyebrow": "Platform UX", "title": "Mission Control: the learner hub", "relevance": "A library is only as good as the screen that tells a learner what to do next. This is my prototype of that screen for a gamified training platform.", "body": "A working React front end with sample data: a home screen sorted into what to do, who you are and what is happening, a three-step first-run tutorial, a learning path selector, and a progression panel with skill mastery, quests and achievements.", "points": ["One start button whose label is the state: idle, loading, ready, continue", "Celebrations are inline, about three seconds, and skippable", "A debrief that accounts for the score instead of only showing it"], "media": {"type": "image", "src": "portfolio-media/mission-control/11-player-progression-panel.webp", "alt": "Player progression panel from the Mission Control prototype: XP bar, skill mastery, active quests and achievements", "caption": "Progression panel from my working prototype, sample data"}, "link": {"label": "Try the path and onboarding flows", "href": "training-demos/proto/index.html"}},
+    {"eyebrow": "Playable now", "title": "Network Defense: Keep Finance Online", "relevance": "The topic is more technical than awareness content, but it is the one you can play in your browser today, and it shows how I pace a session and write a debrief.", "body": "An isometric strategy game about routes, dependencies and access rules. The learner watches a rule succeed or fail on live traffic, then reads a debrief that replays the decisions. It is a static page with no backend, built to embed in a course.", "points": ["Three rounds and a debrief in about five minutes", "32 tests, including one that proves blanket blocking cannot earn the best result"], "media": {"type": "video", "src": "portfolio-media/my-games/network-defense.mp4", "poster": "portfolio-media/my-games/network-defense.jpg", "alt": "Network Defense gameplay on an isometric map of gateway, core server and finance nodes", "caption": "My own game. Real gameplay from the working build"}, "link": {"label": "Play it in the browser", "href": "training-demos/network-defense/index.html"}}
+  ],
+  "offer": {
+    "title": "Three ways I could help your studio and platform.",
+    "intro": "These are starting hypotheses based on what is public about your products, not assumptions about your roadmap or your pipeline. I would rather hear where the friction really is.",
+    "items": [
+      {"title": "Gamified awareness content", "text": "Short single-skill games for everyday employees, each with authored scenarios, an explanation for every important mistake, and scoring that cannot be beaten by clicking fast. Designed and built by me, to your standards and packaging."},
+      {"title": "Learner experience UX", "text": "The route from an assigned campaign to a finished module: what is due, what comes next, progress, feedback and recognition. Designed so a busy employee can answer all of that at a glance."},
+      {"title": "Prototype to production", "text": "Playable prototypes in days, so a concept can be judged by playing it. Then production front-end work in React and TypeScript inside your repository, with tests and a clean handover."}
+    ]
+  },
+  "plan": {
+    "title": "Start small. Scale when it works.",
+    "steps": [
+      {"title": "A review or one playable concept", "text": "A paid review of one learner journey or one existing game, returned as annotated screens and prioritised fixes. Or one learning objective turned into a playable prototype."},
+      {"title": "One game or one journey, finished", "text": "I take the strongest result through to a build your team can put in front of real learners, with scenarios, feedback copy and tests."},
+      {"title": "Embedded with your team", "text": "I join your sprints as the designer who also builds, working with your content, product and engineering people through release."}
+    ]
+  },
+  "cta": {
+    "title": "Worth a 20-minute conversation?",
+    "text": "I can walk you through any example on this page, the decisions behind it, and how I would approach one game or one learner journey in your product. I work remotely from Greater Montreal with teams worldwide."
+  }
+}

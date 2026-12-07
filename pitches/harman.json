@@ -1,0 +1,46 @@
+{
+  "slug": "harman",
+  "company": "HARMAN Automotive",
+  "industry": "Digital cockpit and in-cabin HMI",
+  "metaDescription": "Work examples and a proposal from Remi Couture for HARMAN Automotive: real-time and 3D HMI prototyping with game UI craft, built in Unreal Engine.",
+  "hero": {
+    "headline": "Game UI craft for cockpits",
+    "headlineAccent": "that read at a glance.",
+    "intro": "I design real-time interfaces and build them in engine: Unreal UMG and CommonUI, motion, and design systems. My background is 20 years of game UI, not automotive, and I say so plainly. Below is shipped and personal work chosen for how closely it sits to cockpit problems: dense status, 3D context, and navigation without a pointer.",
+    "media": {"type": "video", "src": "portfolio-media/disciplines/build-trailer.mp4", "poster": "portfolio-media/disciplines/build-trailer-poster.jpg", "alt": "Sped-up screen share of a menu being implemented in the Unreal Engine UMG designer with a numbered focus navigation rail", "caption": "Motion and implementation: a sped-up screen share of my process in Unreal Engine"}
+  },
+  "context": [
+    {"title": "What I see", "text": "Your Ready line spreads the cabin across more surfaces: Ready Display, the Ready Vision QVUE windshield display, and Ready Engage with its avatar. Each one has to stay readable in a glance and consistent with the others."},
+    {"title": "Where I fit", "text": "Your HMI services page lists Unreal Engine and Unity among your tools. Those are the engines I work in. I can take an interaction idea to a running, animated prototype without a handover between designer and builder."},
+    {"title": "What I do not claim", "text": "I have no automotive credits and no expertise in automotive safety or standards. Your engineers own that. What I bring is game UI: vehicle status, maps and HUDs that players read while their attention is elsewhere."}
+  ],
+  "examplesTitle": "Four pieces of work that map to a cockpit.",
+  "examplesIntro": "One shipped Unreal game, one Unreal plugin I sell, and two pieces from my own UI library and kits. I picked them for three cockpit questions: how status attaches to a 3D vehicle, how an overlay sits on a live scene, and how a UI is driven without a pointer.",
+  "examples": [
+    {"eyebrow": "Shipped game, Unreal Engine", "title": "MechWarrior 5: vehicle status on a 3D model", "relevance": "A cockpit that shows vehicle state on a 3D model has the same problem this screen solves: tie each number to the part it describes, and keep the detail panel secondary.", "body": "I did UX and UI on MechWarrior 5 at Piranha Games. In the mech bay, component labels anchor to the machine itself, and the surrounding panels expose repair status, cost and time. An abstract maintenance decision becomes a visible part of the vehicle.", "points": ["Callouts anchored to the 3D model, not floating in a list", "Health, time and stock in one scannable table", "One visual language from broad map to dense detail"], "media": {"type": "image", "src": "portfolio-imgs/mw5-mechbay.png", "alt": "MechWarrior 5 mech bay screen with component callouts anchored to a 3D mech and a repair status panel", "caption": "MechWarrior 5 mech bay, Piranha Games. Credited studio work, UX and UI"}, "link": {"label": "See the MechWarrior 5 screens", "href": "portfolio.html"}},
+    {"eyebrow": "My own product, Unreal Engine", "title": "Focusrail: navigation without a pointer", "relevance": "Rotary controllers and steering wheel buttons move focus the way a gamepad does. Broken focus order is hard to see in a design file and obvious in the seat.", "body": "Focusrail is my controller-navigation plugin for UMG, available on Fab. It gives a screen focus memory and explicit navigation rails, and its Focus Doctor finds broken navigation before a player does. The same discipline applies to any UI driven by a knob, a d-pad or keys.", "points": ["Numbered rails make focus order visible in the editor", "Focus Doctor reports controls that cannot be reached", "Built and maintained by me, so I know UMG focus in depth"], "media": {"type": "image", "src": "services-assets/media/services/focusrail-editor.png", "alt": "Unreal Engine widget editor with a numbered Focusrail navigation rail, manual test controls and the Focus Doctor panel", "caption": "Focusrail in the Unreal Engine widget editor. My own plugin"}, "link": {"label": "Focusrail on my studio site", "href": "https://www.strategicsloth.com/focusrail/"}},
+    {"eyebrow": "Own concept, UI kit", "title": "Fieldline HUD: an overlay on a live scene", "relevance": "A windshield or head-up display has to add information to a moving scene without covering it. A game HUD is the closest practice ground I know for that balance.", "body": "A concept screen from Fieldline, one of my own genre UI kits. A heading tape, one objective with its distance, and status blocks held to the edges so the centre of the view stays clear. It is a game concept, not a driving UI, and I show it for the hierarchy.", "points": ["One primary instruction, with distance, near the line of sight", "Status grouped at the edges in consistent blocks", "Bars and numbers paired so a value reads at a glance"], "media": {"type": "image", "src": "services-assets/images/game-ui/fieldline/04-hud.webp", "alt": "Fieldline HUD concept screen with a heading tape, objective marker, squad list, minimap and status bars over a 3D scene", "caption": "Fieldline HUD concept screen, from my own genre UI kits"}, "link": {"label": "See the kits on my services page", "href": "services.html"}},
+    {"eyebrow": "Own library, running in browser", "title": "Live HUD demo and components with real states", "relevance": "A design system for several cabin displays needs components with states, motion and non-pointer input defined once. This is how I build mine.", "body": "My services page has a live interactive HUD: switch screens, change the skin, use a keyboard or plug in a gamepad. The components come from SliceForge React UI, my own library, each with its states, motion and keyboard support. Motion is specified as timing and easing tokens so the build matches the prototype.", "points": ["One component set, re-skinned without rebuilding", "Keyboard and gamepad input alongside pointer", "Timing and easing written as tokens"], "media": {"type": "image", "src": "services-assets/media/services/components/radial-menu.webp", "alt": "Radial menu component with eight segments, one highlighted, and the selected item named in the centre", "caption": "Radial menu from SliceForge React UI, my own component library"}, "link": {"label": "Try the live HUD demo", "href": "services.html"}}
+  ],
+  "offer": {
+    "title": "Three ways I could help your cockpit teams.",
+    "intro": "These are starting hypotheses based on what is public about your Ready products and HMI services, not assumptions about your roadmap or your tools. I would rather hear where prototyping is slow or where a concept is hard to judge on paper.",
+    "items": [
+      {"title": "Real-time HMI prototypes", "text": "An interaction concept built as a running Unreal prototype with real motion and real input, so it can be judged on a bench or in a buck instead of in a slide."},
+      {"title": "3D and glanceable status UI", "text": "Screens that attach vehicle, route or assistant state to a 3D scene and keep hierarchy tight, using what dense vehicle and HUD interfaces in games have taught me."},
+      {"title": "Design system and motion specs", "text": "Components with defined states, focus behaviour for non-pointer controls, and motion written as timing and easing tokens that your HMI developers can implement."}
+    ]
+  },
+  "plan": {
+    "title": "Start small. Scale when it works.",
+    "steps": [
+      {"title": "A small paid prototype", "text": "One cockpit interaction of your choice, designed and built as a running prototype, with a short written rationale your team can challenge."},
+      {"title": "One journey across displays", "text": "I take one driver or passenger journey across cluster, centre and head-up surfaces, with components, states and motion specified."},
+      {"title": "Embedded with your HMI team", "text": "I join your design and HMI development teams as the person who carries UI from concept to in-engine build, inside your process and standards."}
+    ]
+  },
+  "cta": {
+    "title": "Worth a 20-minute conversation?",
+    "text": "I can walk your team through any example on this page and the decisions behind it, and hear which cockpit problem would make a useful first prototype. I work remotely from Greater Montreal with teams worldwide."
+  }
+}

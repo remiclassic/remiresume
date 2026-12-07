@@ -1,0 +1,46 @@
+{
+  "slug": "siemens",
+  "company": "Siemens Digital Industries Software",
+  "industry": "Simulation and digital twin software",
+  "metaDescription": "Work examples and a proposal from Remi Couture for Siemens Digital Industries Software: real-time interfaces that make simulation results explorable.",
+  "hero": {
+    "headline": "Simulation results that people",
+    "headlineAccent": "can explore, not just read.",
+    "intro": "I design and build real-time interfaces: dense system views, live 3D in the browser, and working prototypes a team can click through. My background is game UI, not CAE software, and I say so plainly. Below is the work I think transfers best to simulation results and digital twins that more people need to understand.",
+    "media": {"type": "video", "src": "portfolio-media/mission-control/mission-control.mp4", "poster": "portfolio-media/mission-control/mission-control.jpg", "alt": "Mission control prototype with a live map, mission list and status panels, recorded from the working build", "caption": "My mission control prototype, a browser front end built for a training product, recorded from the working build"}
+  },
+  "context": [
+    {"title": "What I see", "text": "Simcenter models are moving past the analyst's desk. An executable digital twin that runs beside a physical asset is read by operators, managers and customers, and the interface decides how much of the physics they understand."},
+    {"title": "Where I fit", "text": "Game UI is the craft of making a live, complex system readable at a glance and pleasant to manipulate. I apply it to 3D views, status panels and guided flows, and I build what I design in Unreal or in the browser."},
+    {"title": "About the examples", "text": "One is credited studio work on a shipped game. The others are my own products and prototypes. None is engineering software. I chose them for the interaction problems they share with simulation front ends."}
+  ],
+  "examplesTitle": "Four pieces of work that map to explorable simulation.",
+  "examplesIntro": "Each shows one part of the problem: tying data to the machine it describes, putting live 3D in a browser, linking an input to a visible result, and running a real-time world on the web.",
+  "examples": [
+    {"eyebrow": "Credited studio work, shipped", "title": "MechWarrior 5: Mercenaries, mech bay", "relevance": "A digital twin view has the same job as this screen: show the state of each component on the machine itself, with cost and time beside it.", "body": "I was UX/UI designer at Piranha Games on the front end of MechWarrior 5, built in Unreal Engine. In the mech bay, component labels anchor to the 3D mech, and the panels around it expose repair status, cost and time for the selected part.", "points": ["Callouts connect system data to the part it describes", "The selected component's status table sits beside the 3D view, not on another screen", "Designed with a UX style guide and implemented in engine with UI engineers"], "media": {"type": "image", "src": "portfolio-imgs/mw5-mechbay.png", "alt": "MechWarrior 5 mech bay screen with component callouts anchored to a 3D mech and a status table for the left arm", "caption": "Mech bay, MechWarrior 5: Mercenaries (Piranha Games). Credited studio work."}, "link": {"label": "Read the UX walkthrough", "href": "ux-walkthrough.html"}},
+    {"eyebrow": "Own prototype, live in the browser", "title": "Mission Control and the animated globe", "relevance": "A proof of concept persuades faster when a stakeholder can open a link and operate it. This is how I build that kind of front end.", "body": "A prototype of mine for a training platform: a live map of operations, a mission list, event briefings and progression, built as a working TypeScript front end. A companion demo places content on an animated WebGL globe and flies the camera into the selected location.", "points": ["Runs from a URL, with nothing to install", "Spatial view and detail panel stay in sync as the selection changes", "Sample content under neutral branding, built for training rather than engineering"], "media": {"type": "image", "src": "portfolio-media/mission-control/14-global-operation-briefing.webp", "alt": "Mission control prototype showing a world map with markers and an operation briefing panel", "caption": "Mission control prototype, from the working build. Own work with sample content."}, "link": {"label": "Open the animated globe demo", "href": "training-demos/live-globe/demo.html"}},
+    {"eyebrow": "Own tool, WebGL", "title": "SliceForge World Editor", "relevance": "Change an input, watch the 3D result update beside it. That loop is what makes a simulation explorable for someone who did not build the model.", "body": "A web authoring tool I designed and built. The user paints a 2D grid on the left and a 3D world regenerates on the right, with an inspector that reports what was generated and camera modes for walking or flying through it.", "points": ["Input, 3D preview and inspector share one screen", "Dense tool layout for expert users, in the browser"], "media": {"type": "video", "src": "services-assets/media/work/world-editor-demo.mp4", "poster": "services-assets/media/work/world-editor-poster.webp", "alt": "SliceForge World Editor with a painted grid on the left and a generated 3D world on the right", "caption": "SliceForge World Editor, development recording of my own tool"}, "link": {"label": "See it on the services page", "href": "services.html"}},
+    {"eyebrow": "Own game, custom three.js engine", "title": "Norman Ascension", "relevance": "Evidence that I can carry real-time 3D on the web past a demo: rendering, world and interface in one browser build.", "body": "An online medieval dynasty RPG in development, running in a browser-based engine I wrote on three.js. World, rendering and interface are my own work. It is a game, so read it as proof of real-time web craft, not of engineering domain knowledge.", "points": ["Browser-based 3D engine written by me on three.js", "Interface and 3D scene built together, not layered on afterwards"], "media": {"type": "video", "src": "services-assets/media/norman-ascension/hero-loop.mp4", "poster": "services-assets/media/norman-ascension/hero-poster.jpg", "alt": "Norman Ascension in-engine footage of a character facing an abbey on a tidal island", "caption": "In-engine footage from Norman Ascension, my own game in development"}}
+  ],
+  "offer": {
+    "title": "Three ways I could help your simulation teams.",
+    "intro": "These are starting hypotheses based on what is public about Simcenter and the executable digital twin, not assumptions about your roadmap. I would rather hear where the friction really is.",
+    "items": [
+      {"title": "Interactive proof-of-concept front ends", "text": "A browser or game-engine front end for a technology prototype, so a new capability can be operated by the people deciding on it instead of explained in slides."},
+      {"title": "Digital twin interaction design", "text": "Views that tie live or reduced-order model output to the asset it describes: component callouts, state changes, what-if controls, and a clear path from overview to detail."},
+      {"title": "Machine and product interfaces", "text": "Operator and product screens for industrial machinery demonstrators: status at a glance, alarms with a next step, and layouts that hold up on a panel, a tablet or a show floor."}
+    ]
+  },
+  "plan": {
+    "title": "Start small. Scale when it works.",
+    "steps": [
+      {"title": "A review or a small prototype", "text": "I review one results or twin view and return annotated fixes, or I build a small clickable prototype of one idea your team wants to show."},
+      {"title": "One journey, designed and running", "text": "I design and build one complete flow, from loading a model or asset to exploring a result, so it can be tested with real users or shown to customers."},
+      {"title": "Embedded with your team", "text": "I join your sprints as the UI member who carries design through to working code in React and TypeScript or in engine, with clean handover."}
+    ]
+  },
+  "cta": {
+    "title": "Worth a 20-minute conversation?",
+    "text": "I can walk you through any example on this page, the decisions behind it, and how I would approach one view in your product. I have 20 years in game and product UI and work remotely from Greater Montreal with teams worldwide."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "thoroughtec",
+  "company": "ThoroughTec Simulation",
+  "industry": "Mining equipment simulators",
+  "metaDescription": "Work examples and a proposal from Remi Couture for ThoroughTec Simulation: instructor and trainee simulator interfaces, designed and built in engine.",
+  "hero": {
+    "headline": "Simulator screens an instructor",
+    "headlineAccent": "can run at a glance.",
+    "intro": "I design and build the interface around a simulation: exercise setup, the live monitoring view, and the debrief that explains a score. Below are shipped vehicle and systems UI from MechWarrior 5 and training prototypes I built myself, chosen for how closely they sit to operator training on CYBERMINE simulators.",
+    "media": {"type": "video", "src": "portfolio-media/mission-control/mission-control.mp4", "poster": "portfolio-media/mission-control/mission-control.jpg", "alt": "Training mission hub prototype with mission list, briefing console and results screen, recorded from the working build", "caption": "My own training hub prototype, recorded from the working build. The subject is cyber, the flow is brief, run, debrief."}
+  },
+  "context": [
+    {"title": "What I see", "text": "A full-mission simulator earns its value in the session around the cab: an instructor sets up an exercise, watches an operator work, and has to turn a long list of recorded events into coaching that the operator accepts."},
+    {"title": "Where I fit", "text": "Game UI is the craft of making dense machine and mission data readable in real time. I spent years doing that for vehicles and systems in Unreal, and I build what I design inside the engine."},
+    {"title": "About the examples", "text": "MechWarrior 5 is credited studio work at Piranha Games. The training hub and the training game are my own, shown with sample content. None of it was made for or with your products."}
+  ],
+  "examplesTitle": "Four pieces of work that map to a simulator session.",
+  "examplesIntro": "I picked them for the points where interface clarity decides the outcome: reading the state of a machine, briefing an exercise, explaining a score, and preparing a trainee before simulator time.",
+  "examples": [
+    {"eyebrow": "Shipped, Unreal Engine", "title": "MechWarrior 5: machine status tied to the machine", "relevance": "A haul truck or drill rig has the same problem as a mech: many subsystems, each with a state, and a person who needs to see which one matters now.", "body": "At Piranha Games I worked on the UX and UI that connect choosing a destination, evaluating a contract and preparing a mech. In the mech bay, component labels anchor to the machine itself and the side panels show repair status, cost and time for the selected part.", "points": ["System data connected to the part it describes", "One persistent frame as information gets denser", "Designed for and built in Unreal Engine"], "media": {"type": "image", "src": "portfolio-imgs/mw5-mechbay.png", "alt": "MechWarrior 5 mech bay screen with callout labels on each part of the mech and a repair status panel", "caption": "MechWarrior 5 mech bay, Piranha Games. Credited studio work."}, "link": {"label": "See more of my portfolio", "href": "portfolio.html"}},
+    {"eyebrow": "Exercise briefing", "title": "MechWarrior 5: the briefing beside the commitment", "relevance": "Before an exercise starts, instructor and trainee need the same picture: the site, the conditions, the machine and the objectives.", "body": "The mission briefing puts terrain, environment conditions, objectives and the selected machines on one screen, so the terms are reviewed next to the resources going in. The same layout thinking applies to an exercise setup screen.", "points": ["Conditions, objectives and equipment in one view", "Primary and optional objectives clearly ranked"], "media": {"type": "image", "src": "portfolio-imgs/mw5-mission.png", "alt": "MechWarrior 5 mission briefing screen with a terrain map, environment conditions, objectives and assigned mechs", "caption": "MechWarrior 5 mission briefing, Piranha Games. Credited studio work."}},
+    {"eyebrow": "Debrief", "title": "A debrief that accounts for the grade", "relevance": "An operator who cannot see why they lost points will argue with the score instead of changing a habit.", "body": "For my own training hub prototype I specified a debrief that shows the grade first, then accounts for it: duration bands, each deduction with its count, each bonus earned or missed, and the progress this run added. The content is cyber. The structure fits any scored exercise.", "points": ["Grade, time band and deductions on one screen", "Missed bonuses stay visible, so the next goal is clear", "Design spec written for hand-off to engineers"], "media": {"type": "image", "src": "portfolio-media/mission-control/spec-mission-debrief.webp", "alt": "Mission debrief design spec showing a grade, duration bands, points deducted and bonus points earned", "caption": "Debrief spec from my own training hub prototype, with sample content"}, "link": {"label": "See the full case study", "href": "cyber-games.html"}},
+    {"eyebrow": "Short-form practice", "title": "Network Defense: Keep Finance Online", "relevance": "Close in format to e-learning or familiarisation content that prepares a trainee before simulator time.", "body": "One of eight training games I designed and built. The learner makes decisions, watches them succeed or fail on a live system, then reads a debrief that replays those decisions. It runs in a browser as a static page.", "points": ["Three rounds and a debrief in about five minutes", "An explanation for each important mistake", "209 automated tests across the eight games"], "media": {"type": "video", "src": "portfolio-media/my-games/network-defense.mp4", "poster": "portfolio-media/my-games/network-defense.jpg", "alt": "Network Defense: Keep Finance Online gameplay", "caption": "Real gameplay from the working build. My own game."}, "link": {"label": "Play it in the browser", "href": "training-demos/network-defense/index.html"}}
+  ],
+  "offer": {
+    "title": "Three ways I could help your simulator software.",
+    "intro": "These are starting hypotheses based on what is public about CYBERMINE, not assumptions about your roadmap or how your current software works. I would rather hear where instructors and trainees really lose time.",
+    "items": [
+      {"title": "Instructor station UX", "text": "Exercise setup, live monitoring and fault or event injection designed as one flow, so an instructor running a session can find the next action without leaving the view of the operator."},
+      {"title": "Trainee flow and debrief", "text": "Briefing, on-screen guidance and an after-action review that links each violation to the moment it happened and to what the operator should do differently."},
+      {"title": "UI production in engine", "text": "I build the screens I design, in Unreal UMG and CommonUI or in Unity, with states, motion and input handling, and I hand over clean, documented work to your R&D team."}
+    ]
+  },
+  "plan": {
+    "title": "Start small. Scale when it works.",
+    "steps": [
+      {"title": "A paid UX review", "text": "I review one instructor or trainee journey, from exercise setup to debrief, and return a prioritised list of fixes with annotated screens."},
+      {"title": "One journey, prototyped", "text": "I design and prototype the highest-value fix, for example the debrief, so your instructors can try it before R&D commits to it."},
+      {"title": "Embedded with R&D", "text": "I join your sprints as the UI team member who carries the design through to working screens in your engine."}
+    ]
+  },
+  "cta": {
+    "title": "Worth a 20-minute conversation?",
+    "text": "I can walk you through any example on this page, the decisions behind it, and how I would approach one journey in your simulator software. I have consulted for enterprise and government training simulation clients since 2025, and I work remotely from Greater Montreal."
+  }
+}
