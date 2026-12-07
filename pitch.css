@@ -60,3 +60,6 @@
 @media(max-width:960px){.pt-stage-inner{grid-template-columns:1fr;gap:32px}}
 @media(max-width:800px){.pt-stage-inner{padding:40px 20px 48px}.pt-lead{font-size:16px}.pt-facts,.pt-row,.pt-cards,.pt-plan,.pt-about{grid-template-columns:1fr}.pt-row{gap:20px}.pt-row.pt-flip .pt-row-media{order:0}.pt-block{padding-block:40px}.pt-stats{grid-template-columns:1fr 1fr}.pt-plan{gap:22px;padding:26px 20px}.pt-plan li{grid-template-columns:1fr}.pt-actions .button{flex:1 1 40%;text-align:center}.pt-contact{padding:26px 20px}}
 @media(prefers-reduced-motion:reduce){.pt-row-media img{transition:none}.pt-row-media a:hover img{transform:none}}
+/* Portrait stills (phone screenshots) keep their shape instead of stretching the row. */
+.pt-row-media img{width:auto;max-width:100%;max-height:540px;margin-inline:auto}
+.pt-row-media a{width:fit-content;max-width:100%;margin-inline:auto}
