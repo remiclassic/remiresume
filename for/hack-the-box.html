@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<base href="../">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.ico?v=sloth1" sizes="any">
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=sloth1">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=sloth1">
+<title>For Hack The Box | Remi Couture, UX/UI design and build</title>
+<meta name="description" content="Work examples and a proposal from Remi Couture for Hack The Box and LetsDefend: hands-on lab interfaces, SOC simulation and debrief UX, designed and built.">
+<meta property="og:title" content="For Hack The Box | Remi Couture, UX/UI design and build">
+<meta property="og:description" content="Work examples and a proposal from Remi Couture for Hack The Box and LetsDefend: hands-on lab interfaces, SOC simulation and debrief UX, designed and built.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://remiclassic.github.io/remiresume/for/hack-the-box.html">
+<meta property="og:image" content="https://remiclassic.github.io/remiresume/portfolio-media/my-games/soc.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="resume.css?v=20260922-career">
+<link rel="stylesheet" href="portfolio-hub.css?v=training-video2">
+<link rel="stylesheet" href="pitch.css?v=1">
+<link rel="stylesheet" href="contact-reveal.css?v=1"><script src="contact-reveal.js?v=1" defer></script>
+</head>
+<body class="pt">
+<a class="skip-link" href="for/hack-the-box.html#main">Skip to content</a>
+<nav class="site-nav" aria-label="Primary navigation"><a class="wordmark" href="index.html">remi couture<span aria-hidden="true">✳</span></a><div class="nav-links"><a href="portfolio.html">Portfolio</a><a href="services.html">Services</a><button type="button" data-reveal-email>Reveal email ↗</button></div></nav>
+<header class="pt-stage"><div class="pt-stage-inner">
+<div class="pt-hero-copy">
+<p class="eyebrow">PREPARED FOR HACK THE BOX / HANDS-ON CYBER UPSKILLING</p>
+<h1>Hands-on labs and SOC practice, <span>clear from brief to debrief.</span></h1>
+<p class="pt-lead">I am a senior UX/UI designer who also builds. I come from 20 years of game UI, where dense, time-critical screens have to be readable at a glance. Below are SOC and investigation training games and a lab console prototype I designed and built, chosen for how closely they sit to offensive labs on one side and LetsDefend-style SOC simulation on the other.</p>
+<div class="pt-actions"><button class="button button-primary" type="button" data-reveal-email>Start a conversation ↗</button><a class="button" href="for/hack-the-box.html#work">See the work ↓</a></div>
+<p class="pt-byline">Remi Couture · UX/UI designer who also builds · 20 years in games and products · Greater Montreal, working remotely</p>
+</div>
+<figure class="pt-hero-media"><video controls muted loop playsinline preload="none" poster="portfolio-media/my-games/soc.jpg" aria-label="SOC Dashboard Challenge gameplay: an active case with login, endpoint and outbound traffic evidence panels and a timeline"><source src="portfolio-media/my-games/soc.mp4" type="video/mp4"><a href="portfolio-media/my-games/soc.mp4">SOC Dashboard Challenge gameplay: an active case with login, endpoint and outbound traffic evidence panels and a timeline</a></video><figcaption>SOC Dashboard Challenge: A Strange Login. My own training game, recorded from the working build · Press play to load</figcaption></figure>
+</div></header>
+<main class="hub" id="main">
+<section class="pt-facts" aria-label="Context">
+<div><h2>What I see</h2><p>With LetsDefend joining, one platform now serves the person popping a shell and the person working an alert queue. Both need the same thing from the interface: the task, the evidence and the next action in view, and a result that explains itself.</p></div>
+<div><h2>Where I fit</h2><p>Game UI is the craft of keeping complex systems legible under time pressure. I bring that to lab consoles, SOC simulation views, scoring and debriefs, and I can carry a design into React and TypeScript myself.</p></div>
+<div><h2>About the examples</h2><p>These are my own games and prototypes, shown under neutral branding with sample content. None of it is work for Hack The Box or LetsDefend. The footage is recorded from working builds.</p></div>
+</section>
+
+<section class="pt-block" id="work" aria-labelledby="work-title">
+<div class="pt-head"><div><p class="eyebrow">WORK EXAMPLES / CHOSEN FOR HACK THE BOX</p><h2 id="work-title">Four pieces of work, from the lab console to the SOC debrief.</h2></div><p>The first two are about the hands-on learning interface around a lab. The last two are about SOC work: triage, investigation, and feedback that judges reasoning instead of only the final answer.</p></div>
+<article class="pt-row">
+<figure class="pt-row-media"><a href="portfolio-media/mission-control/07-mission-console.webp" target="_blank" rel="noopener"><img src="portfolio-media/mission-control/07-mission-console.webp" alt="Mission console prototype: learning modules rail, answer box with hint and check buttons, and a terminal showing packet analysis" loading="lazy"></a><figcaption>Mission console, from my working prototype (sample content)</figcaption></figure>
+<div class="pt-row-copy">
+<p class="eyebrow">01 / HANDS-ON INTERFACE</p>
+<h3>Mission Control: the lab console</h3>
+<p class="pt-why"><b>Why it matters here:</b> A hands-on lab loses people in the gaps: waiting for an environment to start, tabbing away to re-read the task, wondering if a hint is worth it. This prototype is my answer to those gaps.</p>
+<p>A working front-end prototype of a cyber training hub and its mission console. The task, the progress and the terminal share one screen. Starting a mission is a single button whose label is the state, because spinning up a live environment takes time and can fail.</p>
+<ul><li>Idle, loading, ready, continue: four labels on one control, with progress inside it</li><li>Answer box and hint sit under the task, so the learner never leaves the terminal view</li><li>First-run tutorial of three steps, completed by doing each one</li><li>Built in React, TypeScript, Vite and Tailwind with sample data</li></ul>
+<a class="pt-link" href="cyber-games.html">Read the Mission Control case study ↗</a>
+</div>
+</article>
+<article class="pt-row pt-flip">
+<figure class="pt-row-media"><a href="portfolio-media/mission-control/spec-mission-debrief.webp" target="_blank" rel="noopener"><img src="portfolio-media/mission-control/spec-mission-debrief.webp" alt="Mission debrief design spec: grade, duration bands, points deducted, bonus points earned and work-role XP" loading="lazy"></a><figcaption>Mission debrief, design spec from the Mission Control prototype</figcaption></figure>
+<div class="pt-row-copy">
+<p class="eyebrow">02 / DEBRIEF UX</p>
+<h3>A debrief that accounts for the score</h3>
+<p class="pt-why"><b>Why it matters here:</b> A grade with no explanation teaches nothing, whether the session was a single lab or a SOC shift. This is the debrief I specified for the same prototype.</p>
+<p>The debrief shows the grade, then accounts for it: what was deducted for hints, wrong attempts and time, and what was earned for first-try accuracy and streaks. Progress is split into a player level for motivation and work-role XP for meaning, so one mission can count toward more than one role.</p>
+<ul><li>Letter grade with four time bands, from optimal to failed</li><li>Work-role XP broken down per role, such as Cyber Defense Analyst and Incident Responder</li><li>Three exits: leave, retry or next mission. A fail still awards partial XP and points to review material</li></ul>
+
+</div>
+</article>
+<article class="pt-row">
+<figure class="pt-row-media"><video controls muted loop playsinline preload="none" poster="portfolio-media/my-games/triage.jpg" aria-label="Incident Triage Race gameplay: an alert triage board"><source src="portfolio-media/my-games/triage.mp4" type="video/mp4"><a href="portfolio-media/my-games/triage.mp4">Incident Triage Race gameplay: an alert triage board</a></video><figcaption>My own training game. Real gameplay from the working build · Press play to load</figcaption></figure>
+<div class="pt-row-copy">
+<p class="eyebrow">03 / SOC SIMULATION</p>
+<h3>Incident Triage Race: The Busy Morning</h3>
+<p class="pt-why"><b>Why it matters here:</b> Working an alert queue is the core loop of a SOC simulator. This game isolates the judgement inside that loop: which alert matters, and why.</p>
+<p>An alert board where the learner sets priority from evidence and business impact, links alerts that belong to one incident, and revises when new facts arrive. The quietest alert in the queue turns out to be the serious one, and the game explains why after the call.</p>
+<ul><li>The severity tag is never accepted as a justification</li><li>Revising on new evidence is rewarded. Needless escalations cost points</li><li>Time is reported separately from the score</li></ul>
+<a class="pt-link" href="cyber-games.html">See all eight training games ↗</a>
+</div>
+</article>
+<article class="pt-row pt-flip">
+<figure class="pt-row-media"><video controls muted loop playsinline preload="none" poster="portfolio-media/my-games/queryhunt.jpg" aria-label="Query Hunt gameplay: SQL log investigation"><source src="portfolio-media/my-games/queryhunt.mp4" type="video/mp4"><a href="portfolio-media/my-games/queryhunt.mp4">Query Hunt gameplay: SQL log investigation</a></video><figcaption>My own training game. Real gameplay from the working build · Press play to load</figcaption></figure>
+<div class="pt-row-copy">
+<p class="eyebrow">04 / INVESTIGATION</p>
+<h3>Query Hunt: Unusual Access</h3>
+<p class="pt-why"><b>Why it matters here:</b> A SIEM-style environment asks learners to query logs and then say what the result proves. The second half is where feedback design matters most.</p>
+<p>A log investigation with real SQL in the browser. The learner filters, aggregates and joins log tables, collects evidence cards, then states a conclusion. The game separates a suspicious observation from a confirmed finding and stops the learner from over-claiming.</p>
+<ul><li>Equivalent queries written differently are accepted</li><li>A right conclusion without its evidence scores zero</li><li>Hints are counted, never deducted</li></ul>
+
+</div>
+</article>
+</section>
+
+<section class="pt-block" id="offer" aria-labelledby="offer-title">
+<div class="pt-head"><div><p class="eyebrow">WHAT I CAN OFFER</p><h2 id="offer-title">Three ways I could help the product team.</h2></div><p>These are starting hypotheses based on what is public about Hack The Box and LetsDefend, not assumptions about your roadmap. I would rather hear where learners and enterprise admins really get stuck.</p></div>
+<div class="pt-cards">
+<article><h3>Hands-on learning interfaces</h3><p>The screens around a lab or module: environment start and failure states, task and terminal layout, hints, progress and what to do next, designed as one flow for a first-time learner and a returning one.</p></article>
+<article><h3>SOC simulation and debrief UX</h3><p>Alert queue, case view, evidence and playbook steps laid out for reading under load, followed by a debrief that shows the analyst which decision cost them and what a stronger call looked like.</p></article>
+<article><h3>Prototype to production</h3><p>Clickable prototypes in days to test a direction with real learners, then production front-end work in React and TypeScript inside your repository, with clean handover.</p></article>
+</div>
+<div class="pt-plan">
+<div><p class="eyebrow">HOW WE COULD START</p><h3>Start small. Scale when it works.</h3></div>
+<ol><li><b>A paid UX review</b><span>I review one journey, for example a learner's first SOC alert from queue to debrief, and return a prioritised list of fixes with annotated screens.</span></li><li><b>One journey, designed and running</b><span>I design and prototype the highest-value fix from that review so your team can test it with real learners before committing engineering time.</span></li><li><b>Embedded through production</b><span>I join your sprints as the designer who also ships front end, across the offensive and defensive sides of the platform.</span></li></ol>
+</div>
+</section>
+
+<section class="pt-block" id="about" aria-labelledby="about-title">
+<div class="pt-head"><div><p class="eyebrow">WHO YOU WOULD WORK WITH</p><h2 id="about-title">One senior designer. Design through build.</h2></div><p>I own the interface from the first flow to the last widget: UX, UI art, motion, and the implementation in engine or in code. You get one accountable person, working in your repository and your sprints.</p></div>
+<div class="pt-stats">
+<div><b>20 years</b><span>in game UI, UX and product design, since Club Penguin in 2006</span></div>
+<div><b>40+ shipped</b><span>games and apps across PC, console, mobile, VR and web</span></div>
+<div><b>9 studios</b><span>directed at once as UX Director at AppLovin</span></div>
+<div><b>5 runtimes</b><span>Unreal, Unity, Godot, PlayCanvas and web</span></div>
+</div>
+<div class="pt-about">
+<div><h3>Background</h3><p>Studio roles at Piranha Games (MechWarrior 5), Offworld, Phoenix Labs, Frima Studio and AppLovin. Agency work for Riot Games, Sony, Tencent, Universal Studios, Hasbro and Twitch. Consulting for enterprise and government training simulation clients since 2025.</p><a href="index.html#experience">See my full experience ↗</a></div>
+<div><h3>How I work</h3><p>Daily with engineers and producers, early with subject experts, and in code when a prototype answers the question faster than a meeting. Design files, components and source are handed over clean.</p><a href="services.html">See services and process ↗</a></div>
+<div><h3>What people say</h3><p>Eleven recommendations from managers, clients and teammates are public on LinkedIn, and my UX work is available as a deck.</p><a href="https://www.linkedin.com/in/remicouture/details/recommendations/" target="_blank" rel="noopener">Read the recommendations ↗</a></div>
+</div>
+</section>
+
+<section class="pt-contact" aria-labelledby="cta-title"><h2 id="cta-title">Worth a 20-minute conversation?</h2><p>I can walk you through any example on this page, the decisions behind it, and how I would approach one learner journey in your product. I work remotely from Greater Montreal with teams worldwide.</p>
+<div class="pt-actions"><button class="button button-primary" type="button" data-reveal-email>Email me ↗</button><a class="button" href="https://www.linkedin.com/in/remicouture/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a><a class="button" href="presentations/remi-couture-ux-work-short.pdf" target="_blank" rel="noopener">UX deck (PDF) ↗</a><a class="button" href="index.html">Résumé ↗</a></div>
+</section>
+<footer class="pt-foot"><p>This page was prepared by Remi Couture as an independent proposal for the team at Hack The Box. It is not affiliated with or endorsed by Hack The Box; company and product names belong to their owners. The examples are my own games, prototypes and credited studio work, shown with sample content.</p></footer>
+</main>
+</body></html>

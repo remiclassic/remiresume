@@ -1,0 +1,47 @@
+{
+  "slug": "tryhackme",
+  "company": "TryHackMe",
+  "industry": "Cyber security training",
+  "metaDescription": "Work examples and a proposal from Remi Couture for TryHackMe: short browser-based security games and learning prototypes, designed and built by one person.",
+  "hero": {
+    "headline": "Five-minute security games",
+    "headlineAccent": "that run in a browser tab.",
+    "intro": "I design and build short training games where the mechanic is the skill: triage an alert queue, write the query, close the access path. Below are games and a learning-hub prototype I made myself. Each game is a static page with no backend, so it can sit inside a lesson as a warm-up, a checkpoint or a daily drill.",
+    "media": {"type": "video", "src": "portfolio-media/my-games/triage.mp4", "poster": "portfolio-media/my-games/triage.jpg", "alt": "Incident Triage Race gameplay: an alert queue, a triage board and an evidence panel", "caption": "Incident Triage Race, one of my eight training games. Real gameplay from the working build"}
+  },
+  "context": [
+    {"title": "What I see", "text": "Your rooms already put learners on real machines in the browser. A full lab is a commitment, though, and a learner keeping a streak on a short break may only have five minutes. That gap is where a small game fits."},
+    {"title": "Where I fit", "text": "I have spent 20 years on game UX and UI, and I build what I design in React and TypeScript. For training, I take one learning objective, find the mechanic that is the skill, and ship it as a page."},
+    {"title": "About the examples", "text": "These are my own games and prototypes, built with AI-assisted tooling and shown under neutral branding with sample content. The footage is recorded from working builds. None of it was made for or with your team."}
+  ],
+  "examplesTitle": "Five pieces of work that sit close to a room.",
+  "examplesIntro": "Four are games from a set of eight, each playable from briefing to debrief in three to five minutes. The fifth is a prototype of a training home screen. I chose the ones nearest to hands-on, question-driven learning.",
+  "examples": [
+    {"eyebrow": "Log analysis", "title": "Query Hunt: Unusual Access", "relevance": "Your learners expect to type real commands and get real output. This game keeps that expectation at mini-game size: real SQL, executed in the page.", "body": "A SQL investigation over login tables. The learner filters, aggregates and joins to find what happened, then has to separate a suspicious observation from a confirmed conclusion. A right conclusion without its evidence scores zero.", "points": ["Accepts equivalent queries written differently", "Hints are counted, never deducted", "31 tests, run against real SQLite"], "media": {"type": "video", "src": "portfolio-media/my-games/queryhunt.mp4", "poster": "portfolio-media/my-games/queryhunt.jpg", "alt": "Query Hunt gameplay: a SQL editor, a results table and evidence cards", "caption": "Real gameplay from the working build"}, "link": {"label": "See all eight games", "href": "cyber-games.html"}},
+    {"eyebrow": "Playable now", "title": "Network Defense: Keep Finance Online", "relevance": "This is the one to open first, because it shows the whole format in a tab: briefing, three rounds, and a debrief that replays the learner's decisions.", "body": "An isometric strategy game about routes, dependencies and access rules. The learner inspects traffic, writes a rule, and watches it succeed or fail on live traffic. Blocking everything keeps the attacker out and takes the business down with it, and the score says so.", "points": ["About five minutes, no sign-up, no backend", "Score splits service delivered, activity denied and efficiency", "32 tests prove blanket blocking cannot earn the best result"], "media": {"type": "video", "src": "portfolio-media/my-games/network-defense.mp4", "poster": "portfolio-media/my-games/network-defense.jpg", "alt": "Network Defense gameplay: an isometric network with traffic moving between services", "caption": "Real gameplay from the working build"}, "link": {"label": "Play it in the browser", "href": "training-demos/network-defense/index.html"}},
+    {"eyebrow": "Before the lab", "title": "SOC Dashboard Challenge: A Strange Login", "relevance": "A short case like this could warm a learner up before a longer investigation, such as a SOC Simulator session, by drilling one habit: weigh the evidence before containing.", "body": "One opening, two possible truths: a compromise or approved work. The learner gathers evidence that actually discriminates between them and responds in proportion while data may be leaving. Each call is judged on what was known at the time, not on how the case turned out.", "points": ["No single blind opening wins in both variants", "Investigating forever is punished too: delay lets the incident progress", "Mistakes get a plain explanation of what the evidence supported"], "media": {"type": "video", "src": "portfolio-media/my-games/soc.mp4", "poster": "portfolio-media/my-games/soc.jpg", "alt": "SOC Dashboard Challenge gameplay: an investigation case with evidence panels", "caption": "Real gameplay from the working build"}},
+    {"eyebrow": "Identity and access", "title": "Privilege Path Puzzle: Who Can Read Payroll", "relevance": "Privilege escalation is usually taught from the attacker's side. This is the same reasoning as a visual puzzle, for the moment a concept needs to land before the terminal work.", "body": "An access graph puzzle. The learner traces nested groups and inherited grants to find every route to a file, predicts the result, then makes the smallest change that closes the path without breaking business access.", "points": ["Predict, test, then explain: the learner commits before seeing the result", "A bonus for matching the minimum number of changes", "25 tests, including that no puzzle can be solved under par"], "media": {"type": "video", "src": "portfolio-media/my-games/privilege.mp4", "poster": "portfolio-media/my-games/privilege.jpg", "alt": "Privilege Path Puzzle gameplay: a graph of users, groups and grants", "caption": "Real gameplay from the working build"}},
+    {"eyebrow": "Learning prototype", "title": "Mission Control", "relevance": "Paths, streaks and leagues all compete for one question at login: what do I do next? This prototype is my answer for a gamified training home screen.", "body": "An early prototype of mine, designed and built as a working React front end. A learner with twenty minutes sees where they are, picks the next mission and starts it. Changing learning path opens as a sheet over the map, with duration and last activity on every card before any commitment.", "points": ["Three-step first-run tutorial, completed by doing, not by pressing Next", "One start button whose label is the state: idle, loading, ready, continue", "Two progress tracks: player level and work-role XP"], "media": {"type": "image", "src": "portfolio-media/mission-control/08-learning-path-selector.webp", "alt": "Learning path selector from the Mission Control prototype, with path cards showing duration and last activity", "caption": "Learning path selector, from the working prototype (sample data)"}, "link": {"label": "Try the path-selection flows", "href": "training-demos/proto/index.html"}}
+  ],
+  "offer": {
+    "title": "Three ways I could help your platform.",
+    "intro": "These are starting hypotheses based on what is public about your product, not assumptions about your roadmap. You know where learners stall. I would rather start from that than from my guess.",
+    "items": [
+      {"title": "Browser-based mini-games", "text": "Single-skill games built for your content: authored scenarios, an explanation for every important mistake, and tests that prove the lazy strategy loses. Delivered as static pages your team can embed and own."},
+      {"title": "Interactive learning prototypes", "text": "A working prototype of one learner moment, such as first-run onboarding, choosing a path, or the step from a task into a lab. Clickable in days, so you can put it in front of learners before committing engineers."},
+      {"title": "UX review of one learner journey", "text": "An outside read of one flow from a game UI designer: where attention goes, where the next action is unclear, and what I would change first, with annotated screens."}
+    ]
+  },
+  "plan": {
+    "title": "Start with one game or one flow.",
+    "steps": [
+      {"title": "A small paid pilot", "text": "Pick one learning objective from an existing room. I return a playable prototype game for it, or a review of one learner journey with prioritised fixes."},
+      {"title": "One game or journey, finished", "text": "I take the pilot to a tested, embeddable build with authored scenarios and a debrief, ready for your team to try with real learners."},
+      {"title": "Embedded with your team", "text": "If it works, I join your sprints for a set of games or a product flow, carrying design through to shipped front-end code with clean handover."}
+    ]
+  },
+  "cta": {
+    "title": "Worth a 20-minute conversation?",
+    "text": "I can walk you through any game on this page, the learning rule behind it and the tests that hold it, and how I would turn one of your objectives into a five-minute drill. I work remotely from Greater Montreal with teams worldwide."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "cyberbit",
+  "company": "Cyberbit",
+  "industry": "Cyber range and SOC readiness",
+  "metaDescription": "Work examples and a proposal from Remi Couture for Cyberbit: range exercise UX, scenario production support and fast interactive training prototypes.",
+  "hero": {
+    "headline": "Range exercises a SOC team",
+    "headlineAccent": "can read mid-incident.",
+    "intro": "I am a senior UX/UI designer with 20 years in games and products, and I build what I design. Below are my own cyber training games and a range hub prototype, picked for two questions: how a live-fire exercise reads to the team inside it, and how quickly a new training idea can become something people can click.",
+    "media": {"type": "video", "src": "portfolio-media/my-games/soc.mp4", "poster": "portfolio-media/my-games/soc.jpg", "alt": "SOC Dashboard Challenge gameplay: an investigation case with login, endpoint and outbound traffic evidence", "caption": "SOC Dashboard Challenge, one of my own training games, recorded from the working build"}
+  },
+  "context": [
+    {"title": "What I see", "text": "Your platform now joins live-fire team exercises, solo labs and readiness measurement. Each has its own pace and its own screens, and the learner should still feel one product from briefing to debrief."},
+    {"title": "Where I fit", "text": "Game UI is the craft of keeping dense, time-critical systems readable. I apply it to briefings, exercise views, scoring and debriefs, and I prototype in React and TypeScript so an idea can be tested, not only described."},
+    {"title": "About the examples", "text": "These are my own games and prototypes, shown under neutral branding with sample content. None of it is work for Cyberbit or on your products. The footage is recorded from working builds."}
+  ],
+  "examplesTitle": "Five pieces of work, from range hub to quick prototype.",
+  "examplesIntro": "The first two are about the experience around an exercise: getting in, and understanding the result. The last three show how I turn a single learning objective into something playable in the browser.",
+  "examples": [
+    {"eyebrow": "Range UX", "title": "Mission Control", "relevance": "A platform with a large catalogue of labs and team exercises has to answer one question on login: what do I do next? This prototype is my answer for a range hub.", "body": "An early prototype of a home screen for a gamified cyber training platform, designed and built by me as a working front end in React and TypeScript. It covers mission selection, a first-run tutorial, learning paths, a mission console and a results screen.", "points": ["One start button whose label is the state: idle, loading, ready, continue", "A three-step tutorial the learner completes by doing, over the live screen", "Progress split into a player level and work-role XP"], "media": {"type": "video", "src": "portfolio-media/mission-control/mission-control.mp4", "poster": "portfolio-media/mission-control/mission-control.jpg", "alt": "Walkthrough of the Mission Control cyber range hub prototype", "caption": "Mission Control prototype, recorded from the working build with sample data"}, "link": {"label": "Read the case study", "href": "cyber-games.html"}},
+    {"eyebrow": "After the exercise", "title": "Mission debrief and scoring", "relevance": "Readiness measurement only changes behaviour if the team understands where the number came from. This is how I lay out a score so it explains itself.", "body": "A design spec from the Mission Control work. The debrief shows the grade, then accounts for it: time band, points lost to hints and wrong attempts, bonuses earned, and XP credited to each work role.", "points": ["A letter grade with four time bands, from optimal to failed", "Deductions and bonuses listed in plain categories", "Three exits: leave, retry, or play the next mission"], "media": {"type": "image", "src": "portfolio-media/mission-control/spec-mission-debrief.webp", "alt": "Mission debrief design spec showing grade, time bands, points deducted, bonus points and work-role XP", "caption": "Mission debrief, design spec with sample data"}},
+    {"eyebrow": "Scenario production", "title": "Query Hunt: Unusual Access", "relevance": "Log investigation is central to SOC exercises. This game shows how I structure an authored scenario: challenges, evidence, and feedback for each important mistake.", "body": "A SQL investigation game. The learner filters, aggregates and joins log tables in the browser, pins evidence, and has to separate a suspicious observation from a confirmed conclusion.", "points": ["A right conclusion without its evidence scores zero", "Accepts equivalent queries written differently", "31 tests, with real SQLite running in the test suite"], "media": {"type": "video", "src": "portfolio-media/my-games/queryhunt.mp4", "poster": "portfolio-media/my-games/queryhunt.jpg", "alt": "Query Hunt gameplay: writing a SQL query against login logs and choosing what the result shows", "caption": "Real gameplay from my own game, on synthetic data"}},
+    {"eyebrow": "Fast prototype", "title": "Network Defense: Keep Finance Online", "relevance": "This is the kind of result I mean by an interactive prototype: one learning objective, playable end to end, as a static page with no backend.", "body": "An isometric strategy game about routes, dependencies and access rules. The learner watches a rule succeed or fail on live traffic, then reads a debrief that replays the decisions.", "points": ["Three rounds and a debrief in about five minutes", "32 tests, including one that proves blanket blocking cannot earn the best result", "Built to embed in a course as a static page"], "media": {"type": "video", "src": "portfolio-media/my-games/network-defense.mp4", "poster": "portfolio-media/my-games/network-defense.jpg", "alt": "Network Defense gameplay on an isometric network map", "caption": "Real gameplay from my own game"}, "link": {"label": "Play it in the browser", "href": "training-demos/network-defense/index.html"}},
+    {"eyebrow": "Comparing directions", "title": "Path selection and onboarding flows", "relevance": "When a team is deciding how something should work, clickable alternatives settle it faster than slides. These are several directions for the same learner journey.", "body": "Design prototypes for a first-time experience on a gamified cyber range: a live globe, a world map, a direct-path SOC view and a six-step onboarding. All use sample content and progress.", "points": ["Learning paths show duration and last activity before any commitment", "One decision per onboarding screen", "Each direction is clickable, so it can be put in front of learners"], "media": {"type": "image", "src": "portfolio-media/mission-control/08-learning-path-selector.webp", "alt": "Learning path selector sheet over the map, with filter, sort and path cards", "caption": "Learning path selector, from the working prototype with sample paths"}, "link": {"label": "Try the flows", "href": "training-demos/proto/index.html"}}
+  ],
+  "offer": {
+    "title": "Three ways I could help your platform.",
+    "intro": "These are starting hypotheses based on what is public about your product, not assumptions about your roadmap. I would rather hear where the friction really is.",
+    "items": [
+      {"title": "Range exercise UX", "text": "Briefing, live exercise and debrief designed as one flow, so a team in a live-fire session always knows the objective, the state of play and how the result was scored."},
+      {"title": "Scenario production support", "text": "Templates and components for the screens around a scenario, so new exercises and labs come out consistent without each one needing custom design work."},
+      {"title": "Interactive training prototypes", "text": "A new exercise format, an AI-assisted feature or a practice game, built as a clickable prototype in days so product and content teams can judge it on real behaviour."}
+    ]
+  },
+  "plan": {
+    "title": "Start small. Scale when it works.",
+    "steps": [
+      {"title": "A review or a small prototype", "text": "I review one journey, for example from a team exercise into its debrief, and return annotated screens with prioritised fixes. Or I prototype one idea you want to test."},
+      {"title": "One journey, designed and running", "text": "I design and build the highest-value change as a working prototype your team can put in front of real analysts."},
+      {"title": "Embedded through production", "text": "I join your sprints as the UI team member who carries design through to shipped front-end code, with clean handover."}
+    ]
+  },
+  "cta": {
+    "title": "Worth a 20-minute conversation?",
+    "text": "I can walk you through any example on this page, the decisions behind it, and how I would approach one journey or one prototype for your platform. I work remotely from Greater Montreal with teams worldwide."
+  }
+}

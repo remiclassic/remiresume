@@ -1,0 +1,47 @@
+{
+  "slug": "cae",
+  "company": "CAE",
+  "industry": "Flight simulation and pilot training",
+  "metaDescription": "Work examples and a proposal from Remi Couture for CAE: briefing, progress and debrief interfaces for training software, designed and built in engine or web.",
+  "hero": {
+    "headline": "Training software that is clear",
+    "headlineAccent": "before, during and after.",
+    "intro": "I design and build the software around a training session: the briefing, the progress view, and the debrief that explains what happened. I have no aviation credits and I will not pretend otherwise. What I bring is shipped cockpit and vehicle systems UI in Unreal, training prototypes with real debriefs, and a base in Greater Montreal, the same city as your headquarters.",
+    "media": {"type": "video", "src": "portfolio-media/mission-control/mission-control.mp4", "poster": "portfolio-media/mission-control/mission-control.jpg", "alt": "Mission control training prototype with a globe, mission list and briefing console, recorded from the working build", "caption": "My own training hub prototype, recorded from the working build. The subject is cyber training, the structure is brief, train, debrief."}
+  },
+  "context": [
+    {"title": "What I see", "text": "Your public material on CAE Rise describes lesson plans on the instructor's tablet, live grading and a session debrief viewer. Software like that is judged in seconds by an instructor who is also running a session."},
+    {"title": "Where I fit", "text": "Game UI is the craft of making dense, time-critical systems readable at a glance. I apply it to learner-facing and instructor-facing screens, and I build what I design in Unreal, Unity or React and TypeScript."},
+    {"title": "About the examples", "text": "Two are from MechWarrior 5, a shipped game I worked on at Piranha Games. Three are my own prototypes and games with sample content. None is aviation work, and none was made for CAE."}
+  ],
+  "examplesTitle": "Five pieces of work, in the order of a training session.",
+  "examplesIntro": "I picked these for the three moments training software depends on: the brief before the session, the dense system view during it, and the progress and debrief after it.",
+  "examples": [
+    {"eyebrow": "Briefing, shipped in Unreal", "title": "MechWarrior 5: mission briefing", "relevance": "A pre-session brief has the same job in a game and in a training centre: objectives, conditions and crew, readable in one pass before anyone commits.", "body": "The mission briefing for MechWarrior 5: Mercenaries, made at Piranha Games where I was UX/UI designer. One screen holds the objective, the terrain map, the environment and weather, the assigned vehicles and the launch action, without sending the player through nested menus.", "points": ["Primary and optional objectives in one ranked list", "Weather, time of day and terrain shown beside the map they affect", "A single, unmistakable commit action"], "media": {"type": "image", "src": "portfolio-imgs/mw5-mission.png", "alt": "MechWarrior 5 mission briefing screen with terrain map, objectives, environment panel and launch button", "caption": "Mission briefing, MechWarrior 5: Mercenaries (Piranha Games). Credited studio work."}, "link": {"label": "See more shipped game UI", "href": "services.html"}},
+    {"eyebrow": "System status, shipped in Unreal", "title": "MechWarrior 5: mech bay", "relevance": "Simulator and instructor screens carry a lot of system state. This is the closest shipped work I have to a vehicle systems display.", "body": "The repair view for a single vehicle: every component is labelled on the 3D model, with health, repair time and cost attached to the part it describes, and a detail table for the selected component.", "points": ["Status sits on the component, not in a separate list", "Colour is reserved for damage and for the selected part", "Totals and the commit action stay in fixed positions"], "media": {"type": "image", "src": "portfolio-imgs/mw5-mechbay.png", "alt": "MechWarrior 5 mech bay screen with a labelled 3D mech and a component status table", "caption": "Mech bay, MechWarrior 5: Mercenaries (Piranha Games). Credited studio work."}},
+    {"eyebrow": "Debrief", "title": "Mission Control: the debrief screen", "relevance": "A debrief is only useful when the learner and the instructor can both see why the score is what it is.", "body": "The results screen from my own training hub prototype. It separates what cost points from what earned them, places the session time on a banded scale from optimal to failed, and shows which role skills the session advanced.", "points": ["Deductions and bonuses listed side by side, each with its cause", "Time shown against named bands, not as a bare number", "Progress credited per work role"], "media": {"type": "image", "src": "portfolio-media/mission-control/spec-mission-debrief.webp", "alt": "Mission debrief screen with a grade, time bands, points deducted, bonus points and progress by work role", "caption": "Mission debrief, from my own prototype. Sample cyber training content."}, "link": {"label": "See the full case study", "href": "cyber-games.html"}},
+    {"eyebrow": "Progress", "title": "Mission Control: learning paths", "relevance": "A trainee partway through a programme needs one honest answer: where am I, and what comes next.", "body": "The path overview from the same prototype. A learner sees the whole programme, the step in progress, what is locked and how long each step takes, before committing to it. The prototype also includes a guided first-time tutorial.", "points": ["Whole path visible, with scope and duration per step", "Current step and next step named at the top", "Switching path asks for confirmation first"], "media": {"type": "image", "src": "portfolio-media/mission-control/10-learning-path-overview.webp", "alt": "Learning path overview listing eight missions with durations, one in progress and the rest locked", "caption": "Learning path overview, from my own prototype. Sample content."}, "link": {"label": "Read the training UX case study", "href": "training.html"}},
+    {"eyebrow": "Built for the web", "title": "Network Defense: Keep Finance Online", "relevance": "Proof that I build as well as design: a complete brief, exercise and debrief loop running in a browser.", "body": "One of eight cyber training games I designed and built myself. The learner sets rules, watches them succeed or fail on live traffic, then reads a debrief that explains the result. Each game has authored scenarios and an explanation for every important mistake.", "points": ["Three rounds and a debrief in under five minutes", "209 automated tests across the eight games", "Runs as a static page, no install"], "media": {"type": "video", "src": "portfolio-media/my-games/network-defense.mp4", "poster": "portfolio-media/my-games/network-defense.jpg", "alt": "Network Defense gameplay showing an isometric network with live traffic", "caption": "Real gameplay from the working build. My own game."}, "link": {"label": "Play it in the browser", "href": "training-demos/network-defense/index.html"}}
+  ],
+  "offer": {
+    "title": "Three ways I could help your training software.",
+    "intro": "These are hypotheses drawn from what is public about your products, not assumptions about your roadmap. Your teams know the regulatory and operational constraints. I would bring the interface craft and work inside them.",
+    "items": [
+      {"title": "Instructor-facing screens", "text": "Lesson plan, live session and grading views reviewed and redesigned for an instructor whose attention belongs on the crew, with fewer taps and clearer state."},
+      {"title": "Learner briefing, progress, debrief", "text": "The trainee's side of a programme designed as one flow: what the session covers, where they stand, and a debrief they can read without an interpreter."},
+      {"title": "Prototype in engine or web", "text": "Working prototypes in Unreal (UMG and CommonUI), Unity or React and TypeScript, so a design can be tested with real instructors before it is specified."}
+    ]
+  },
+  "plan": {
+    "title": "Start small. Scale when it works.",
+    "steps": [
+      {"title": "A paid UX review", "text": "I review one journey, for example an instructor running a session through to debrief, and return a prioritised list of fixes with annotated screens."},
+      {"title": "One journey, prototyped", "text": "I design and prototype the highest-value fix, in engine or web, so your team can put it in front of instructors and trainees."},
+      {"title": "Embedded with your team", "text": "I join your sprints as a senior UX/UI designer who can carry a design through implementation with your engineers."}
+    ]
+  },
+  "cta": {
+    "title": "Worth a 20-minute conversation?",
+    "text": "I can walk you through any example on this page and how I would approach one instructor or learner journey. I am based in Greater Montreal, so meeting in person is easy."
+  }
+}
