@@ -1,0 +1,47 @@
+{
+  "slug": "hexagon",
+  "company": "Hexagon Mining",
+  "industry": "Mining technology",
+  "metaDescription": "Work examples and a proposal from Remi Couture for Hexagon Mining: operational dashboards and operator screens that stay readable under load.",
+  "hero": {
+    "headline": "Operational screens that stay",
+    "headlineAccent": "readable under load.",
+    "intro": "I design and build dense, time-critical interfaces: a map at the centre, live status around it, and alerts ranked so the important one is seen first. I have not worked in mining. Below is shipped game UI and my own working prototypes, chosen for how closely the interface problems sit to a dispatch screen or an in-cab display.",
+    "media": {"type": "video", "src": "portfolio-media/mission-control/mission-control.mp4", "poster": "portfolio-media/mission-control/mission-control.jpg", "alt": "Map-centred mission control prototype with a mission list, live ticker and objective panel", "caption": "My own mission control prototype, built for cyber training and recorded from the working build"}
+  },
+  "context": [
+    {"title": "What I see", "text": "Your public product range runs from mine planning to fleet management, analytics and operator-facing systems in the cab. Each puts a lot of live state in front of someone who has seconds, not minutes, to read it."},
+    {"title": "Where I fit", "text": "Game UI is the craft of keeping complex systems legible while a lot is happening at once. I bring 20 years of it, and I build what I design. Domain and safety expertise stays with your team."},
+    {"title": "About the examples", "text": "MechWarrior 5 is credited studio work at Piranha Games. The training games and the mission control prototype are my own, shown with sample content. None of it is mining work."}
+  ],
+  "examplesTitle": "Five pieces of work that map to a control room screen.",
+  "examplesIntro": "I picked these for three problems an operations interface has to solve: keeping the map as the point of orientation, tying system data to the machine it describes, and ranking alerts so that the quiet, important one is not missed.",
+  "examples": [
+    {"eyebrow": "Map as orientation", "title": "MechWarrior 5: star map and mission flow", "relevance": "A fleet view has the same shape: one spatial picture that everything else hangs from, with detail arriving without the user losing their place.", "body": "At Piranha Games I did UX and UI for the screens where a player chooses a destination, evaluates a contract and prepares for the mission. The map is the focal point, with navigation and supporting information kept at its edges so spatial relationships stay visible.", "points": ["Markers carry status at a glance, with detail on selection", "One visual language from the wide map down to a detailed comparison", "Designed for a shipped Unreal Engine title"], "media": {"type": "image", "src": "portfolio-imgs/mw5-starmap.png", "alt": "MechWarrior 5 star map concept screen with planets, status markers and a news panel", "caption": "Star map concept screen from my UX and UI work on MechWarrior 5, Piranha Games"}, "link": {"label": "See the project in my portfolio", "href": "portfolio.html"}},
+    {"eyebrow": "Equipment state", "title": "MechWarrior 5: mech bay", "relevance": "Equipment health and maintenance views ask the same question: which part of which machine needs attention, what it costs and how long it takes.", "body": "Component labels anchor to the machine itself. The panels around it expose repair status, cost and time, so an abstract maintenance decision connects to a visible part of the vehicle instead of a row in a table.", "points": ["Callouts link each reading to the component it describes", "Status, time and stock sit in one scannable table", "Summary totals stay visible while the user drills into a part"], "media": {"type": "image", "src": "portfolio-imgs/mw5-mechbay.png", "alt": "MechWarrior 5 mech bay screen with component callouts on a mech and a repair status table", "caption": "Mech bay repair screen from my UX and UI work on MechWarrior 5, Piranha Games"}},
+    {"eyebrow": "Alert priority", "title": "Incident Triage Race", "relevance": "Any screen that raises alerts has to help a person decide which one matters first. This game is built entirely around that decision.", "body": "My own training game, set in a security operations team. An alert queue feeds a board with three lanes: immediate, investigate and monitor. The player sets priority from evidence and business impact, links alerts that belong to one incident, and revises when new facts arrive.", "points": ["The quietest alert in the queue is the one that matters most", "Queue, board and detail panel are readable together on one screen", "13 tests prove that trusting the severity tag alone does not win"], "media": {"type": "video", "src": "portfolio-media/my-games/triage.mp4", "poster": "portfolio-media/my-games/triage.jpg", "alt": "Incident Triage Race gameplay showing an alert queue, a three-lane triage board and alert details", "caption": "My own game, real gameplay from the working build"}, "link": {"label": "See all eight training games", "href": "cyber-games.html"}},
+    {"eyebrow": "Dense system state", "title": "SOC Dashboard Challenge", "relevance": "A dashboard earns its place when it helps someone tell a real problem from a normal day. That is a layout and hierarchy problem before it is a data problem.", "body": "My own training game. One active case sits at the top with its status and clock. Three evidence panels and a shared timeline sit below, each marked for how strong the signal is. The player asks for more detail at a time cost, then commits to a response.", "points": ["Case header keeps who, what, where and when in one line", "Signal strength is labelled on each panel, not left to colour alone", "A single timeline ties events from separate sources together"], "media": {"type": "video", "src": "portfolio-media/my-games/soc.mp4", "poster": "portfolio-media/my-games/soc.jpg", "alt": "SOC Dashboard Challenge gameplay with a case header, three evidence panels and an evidence timeline", "caption": "My own game, real gameplay from the working build"}},
+    {"eyebrow": "Control room view", "title": "Mission Control prototype", "relevance": "The closest thing I have built to a control room wall: a live map, a work list, a ticker and one current objective that is never ambiguous.", "body": "My own working prototype of a hub for cyber training. A map holds numbered markers with distinct states, a list on the left mirrors them, and a panel on the right always shows the current objective and the one next action. A first-time tutorial spotlights one control per step.", "points": ["Map markers and list items stay in sync in both directions", "Live ticker with severity tags that expands on demand", "Guided onboarding for a first-time user, one control at a time"], "media": {"type": "image", "src": "portfolio-media/mission-control/01-mission-control-default.webp", "alt": "Mission control prototype default view with a dot-matrix map, mission list, objective panel and ticker", "caption": "Default view of my own mission control prototype"}, "link": {"label": "Open the live mission map demo", "href": "training-demos/mission-map/index.html"}}
+  ],
+  "offer": {
+    "title": "Three ways I could help your product teams.",
+    "intro": "These are starting hypotheses from what is public about your products, not assumptions about your roadmap or your users. I would rather hear where operators and dispatchers lose time today.",
+    "items": [
+      {"title": "Operational dashboard design", "text": "Map-centred status views, alert hierarchy and drill-down designed as one system, so a dispatcher or supervisor can read the state of the operation at a glance and act on the right thing first."},
+      {"title": "In-cab and operator screens", "text": "Layout, type and feedback for screens read in a glance, in bright light and vibration. I bring the interface craft and work to the rules your safety and human factors specialists set."},
+      {"title": "Prototype to production", "text": "Clickable prototypes in days to test with operators, then front-end work in React and TypeScript or Unreal, inside your repository, with clean handover to your engineers."}
+    ]
+  },
+  "plan": {
+    "title": "Start small. Scale when it works.",
+    "steps": [
+      {"title": "A paid UX review", "text": "I review one screen or journey, for example a dispatcher's live fleet view, and return a prioritised list of fixes with annotated screens."},
+      {"title": "One journey, designed and running", "text": "I design and prototype the highest-value fix, such as alert handling on one view, so your team can test it with real operators."},
+      {"title": "Embedded through production", "text": "I join your sprints as the UI team member who carries the design through to shipped code alongside your product and engineering leads."}
+    ]
+  },
+  "cta": {
+    "title": "Worth a 20-minute conversation?",
+    "text": "I can walk your product or UX lead through any example on this page, the decisions behind it, and how I would approach one screen in your product. I work remotely from Greater Montreal with teams worldwide."
+  }
+}
