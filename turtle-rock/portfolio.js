@@ -7,6 +7,15 @@
   const prototype = $('prototype');
   const close = dialog.querySelector('.close');
   const work = {
+    frontline: {
+      title: 'Frontline Ascendant · In-game UI',
+      frames: [
+        ['frontline-missions.jpg', 'Mission board', 'The current errand and its next step sit above daily challenges. The player can check progress without leaving the Warcamp.'],
+        ['frontline-royal-dawn.jpg', 'Armour shop', 'I kept the price, balance and purchase action together. The character stays in view so players can compare looks before spending earned currency.'],
+        ['frontline-dyes.jpg', 'Dye studio', 'Players can test a palette on their own character, then rotate the model to judge the result. The preview and swatches share one screen.'],
+        ['frontline-editor.jpg', 'Housing editor', 'I kept the furniture catalog on the left and reserved the rest of the view for placement. Players can see the scale of an object in their own room.']
+      ]
+    },
     mech: {
       title: 'MechWarrior 5 · Piranha Games',
       frames: [
@@ -71,15 +80,32 @@
     if (event.clientX < rect.left || event.clientX > rect.right ||
         event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
   });
+  const stage = $('vanguard-stage');
+  const clips = {
+    unreal: ['MarketForge · Unreal Engine 5', 'assets/media/storefront-builder.mp4'],
+    frontline: ['Frontline Ascendant · Woodland Realms', 'https://frontlineascendant.com/Trailers/Frontline-Woodland-Realms-720p.mp4'],
+    ux: ['Process recreation · Mapping the lobby', 'portfolio-media/disciplines/ux-trailer.mp4'],
+    ui: ['Process recreation · Components and states', 'portfolio-media/disciplines/ui-trailer.mp4'],
+    build: ['Process recreation · Motion and implementation', 'portfolio-media/disciplines/build-trailer.mp4'],
+    sliceforge: ['SliceForge · Edit, preview and export', 'services-assets/media/services/editor/sf-edit-preview-export.mp4']
+  };
   dialog.addEventListener('close', () => {
-    video.pause();
-    cancelAnimationFrame(poll);
-    dialog.classList.remove('pad-input');
+    if (dialog.open) return;
+    if (video.hasAttribute('src')) {
+      video.pause();
+      video.removeAttribute('src');
+      video.load();
+    }
+    $('video-link').hidden = true;
+    stage.disposeVanguard?.();
   });
-  dialog.addEventListener('pointerdown', () => dialog.classList.remove('pad-input'));
   document.querySelectorAll('[data-demo]').forEach(button => {
     button.onclick = () => {
-      openView('MarketForge · Unreal Engine 5', video);
+      const [title, src] = clips[button.dataset.demo || 'unreal'];
+      video.src = src;
+      $('video-link').href = src;
+      $('video-link').hidden = false;
+      openView(title, video);
       video.play().catch(() => video.focus());
     };
   });
@@ -88,7 +114,8 @@
   function changeFrame(step) {
     index = (index + step + frames.length) % frames.length;
     const [file, title, copy] = frames[index];
-    $('frame').src = 'services-assets/media/services/portfolio/' + file + '.webp';
+    $('frame').src = file.endsWith('.jpg') ? 'turtle-rock/' + file
+      : 'services-assets/media/services/portfolio/' + file + '.webp';
     $('frame').alt = title;
     $('frame-title').textContent = title;
     $('frame-copy').textContent = copy;
@@ -106,144 +133,37 @@
   dialog.querySelector('.prev').onclick = () => changeFrame(-1);
   dialog.querySelector('.next').onclick = () => changeFrame(1);
 
-  // The lobby is an independent browser prototype. Role choice persists across party updates.
-  let state, role, poll;
-  function resetStudy() {
-    role = 'Scout';
-    showState('lobby');
-  }
-  function showState(next, focusIndex = 0) {
-    state = next;
-    const offline = state === 'paused';
-    const ready = ['queued', 'paused', 'resumed', 'match'].includes(state);
-    const editing = state === 'roles';
-    const count = 2 + Number(ready) - Number(offline);
-    const roster = [
-      ['Nova', 'Scout', 'Ready'], ['You', role, ready ? 'Ready' : 'Choosing'],
-      ['Echo', 'Guide', offline ? 'Offline' : 'Ready'], ['Slot 4', 'Fill', 'Open']
-    ];
-    prototype.querySelector('.roster').replaceChildren(...roster.map(([name, kit, status]) => {
-      const player = document.createElement('div');
-      player.className = 'player';
-      player.append(name + ' · ' + kit);
-      const tag = document.createElement('span');
-      if (status !== 'Ready') tag.className = 'waiting';
-      tag.textContent = status;
-      player.append(tag);
-      return player;
-    }));
-    $('count').textContent = count + ' / 3 ready · 1 open slot';
-    const states = {
-      lobby: [
-        role === 'Scout' ? 'Two Scouts. No Medic.' : 'Medic selected.',
-        role === 'Scout' ? 'You and Nova picked Scout. Swap for team healing or keep both Scouts. Matchmaking will fill the fourth slot.' : 'You cover healing. Nova stays on scouting. Matchmaking will fill the fourth slot.',
-        [['Ready up', 'queued'], ['Change role', 'roles']]
-      ],
-      roles: [
-        'Choose your role',
-        'Scout reveals routes. Medic heals teammates. Your current role is ' + role + '.',
-        [['Medic', 'Medic'], ['Scout', 'Scout'], ['Back', 'back']]
-      ],
-      queued: [
-        'Finding a fourth player',
-        'Your party is ready. Try a connection drop to see what happens to the group.',
-        [['Simulate Echo dropping', 'paused'], ['Find match', 'match'], ['Cancel queue', 'lobby']]
-      ],
-      paused: [
-        'Queue paused · Echo disconnected',
-        'Echo’s spot is reserved. Your ' + role + ' selection is saved. The search will resume when Echo returns.',
-        [['Reconnect Echo', 'resumed'], ['End simulation', 'restart']]
-      ],
-      resumed: [
-        'Echo reconnected · Search resumed',
-        'Everyone is ready again. You’re still the ' + role + '. No need to ready up twice.',
-        [['Find match', 'match'], ['Cancel queue', 'lobby']]
-      ],
-      match: [
-        'Match found',
-        'Your three-person party is together. A fourth player is available. Accept to join or decline to return to your party.',
-        [['Accept', 'complete'], ['Decline', 'lobby']]
-      ],
-      complete: [
-        'Party confirmed',
-        'Your party joined the match with you as ' + role + '. This is the end of the study.',
-        [['Restart', 'restart'], ['Close', 'close']]
-      ]
-    };
-    const [title, body, options] = states[state];
-    $('status').textContent = title;
-    $('reason').textContent = body;
-    if (state === 'complete') {
-      prototype.querySelector('.roster').hidden = true;
-      $('count').textContent = '4 / 4 joined';
-    } else prototype.querySelector('.roster').hidden = false;
-    $('options').replaceChildren(...options.map(([label, action], i) => {
-      const button = document.createElement('button');
-      button.className = i === 0 ? 'btn primary' : 'btn';
-      button.textContent = label;
-      button.onclick = () => {
-        if (action === 'restart') return resetStudy();
-        if (action === 'close') return dialog.close();
-        if (editing) {
-          if (action !== 'back') role = action;
-          return showState('lobby', action === 'back' ? 1 : 0);
-        }
-        showState(action);
-      };
-      return button;
-    }));
-    $('options').children[focusIndex].focus();
-  }
-  function move(step) {
-    const buttons = [...$('options').children,close];
-    const current = buttons.indexOf(document.activeElement);
-    buttons[(current + step + buttons.length) % buttons.length].focus();
-  }
-  function back() {
-    if (state === 'roles') showState('lobby', 1);
-    else dialog.close();
-  }
-  dialog.addEventListener('cancel', event => {
-    if (!prototype.hidden && state === 'roles') {
-      event.preventDefault();
-      back();
-    }
-  });
-  dialog.onkeydown = event => {
-    if (!video.hidden || !event.key.startsWith('Arrow')) return;
+  dialog.addEventListener('keydown', event => {
+    if (gallery.hidden || !['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
     event.preventDefault();
-    const step = ['ArrowLeft', 'ArrowUp'].includes(event.key) ? -1 : 1;
-    if (gallery.hidden) move(step);
-    else changeFrame(step);
-  };
+    changeFrame(event.key === 'ArrowLeft' ? -1 : 1);
+  });
 
-  // Standard gamepads only. Consume a press once, even across a view change.
-  function pollPad() {
-    if (!navigator.getGamepads) return;
-    let last = null;
-    function tick() {
-      if (!dialog.open || prototype.hidden) return;
-      const pad = Array.from(navigator.getGamepads()).find(p => p?.mapping === 'standard');
-      if (pad) {
-        const down = i => pad.buttons[i]?.pressed;
-        const current = [down(0),down(1),down(12)||down(14)||pad.axes[0]<-.6||pad.axes[1]<-.6,
-          down(13)||down(15)||pad.axes[0]>.6||pad.axes[1]>.6];
-        const pressed = current.findIndex((on,i) => on && last && !last[i]);
-        if (pressed >= 0) dialog.classList.add('pad-input');
-        if (pressed === 0 && dialog.contains(document.activeElement)) document.activeElement.click();
-        else if (pressed === 1) back();
-        else if (pressed > 1) move(pressed === 2 ? -1 : 1);
-        last = current;
-      } else last = null;
-      poll = requestAnimationFrame(tick);
+  // Reuse the same renderer and recovery scenario as the portfolio case study.
+  function simulateFailure() {
+    const controls = window.vanguardControls;
+    if (!controls.getState().failNextJoin) controls.failNext();
+  }
+  function launchVanguard(retry) {
+    if (!window.renderVanguard) {
+      window.location.assign('vanguard.html');
+      return;
     }
-    poll = requestAnimationFrame(tick);
+    openView('Vanguard · Interactive prototype', prototype);
+    let runScenario = retry;
+    window.renderVanguard({
+      host: stage,
+      source: () => dialog.close(),
+      updateNotes: () => {
+        if (!runScenario) return;
+        runScenario = false;
+        simulateFailure();
+      }
+    });
   }
   document.querySelectorAll('[data-proto]').forEach(button => {
-    button.onclick = () => {
-      openView('Squad check · Co-op UX study', prototype);
-      resetStudy();
-      pollPad();
-    };
+    button.onclick = () => launchVanguard(button.dataset.proto === 'retry');
   });
+  $('retry').onclick = simulateFailure;
+  $('reset').onclick = () => window.vanguardControls.reset();
 })();

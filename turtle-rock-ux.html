@@ -6,12 +6,14 @@
   <meta name="robots" content="noindex,nofollow,noarchive">
   <meta name="theme-color" content="#0b0d0f">
   <title>Rémi Couture · Game UX &amp; UI for Turtle Rock Studios</title>
-  <meta name="description" content="Selected studio work, a co-op UX prototype, and hands-on Unreal Engine 5 implementation by Rémi Couture.">
-  <meta property="og:image" content="https://remiclassic.github.io/remiresume/services-assets/media/services/portfolio/mw5-mechbay.webp">
+  <meta name="description" content="Game developer and UX designer Rémi Couture presents Frontline Ascendant, Vanguard and hands-on Unreal Engine 5 work.">
+  <meta property="og:image" content="https://remiclassic.github.io/remiresume/portfolio-imgs/vanguard/assets/class-scene.png">
   <link rel="icon" href="favicon.svg">
   <link rel="preload" href="turtle-rock/anton.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="turtle-rock/style.css">
-  <script src="turtle-rock/portfolio.js" defer></script>
+  <link rel="stylesheet" href="turtle-rock/style.css?v=2">
+  <link rel="stylesheet" href="vanguard.css?v=react1">
+  <script src="vanguard.js?v=react1" defer></script>
+  <script src="turtle-rock/portfolio.js?v=2" defer></script>
   <script src="contact-reveal.js" defer></script>
 </head>
 <body id="top">
@@ -27,69 +29,86 @@
 <header>
   <div class="wrap bar">
     <a class="brand" href="#top"><svg class="mark" viewBox="0 0 52 34" aria-hidden="true"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M9 1h18l3 4-3 10-6 4 3 14h-9l-2-12h-1L9 33H0zm6 7-1.7 6h5.5l1.7-6zm19-7h18l-2 7H40l-5 18h10l-2 7H28l-2-6 6-22z"/></svg>Rémi Couture</a>
-    <nav aria-label="Portfolio"><a href="#work">Selected work</a><a href="#unreal">Unreal Engine</a><a href="#coop">Co-op UX</a><a href="#about">About</a></nav>
+    <nav aria-label="Portfolio"><a href="#frontline">Frontline</a><a href="#vanguard">Vanguard</a><a href="#unreal">Unreal Engine</a><a href="#work">Studio work</a><a href="#about">About</a></nav>
     <a class="resume" href="https://remiclassic.github.io/remiresume/turtle-rock-assets/remi-couture-lead-ux-designer-resume.pdf" target="_blank" rel="noopener">Résumé <svg><use href="#download"/></svg></a>
   </div>
 </header>
 <main>
   <section class="hero" aria-labelledby="title">
     <div class="scene">
-      <img src="portfolio-imgs/ux/squad-staging.png" alt="" fetchpriority="high" width="1672" height="941">
-      <div class="tags" aria-hidden="true"><span>Nova</span><span>You</span><span>Echo</span><span>Open</span></div>
+      <img src="portfolio-imgs/vanguard/assets/class-scene.png" alt="" fetchpriority="high" width="1672" height="941">
     </div>
     <div class="wrap intro">
       <div class="kicker">For Turtle Rock Studios <span> / Lead UX Designer</span></div>
       <h1 id="title">Game UX &amp; UI<br><em>built in Unreal.</em></h1>
-      <p>I’ve spent 20 years designing game interfaces, from Dauntless to Squad. I lead UX, draw the UI and build playable screens with UMG and Blueprints.</p>
+      <p>I’m a game developer and UX lead with 20 years of experience. I design the player flow, create the UI and implement it in Unreal with UMG, Blueprints and C++.</p>
       <div class="actions">
         <button class="btn primary" data-demo><svg><use href="#play"/></svg>Watch Unreal demo <small>0:45</small></button>
-        <button class="btn" data-proto><svg><use href="#pad"/></svg>Try co-op prototype</button>
+        <button class="btn" data-proto><svg><use href="#pad"/></svg>Try Vanguard</button>
       </div>
+      <div class="quick"><a href="#frontline">Explore Frontline Ascendant <svg><use href="#arrow"/></svg></a><a href="presentations/remi-couture-ux-work-short.pdf" target="_blank" rel="noopener">UX portfolio PDF <svg><use href="#go"/></svg></a></div>
     </div>
-    <a href="#coop" class="art-credit">Squad check <i>/</i> UX study · AI concept art <svg><use href="#go"/></svg></a>
+    <a href="#vanguard" class="art-credit">Vanguard <i>/</i> AI-assisted concept art <svg><use href="#go"/></svg></a>
   </section>
 
-  <section class="wrap block work" id="work">
+  <section class="wrap block feature" id="frontline">
+    <div class="kicker">My game · Single-player public alpha</div>
     <div class="heading">
-      <h2>Selected work</h2>
-      <a class="link" href="https://remiclassic.github.io/remiresume/turtle-rock-assets/remi-couture-ux-showcase.pdf" target="_blank" rel="noopener">UX process <span>· 22-page</span> PDF <svg><use href="#go"/></svg></a>
+      <h2>Frontline Ascendant</h2>
+      <a class="link" href="https://frontlineascendant.com/" target="_blank" rel="noopener">Game site <svg><use href="#go"/></svg></a>
     </div>
-    <div class="projects">
-      <button class="case" data-case="mech">
-        <span class="picture"><img src="services-assets/media/services/portfolio/mw5-mechbay.webp" alt="Mech bay with maintenance information attached to the chassis"><b><svg><use href="#go"/></svg></b></span>
-        <span class="meta">Piranha Games · 2016–18</span>
-        <strong>MechWarrior 5</strong><span>From star map to mission briefing · 5 screens</span>
+    <div class="split">
+      <button class="poster" data-demo="frontline" aria-label="Watch the Frontline Woodland Realms trailer">
+        <img src="turtle-rock/frontline-arrival.jpg" alt="The Warcamp in Woodland Realms with its in-game navigation and deployment controls" width="1600" height="900">
+        <span><svg><use href="#play"/></svg> Watch Woodland Realms</span>
       </button>
-      <button class="case" data-case="hunt">
-        <span class="picture"><img src="services-assets/media/services/portfolio/hunt-found-2.webp" alt="A timed hunt invitation with Ready and Decline controls"><b><svg><use href="#go"/></svg></b></span>
-        <span class="meta">Phoenix Labs · 2018</span>
-        <strong>Dauntless</strong><span>Matchmaking and controller UX · 4 screens</span>
-      </button>
-      <button class="case" data-case="squad">
-        <span class="picture"><img src="services-assets/media/services/portfolio/squad-weapon.webp" alt="Faction strip, skin choices and equipment preview"><b><svg><use href="#go"/></svg></b></span>
-        <span class="meta">Offworld · 2022–25</span>
-        <strong>Squad</strong><span>Faction identity and customization · 2 screens</span>
-      </button>
-    </div>
-    <div class="comparison">
-      <div class="meta">UX Magicians · Valorant front-end exploration</div>
-      <h3>What changes when the art goes in?</h3>
-      <p>My lobby wireframe puts the party in the middle and pushes the store to the edge. In the later color study, the Play button competes with Ready. Before building this in UMG, I’d give the party leader and each teammate one primary action for their role.</p>
-      <div class="pair">
-        <button data-case="lobby"><img src="services-assets/media/services/portfolio/tac-wire-lobby.webp" alt="Party lobby with the player and empty slots in the center" loading="lazy">Original wireframe · 2020–21 <svg><use href="#go"/></svg></button>
-        <button data-case="lobby" data-start="1"><img src="services-assets/media/services/portfolio/tac-lobby.webp" alt="Color study with two prominent red actions" loading="lazy">AI-assisted concept · 2026 <svg><use href="#go"/></svg></button>
+      <div>
+        <h3>From game rules to a working HUD</h3>
+        <p>I built Frontline in TypeScript and Three.js, with WebGPU rendering and a WebGL 2 fallback. I design the rules of a match, implement the game logic and build the HUD that helps players decide what to do next.</p>
+        <p>In my zombie survival mode, Hollow Night, you’re one of four survivors. When a teammate goes down, the rescue prompt takes priority over a distant threat. I wrote that rule into the HUD and added a test so it stays true as the game changes.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://frontlineascendant.com/play.html" target="_blank" rel="noopener">Play the alpha <svg><use href="#go"/></svg></a>
+          <a class="link" href="https://github.com/remiclassic/frontline/blob/main/src/ui/ZombieHUD.ts" target="_blank" rel="noopener">HUD code <svg><use href="#go"/></svg></a>
+          <a class="link" href="https://github.com/remiclassic/frontline/blob/main/tests/zombieHUD.test.ts" target="_blank" rel="noopener">Tests <svg><use href="#go"/></svg></a>
+        </div>
+        <small class="hint">Desktop · Keyboard and mouse · Three AI teammates in Hollow Night</small>
       </div>
     </div>
-    <div class="archive">
-      <p>My archive includes the <a href="https://docs.google.com/presentation/d/1_t3P15-rxT5p2SCMQ2P3wO-lsPRj_7tgpqBNAwkJDRE/edit#slide=id.g13b05762d02_0_66" target="_blank" rel="noopener">MechWarrior button states</a> and <a href="https://docs.google.com/presentation/d/1_t3P15-rxT5p2SCMQ2P3wO-lsPRj_7tgpqBNAwkJDRE/edit#slide=id.g13b05762d02_0_190" target="_blank" rel="noopener">multiplayer lobby wireframes</a> I made before generative AI.</p>
-      <a href="https://docs.google.com/presentation/d/1_t3P15-rxT5p2SCMQ2P3wO-lsPRj_7tgpqBNAwkJDRE/preview" target="_blank" rel="noopener" class="link">Open design archive <svg><use href="#go"/></svg></a>
+    <div class="captures">
+      <button data-case="frontline"><img src="turtle-rock/frontline-missions.jpg" loading="lazy" alt="Warcamp quest details and progress">Mission board <svg><use href="#go"/></svg></button>
+      <button data-case="frontline" data-start="1"><img src="turtle-rock/frontline-royal-dawn.jpg" loading="lazy" alt="Character preview and armour choices">Armour shop <svg><use href="#go"/></svg></button>
+      <button data-case="frontline" data-start="2"><img src="turtle-rock/frontline-dyes.jpg" loading="lazy" alt="Live outfit preview beside a palette of dye swatches">Dye studio <svg><use href="#go"/></svg></button>
+      <button data-case="frontline" data-start="3"><img src="turtle-rock/frontline-editor.jpg" loading="lazy" alt="A furnishing palette and a cutaway view of the room">Housing editor <svg><use href="#go"/></svg></button>
     </div>
   </section>
 
-  <section class="band" id="unreal">
-    <div class="wrap block">
+  <section class="band" id="coop">
+    <div class="wrap block" id="vanguard">
+      <div class="kicker">Interactive UX · React prototype</div>
+      <h2>Vanguard</h2>
+      <div class="split reverse">
+        <button class="poster" data-proto aria-label="Launch the Vanguard prototype">
+          <img src="portfolio-imgs/vanguard/class-selection.png" alt="Vanguard class selection with role, traits and current loadout" loading="lazy">
+          <span><svg><use href="#pad"/></svg> Try Vanguard</span>
+        </button>
+        <div>
+          <h3>What survives a failed join?</h3>
+          <p>In <i>Back 4 Blood</i>, your next decision often depends on the rest of the team. With custom Cleaners in <i>Back 4 Blood 2</i>, I’d want a player to be able to rethink their role without losing the choices they’ve already made.</p>
+          <p>Vanguard is my independent study of that problem. I built the interface in React, with separate states for previewing, confirming and joining. Try changing teams, then simulate a failed join. The retry keeps your selections.</p>
+          <div class="actions">
+            <button class="btn primary" data-proto="retry">Test a failed join <svg><use href="#arrow"/></svg></button>
+            <a class="link" href="vanguard.html" target="_blank" rel="noopener">Full screen <svg><use href="#go"/></svg></a>
+          </div>
+          <small class="hint">Browser prototype · Simulated matchmaking · AI-assisted artwork</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="unreal">
+    <div class="wrap block engine">
       <div class="kicker">Unreal Engine 5</div>
-      <h2>Inside the build</h2>
+      <h2>Inside the Unreal editor</h2>
       <div class="split">
         <button class="poster" data-demo aria-label="Play MarketForge Unreal Engine demo, 45 seconds">
           <img src="services-assets/media/services/marketforge/marketforge-starfall.webp" loading="lazy" alt="MarketForge shop and catalog editor in Unreal Engine">
@@ -121,25 +140,50 @@
     </div>
   </section>
 
-  <section class="wrap block" id="coop">
-    <div class="kicker">For the Back 4 Blood 2 team</div>
-    <h2>Who’s ready to go?</h2>
-    <div class="split">
-      <div class="study">
-        <p>In <i>Back 4 Blood</i>, the safe room gives four people a moment to plan. With custom Cleaners and personal loadouts in <i>Back 4 Blood 2</i>, I’m interested in what each player needs to know about the other three before they leave.</p>
-        <p>In this independent study, two players picked Scout. You can switch to Medic or keep the overlap. If a teammate drops, the group can see why the queue paused. Your choice survives the reconnect.</p>
-        <button class="btn primary" data-proto><svg><use href="#pad"/></svg>Try co-op prototype</button>
+  <section class="wrap block" id="work">
+    <div class="heading">
+      <h2>Studio work</h2>
+      <a class="link" href="presentations/remi-couture-ux-work-short.pdf" target="_blank" rel="noopener">UX portfolio PDF <span>· 13 MB</span> <svg><use href="#go"/></svg></a>
+    </div>
+    <div class="projects">
+      <button class="case" data-case="mech">
+        <span class="picture"><img src="services-assets/media/services/portfolio/mw5-mechbay.webp" alt="Mech bay with maintenance information attached to the chassis"><b><svg><use href="#go"/></svg></b></span>
+        <span class="meta">Piranha Games · 2016–18</span>
+        <strong>MechWarrior 5</strong><span>From star map to mission briefing · 5 screens</span>
+      </button>
+      <button class="case" data-case="hunt">
+        <span class="picture"><img src="services-assets/media/services/portfolio/hunt-found-2.webp" alt="A timed hunt invitation with Ready and Decline controls"><b><svg><use href="#go"/></svg></b></span>
+        <span class="meta">Phoenix Labs · 2018</span>
+        <strong>Dauntless</strong><span>Matchmaking and controller UX · 4 screens</span>
+      </button>
+      <button class="case" data-case="squad">
+        <span class="picture"><img src="services-assets/media/services/portfolio/squad-weapon.webp" alt="Faction strip, skin choices and equipment preview"><b><svg><use href="#go"/></svg></b></span>
+        <span class="meta">Offworld · 2022–25</span>
+        <strong>Squad</strong><span>Faction identity and customization · 2 screens</span>
+      </button>
+    </div>
+    <div class="comparison">
+      <div class="meta">UX Magicians · Valorant front-end exploration</div>
+      <h3>What changes when the art goes in?</h3>
+      <p>My lobby wireframe puts the party in the middle and pushes the store to the edge. In the later color study, the Play button competes with Ready. Before building this in UMG, I’d give the party leader and each teammate one primary action for their role.</p>
+      <div class="pair">
+        <button data-case="lobby"><img src="services-assets/media/services/portfolio/tac-wire-lobby.webp" alt="Party lobby with the player and empty slots in the center" loading="lazy">Original wireframe · 2020–21 <svg><use href="#go"/></svg></button>
+        <button data-case="lobby" data-start="1"><img src="services-assets/media/services/portfolio/tac-lobby.webp" alt="Color study with two prominent red actions" loading="lazy">AI-assisted concept · 2026 <svg><use href="#go"/></svg></button>
       </div>
-      <aside>
-        <div class="meta">Browser prototype · Unreal implementation plan</div>
-        <h3>Squad check</h3>
-        <dl>
-          <dt>Game rule</dt><dd>Warn when roles overlap. Pause the queue only when a teammate disconnects.</dd>
-          <dt>Blueprints</dt><dd>On a party update, refresh the affected UMG row and recalculate readiness. Keep the local selection separate from connection state.</dd>
-          <dt>CommonUI</dt><dd>Open role selection on its own layer. On Back, return focus to the button that opened it.</dd>
-          <dt>Playtest</dt><dd>Without voice chat, can four players explain the pause and resume without reselecting a role? I’d track time to resume and unnecessary menu visits.</dd>
-        </dl>
-      </aside>
+    </div>
+    <div class="films">
+      <div class="kicker">Process videos</div>
+      <h3>From flow to working UI</h3>
+      <p>These short recreations show how I map a flow, design its components and bring the controls to life. The MarketForge demo above shows the running Unreal editor.</p>
+      <div class="projects">
+        <button class="poster" data-demo="ux"><img src="portfolio-media/disciplines/ux-trailer-poster.jpg" alt="Mapping a lobby flow" loading="lazy"><span><svg><use href="#play"/></svg> UX flow · 0:38</span></button>
+        <button class="poster" data-demo="ui"><img src="portfolio-media/disciplines/ui-trailer-poster.jpg" alt="Drawing UI components" loading="lazy"><span><svg><use href="#play"/></svg> UI components · 0:38</span></button>
+        <button class="poster" data-demo="build"><img src="portfolio-media/disciplines/build-trailer-poster.jpg" alt="Animation, controller navigation and code" loading="lazy"><span><svg><use href="#play"/></svg> Implementation · 0:35</span></button>
+      </div>
+    </div>
+    <div class="archive">
+      <p>My archive includes the <a href="https://docs.google.com/presentation/d/1_t3P15-rxT5p2SCMQ2P3wO-lsPRj_7tgpqBNAwkJDRE/edit#slide=id.g13b05762d02_0_66" target="_blank" rel="noopener">MechWarrior button states</a> and <a href="https://docs.google.com/presentation/d/1_t3P15-rxT5p2SCMQ2P3wO-lsPRj_7tgpqBNAwkJDRE/edit#slide=id.g13b05762d02_0_190" target="_blank" rel="noopener">multiplayer lobby wireframes</a> I made before generative AI.</p>
+      <a href="https://docs.google.com/presentation/d/1_t3P15-rxT5p2SCMQ2P3wO-lsPRj_7tgpqBNAwkJDRE/preview" target="_blank" rel="noopener" class="link">Open design archive <svg><use href="#go"/></svg></a>
     </div>
   </section>
 
@@ -157,9 +201,9 @@
         <article>
           <img src="services-assets/media/services/editor/sf-edit-preview-export.jpg" alt="Editable shop interface with layers and a properties panel in SliceForge" loading="lazy">
           <h3>Where AI helps</h3>
-          <p>I can draw a UI from a blank canvas. When a studio allows AI, I use it to explore visual directions and prototype faster. In Squad Check, AI supplied the backdrop. The role rules, focus order and recovery flow are explicit in code.</p>
+          <p>I can draw a UI from a blank canvas. When a studio allows AI, I use it to explore visual directions and prototype faster. For Vanguard I used AI for character and scene variations. I built the controls, focus behavior and recovery flow in code.</p>
           <p>I also built SliceForge to turn visual references into editable components, states and exportable UI kits.</p>
-          <a class="link" href="https://strategicsloth.com/work/sliceforge/" target="_blank" rel="noopener">See SliceForge in action <svg><use href="#go"/></svg></a>
+          <button class="link" data-demo="sliceforge"><svg><use href="#play"/></svg> Watch SliceForge in action · 0:28</button>
         </article>
       </div>
     </div>
@@ -170,7 +214,7 @@
     <div>
       <div class="kicker">Montréal · Eastern time · Remote</div>
       <h2>Rémi Couture</h2>
-      <p>I led UX/UI at Frima, directed UX across nine studios at AppLovin and spent nearly three years on Squad with Offworld’s remote team. I like giving designers a playable starting point, reviewing it together with a controller and leaving the next decisions in writing.</p>
+      <p>I led UX/UI at Frima, directed UX across nine studios at AppLovin and spent nearly three years on Squad with Offworld’s remote team, taking screens from wireframe to Unreal. I like giving designers a playable starting point, reviewing it together with a controller and leaving the next decisions in writing.</p>
       <p>Thanks for the conversation, Turtle Rock. I’d love to walk you through a Widget Blueprint and play through the edge cases together.</p>
       <div class="actions">
         <button class="btn primary" data-reveal-email>Reveal email <svg><use href="#go"/></svg></button>
@@ -191,15 +235,17 @@
       <div class="controls"><button class="icon prev" aria-label="Previous screen"><svg><use href="#arrow"/></svg></button><span class="meta" id="position"></span><button class="icon next" aria-label="Next screen"><svg><use href="#arrow"/></svg></button></div>
     </div>
   </div>
-  <video hidden controls playsinline preload="none" poster="assets/media/storefront-builder-poster.jpg" src="assets/media/storefront-builder.mp4" aria-label="MarketForge storefront builder inside Unreal Engine"></video>
+  <video hidden controls playsinline preload="none" aria-labelledby="view-title"></video>
+  <a hidden id="video-link" class="link" href="#" target="_blank" rel="noopener">Open video separately <svg><use href="#go"/></svg></a>
   <div id="prototype" hidden>
-    <div class="roster" aria-label="Squad members"></div>
-    <div class="panel">
-      <div class="meta" id="count"></div>
-      <div aria-live="polite" aria-atomic="true"><h3 id="status"></h3><p id="reason"></p></div>
-      <div id="options" class="actions"></div>
+    <div id="vanguard-stage"></div>
+    <div class="tools">
+      <span>React prototype · Simulated match</span>
+      <button id="retry">Test failed join</button>
+      <button id="reset">Reset</button>
+      <a href="vanguard.html" target="_blank" rel="noopener">Full screen ↗</a>
     </div>
-    <div class="legend"><span>Browser study · AI backdrop</span><span>Arrows to move · Enter to select · Esc to go back</span></div>
+    <p class="rotate">Rotate your phone for a larger view.</p>
   </div>
 </dialog>
 </body>
