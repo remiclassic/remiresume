@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="theme-color" content="#0a0c0e">
+  <title>Rémi Couture · Multiplayer UX &amp; Technical UI for Sledgehammer Games</title>
+  <meta name="description" content="Rémi Couture’s portfolio for the Call of Duty Tech UI team. Studio work on Squad, Dauntless and MechWarrior 5, an interactive matchmaking study and Unreal Engine tools.">
+  <meta property="og:title" content="Rémi Couture · Multiplayer UX &amp; Technical UI">
+  <meta property="og:description" content="Selected work for Sledgehammer Games and CodeDev. Try the multiplayer lobby or watch a 45-second Unreal Engine demo.">
+  <meta property="og:image" content="https://remiclassic.github.io/remiresume/portfolio-imgs/ux/squad-staging.png">
+  <meta property="og:image:alt" content="Three operators in a hangar from an independent matchmaking study">
+  <link rel="icon" href="favicon.svg">
+  <link rel="preload" href="turtle-rock/anton.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="turtle-rock/style.css?v=2">
+  <link rel="stylesheet" href="vanguard.css?v=react1">
+  <link rel="stylesheet" href="sledgehammer/style.css">
+  <script src="portfolio-ux-data.js" defer></script>
+  <script src="sledgehammer/lobby.js" defer></script>
+  <script src="vanguard.js?v=react1" defer></script>
+  <script src="turtle-rock/portfolio.js?v=2" defer></script>
+  <script src="contact-reveal.js" defer></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="go" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 2.5 21 12 5 21.5Z"/></symbol>
+  <symbol id="pad" viewBox="0 0 24 24"><path d="M8 5h8c3.6 0 4.6 2.5 5.3 6.8l.9 5.1c.4 3-2.1 3.7-3.9 1.8L15.5 16h-7l-2.8 2.7c-1.8 1.9-4.3 1.2-3.9-1.8l.9-5.1C3.4 7.5 4.4 5 8 5Z"/><path d="M5.4 10.7h5M8 8.2v5m7-1.3h.3m2.4-2.6h.3"/></symbol>
+  <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+  <symbol id="reset-icon" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2.1 8M3 4v6h6"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11" stroke-width="3"/></symbol>
+  <symbol id="signal" viewBox="0 0 24 24"><path d="M4 20v-4m5 4v-8m5 8V8m5 12V4" stroke-width="3"/></symbol>
+</svg>
+<a class="skip" href="#work">Skip to studio work</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><svg class="mark" viewBox="0 0 52 34" aria-hidden="true"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M9 1h18l3 4-3 10-6 4 3 14h-9l-2-12h-1L9 33H0zm6 7-1.7 6h5.5l1.7-6zm19-7h18l-2 7H40l-5 18h10l-2 7H28l-2-6 6-22z"/></svg>Rémi Couture</a>
+    <nav aria-label="Portfolio">
+      <a href="#work">Studio work</a>
+      <a href="#lobby">Lobby UX</a>
+      <a href="#tech">Technical UI</a>
+      <a href="#about">Contact</a>
+    </nav>
+    <a class="resume" href="remi-couture-resume.pdf" target="_blank" rel="noopener">Résumé <svg><use href="#download"/></svg></a>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="title">
+    <div class="scene">
+      <img src="portfolio-imgs/ux/squad-staging.png" fetchpriority="high" width="1672" height="941" alt="">
+    </div>
+    <div class="wrap intro">
+      <div class="kicker">For Sledgehammer Games <span>/ Call of Duty</span></div>
+      <h1 id="title">Multiplayer UX<br><em>&amp; Technical UI</em></h1>
+      <p>I spent nearly three years on <i>Squad</i> at Offworld, taking menus from wireframes to Unreal. I design player flows in Figma and build UI with UMG, Blueprints and C++.</p>
+      <div class="actions">
+        <button class="btn primary" data-lobby="party" aria-haspopup="dialog"><svg><use href="#pad"/></svg>Try the lobby</button>
+        <button class="btn" data-demo aria-haspopup="dialog"><svg><use href="#play"/></svg>Watch Unreal demo <small>0:45</small></button>
+      </div>
+      <div class="quick">
+        <a href="#work">View studio work <svg><use href="#arrow"/></svg></a>
+        <a href="presentations/remi-couture-ux-work-short.pdf" target="_blank" rel="noopener">UX portfolio PDF <svg><use href="#go"/></svg></a>
+      </div>
+    </div>
+    <a href="#lobby" class="art-credit">Lobby study <i>/</i> AI-assisted artwork <svg><use href="#arrow"/></svg></a>
+  </section>
+
+  <section class="wrap block" id="work" aria-labelledby="work-title">
+    <div class="heading">
+      <h2 id="work-title">Studio work</h2>
+      <a class="link" href="portfolio.html">Full portfolio <svg><use href="#arrow"/></svg></a>
+    </div>
+    <div class="projects">
+      <button class="case" data-case="squad" aria-haspopup="dialog">
+        <span class="picture"><img src="services-assets/media/services/portfolio/squad-weapon.webp" alt="Skin grid and weapon preview for the Canadian Armed Forces faction"><b><svg><use href="#go"/></svg></b></span>
+        <span class="meta">Offworld · 2022–25</span>
+        <strong>Squad</strong>
+        <span>In my customization concept, the yellow outline follows the preview. A checkmark stays on the equipped skin.</span>
+      </button>
+      <button class="case" data-case="hunt" aria-haspopup="dialog">
+        <span class="picture"><img src="services-assets/media/services/portfolio/hunt-found-2.webp" alt="A timed hunt invitation with controller prompts to ready up or decline"><b><svg><use href="#go"/></svg></b></span>
+        <span class="meta">Phoenix Labs · 2018</span>
+        <strong>Dauntless</strong>
+        <span>I put the timer beside Ready and Decline so players can see how long they have to answer a match invite.</span>
+      </button>
+      <button class="case" data-case="mech" aria-haspopup="dialog">
+        <span class="picture"><img src="services-assets/media/services/portfolio/mw5-mechbay.webp" alt="Mech bay with maintenance labels attached to parts of the chassis"><b><svg><use href="#go"/></svg></b></span>
+        <span class="meta">Piranha Games · 2016–18</span>
+        <strong>MechWarrior 5</strong>
+        <span>I anchored repair labels to the mech so players can see which part needs work alongside the cost and repair time.</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="band" id="lobby" aria-labelledby="lobby-title">
+    <div class="wrap block">
+      <div class="kicker">Multiplayer UX · Independent prototype</div>
+      <h2 id="lobby-title">When a teammate drops</h2>
+      <div class="split">
+        <button class="poster" data-case="lobby" aria-haspopup="dialog">
+          <img src="services-assets/media/services/portfolio/tac-wire-lobby.webp" loading="lazy" alt="Original Valorant lobby wireframe with the party slots at the center">
+          <span>Wireframe to color study <svg><use href="#go"/></svg></span>
+        </button>
+        <div>
+          <h3>Who’s still in the party?</h3>
+          <p>In my <i>Valorant</i> lobby exploration at UX Magicians, I gave the party the center of the screen. Players could count open slots without opening a roster.</p>
+          <p>For <i>Call of Duty</i>, I’d test whether everyone can tell why matchmaking stopped and who needs to act. In my independent prototype, the lobby marks a teammate offline, holds their spot and asks the party to confirm once they’re back.</p>
+          <div class="actions">
+            <button class="btn primary" data-lobby="disconnect" aria-haspopup="dialog">Test a disconnect <svg><use href="#arrow"/></svg></button>
+            <a class="link" href="portfolio-showcase.html#multiplayer/flow">Explore the flow <svg><use href="#go"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap block" id="tech" aria-labelledby="tech-title">
+    <div class="kicker">Technical UI · Unreal Engine 5</div>
+    <h2 id="tech-title">From Figma to working widgets</h2>
+    <p class="lead">On <i>Squad</i>, I built our Figma library to mirror the UMG widgets. Designers and engineers could point to the same states for focus, selection, ownership and locked items. These are two tools I built for my own Unreal workflow.</p>
+    <div class="split">
+      <button class="poster" data-case="focus" aria-haspopup="dialog">
+        <img loading="lazy" src="services-assets/media/services/portfolio/ue-widget-editor.webp" alt="Numbered focus order drawn over a menu in the Widget Blueprint editor">
+        <span>Inspect editor &amp; runtime <svg><use href="#go"/></svg></span>
+      </button>
+      <div>
+        <h3>Focusrail</h3>
+        <div class="meta">Controller navigation · C++ &amp; UMG</div>
+        <p>Close a dialog with a controller. Which button has focus now? I built Focusrail to trace that path in the widget editor, flag duplicate navigation entries and show the active control during play.</p>
+        <a class="link" href="https://www.fab.com/listings/47a56c00-ab32-4c20-8aba-04935b4a2578" target="_blank" rel="noopener">View plugin on Fab <svg><use href="#go"/></svg></a>
+      </div>
+    </div>
+    <div class="split reverse">
+      <button class="poster" data-demo aria-haspopup="dialog">
+        <img loading="lazy" src="services-assets/media/services/marketforge/marketforge-starfall.webp" alt="An in-engine storefront between a catalog and an offer editor">
+        <span><svg><use href="#play"/></svg> Watch Unreal demo · 0:45</span>
+      </button>
+      <div>
+        <h3>MarketForge</h3>
+        <div class="meta">CommonUI storefront · In development</div>
+        <p>I’m building a shop where a designer can edit an offer and see it change immediately. I keep layout and animation in Widget Blueprints and share the behavior in C++. The demo uses simulated purchases.</p>
+        <button class="link" data-case="store" aria-haspopup="dialog">Compare both themes <svg><use href="#arrow"/></svg></button>
+      </div>
+    </div>
+    <div class="samples">
+      <article>
+        <div class="meta">Frontline Ascendant · TypeScript</div>
+        <h3>HUD priorities</h3>
+        <p>In my survival mode, a rescue prompt takes priority over a distant threat. I wrote a test to keep that rule intact as the game changes.</p>
+        <div class="actions">
+          <a class="link" href="https://github.com/remiclassic/frontline/blob/main/src/ui/ZombieHUD.ts" target="_blank" rel="noopener">Read the HUD code <svg><use href="#go"/></svg></a>
+          <a class="link" href="https://github.com/remiclassic/frontline/blob/main/tests/zombieHUD.test.ts" target="_blank" rel="noopener">Tests <svg><use href="#go"/></svg></a>
+        </div>
+      </article>
+      <article>
+        <div class="meta">Independent fantasy prototype · React</div>
+        <h3>Loadout recovery</h3>
+        <p>My medieval loadout study opens with a simulated connection failure. Check your class and weapon, then retry. Both choices carry over.</p>
+        <button class="link" data-proto="retry" aria-haspopup="dialog">Try a failed join <svg><use href="#arrow"/></svg></button>
+      </article>
+    </div>
+  </section>
+
+  <section class="band" id="about" aria-labelledby="about-title">
+    <div class="wrap block about">
+      <img src="remi-photo.jpg" alt="Rémi Couture" loading="lazy">
+      <div>
+        <div class="kicker">Montréal · Eastern Time · Remote</div>
+        <h2 id="about-title">Rémi Couture</h2>
+        <p>I’ve spent 20 years in game and product design. I led UX/UI at Frima and directed UX across nine studios at AppLovin. I still like to review a build with the team, controller in hand.</p>
+        <p>I’m interested in both the UX Designer and Technical Designer roles on Sledgehammer’s <i>Call of Duty</i> team. I’d be happy to discuss a January start and US working hours with CodeDev.</p>
+        <div class="actions">
+          <button class="btn primary" data-reveal-email>Reveal email <svg><use href="#go"/></svg></button>
+          <a class="link" href="https://www.linkedin.com/in/remicouture/" target="_blank" rel="noopener">LinkedIn <svg><use href="#go"/></svg></a>
+          <a class="link" href="remi-couture-resume.pdf" target="_blank" rel="noopener">Résumé PDF <svg><use href="#download"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>© Rémi Couture · Studio artwork belongs to its respective owners.</span><a href="#top">Back to top ↑</a></footer>
+
+<dialog id="match" aria-labelledby="match-title">
+  <div class="topline">
+    <h2 id="match-title">Multiplayer lobby</h2>
+    <button class="link" id="restart"><svg><use href="#reset-icon"/></svg>Reset</button>
+    <form method="dialog"><button class="icon" aria-label="Close lobby"><svg><use href="#cross"/></svg></button></form>
+  </div>
+  <div class="match-body">
+    <div class="roster">
+      <img alt="" width="1672" height="941" src="portfolio-imgs/ux/squad-staging.png">
+      <ul aria-label="Party members">
+        <li>Nova<span></span></li>
+        <li>Echo<span></span></li>
+        <li>Scout<span></span></li>
+      </ul>
+    </div>
+    <div class="match-controls">
+      <div class="meta"><svg><use href="#signal"/></svg> Tactical squad · <span id="count"></span></div>
+      <h3 id="phase" tabindex="-1" aria-describedby="reason"></h3>
+      <p id="reason"></p>
+      <div class="actions" id="choices"></div>
+    </div>
+  </div>
+  <div class="match-note">Independent prototype · Simulated matchmaking · AI-assisted artwork</div>
+</dialog>
+
+<dialog id="viewer" aria-labelledby="view-title">
+  <div class="topline"><h2 id="view-title"></h2><button class="icon close" aria-label="Close"><svg><use href="#cross"/></svg></button></div>
+  <div id="gallery" hidden>
+    <img id="frame" alt="">
+    <div class="caption">
+      <div aria-live="polite"><h3 id="frame-title"></h3><p id="frame-copy"></p></div>
+      <div class="controls"><button class="icon prev" aria-label="Previous screen"><svg><use href="#arrow"/></svg></button><span class="meta" id="position"></span><button class="icon next" aria-label="Next screen"><svg><use href="#arrow"/></svg></button></div>
+    </div>
+  </div>
+  <video hidden controls playsinline preload="none" aria-labelledby="view-title"></video>
+  <a hidden id="video-link" class="link" href="#" target="_blank" rel="noopener">Open video separately <svg><use href="#go"/></svg></a>
+  <div id="prototype" hidden>
+    <div id="vanguard-stage"></div>
+    <div class="tools">
+      <span>Independent fantasy prototype · Simulated match</span>
+      <button id="retry">Test failed join</button>
+      <button id="reset">Reset</button>
+      <a href="vanguard.html" target="_blank" rel="noopener">Full screen ↗</a>
+    </div>
+    <p class="rotate">Rotate your phone for a larger view.</p>
+  </div>
+</dialog>
+</body>
+</html>

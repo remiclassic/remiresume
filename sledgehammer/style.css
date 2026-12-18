@@ -1,0 +1,198 @@
+/* Application-specific styling on top of the shared interview portfolio. */
+:root {
+  --ink: #0c0f12;
+  --paper: #f8f7f2;
+  --accent: #ffca37;
+}
+.bar {height: 74px}
+.hero {background: #070a0d}
+.scene {
+  width: min(106%, 1760px);
+  right: max(-15%, calc(50% - 1080px));
+}
+.scene::after {
+  background:
+    linear-gradient(90deg, #070a0d 1%, #070a0df2 17%, #070a0dbd 32%, transparent 44%),
+    linear-gradient(0deg, #070a0d 5%, #070a0d5c 23%, transparent 44%, transparent 80%, #070a0da8);
+}
+h1 {font-size: clamp(58px, 6.58vw, 109px); letter-spacing: -.009em; line-height: 1.08}
+.intro {min-height: min(43.2vw, 720px)}
+.intro .kicker {gap: 12px; letter-spacing: .115em}
+.intro p {width: min(40vw, 550px); margin-block: 23px 29px}
+.intro .btn {min-height: 52px; padding-inline: 23px}
+main h2 {text-wrap: balance}
+.quick svg, .art-credit svg {transform: rotate(90deg)}
+.quick a:last-child svg {transform: none}
+.art-credit {bottom: 20px; right: max(6%, calc((100% - 1440px) / 2)); color: #d1d6dd}
+.art-credit i {font-style: normal}
+.btn.primary:hover {background: #ffe08b}
+#work {padding-top: clamp(36px, 3.6vw, 64px)}
+.case {gap: 7px}
+.case span:last-child {max-width: 47ch; font-size: clamp(15px, 1.1vw, 17px); color: #c5c9cd}
+.picture img {transition: transform .35s}
+.picture b {border-radius: 0}
+.poster, .picture, .resume, .btn {border-radius: 2px}
+#lobby .poster img {padding-bottom: 54px}
+#lobby .poster span {border: none; bottom: 0; background: none; left: 0; padding: 16px}
+#lobby .actions {gap: 10px 22px}
+.lead {margin-top: 22px; max-width: 86ch; text-wrap: pretty}
+.samples {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6%;
+  margin-top: clamp(36px, 5vw, 78px);
+  border-top: 1px solid var(--line);
+  padding-top: clamp(36px, 4vw, 64px);
+}
+.samples h3 {margin: 12px 0}
+.samples p {margin-bottom: 14px}
+.samples .actions {gap: 24px}
+.about .actions {margin-top: 28px}
+@media (hover:hover) {
+  .case:hover img {transform: scale(1.03)}
+  #lobby .poster:hover span {color: var(--accent)}
+}
+@media (max-width: 1150px) {
+  .intro .btn {min-height: 48px; padding-inline: 15px}
+  .intro p {width: 42vw; margin-block: 18px 24px}
+  .scene {width: 114%; right: -19%}
+}
+@media (min-width: 761px) and (max-width: 960px) {
+  nav a:last-child {display: block}
+  .intro .btn {font-size: 13px; padding-inline: 11px}
+  .intro .kicker {font-size: 10px; gap: 7px}
+  .intro {padding-block: 42px}
+  .scene {width: 121%; right: -22%}
+  .case span:last-child {font-size: 14px}
+}
+@media (max-width: 760px) {
+  .bar {height: 62px}
+  .scene {width: 100%; height: min(65vw, 370px); right: auto}
+  .scene img {width: 170%; top: 50%; transform: translateY(-48%); right: -27%}
+  .scene::after {background: linear-gradient(0deg, #070a0d 0%, transparent 33%)}
+  .intro {min-height: 0; margin-top: -3vw}
+  h1 {font-size: min(12.85vw, 84px)}
+  .intro .kicker {font-size: clamp(10px, 2.65vw, 12px); gap: 7px; letter-spacing: .08em}
+  .intro .kicker::before {width: 20px}
+  .intro .kicker span {display: block; letter-spacing: .06em}
+  .intro p {width: auto; margin-block: 14px 21px}
+  .intro .actions {flex-wrap: nowrap}
+  .intro .btn {width: auto; font-size: clamp(12px, 3.35vw, 15px); padding-inline: 6px}
+  .intro .btn:last-child {flex-grow: 1.3}
+  .quick {justify-content: flex-start; gap: 24px}
+  .quick a {font-size: 13px}
+  .art-credit {position: absolute; inset: 12px 14px auto auto; padding: 5px 7px; background: #070a0dd9; font-size: 8px; gap: 5px}
+  .art-credit svg {display: none}
+  .samples {grid-template-columns: 1fr; gap: 32px}
+  .about .actions {gap: 10px 20px}
+  .lead {margin-top: 16px}
+  .heading .link {font-size: 13px}
+}
+@media (max-width: 380px) {
+  .intro .kicker {letter-spacing: .04em}
+  .intro .kicker::before {width: 12px}
+  .intro .btn {font-size: 12px; gap: 4px}
+  .quick {justify-content: space-between; gap: 6px}
+  .quick a {font-size: 12px}
+  .bar {gap: 10px}
+  .resume {padding-inline: 9px}
+}
+
+/* The player is the party leader. Each of the three teammates has a live status. */
+#match {background: #090c10; width: min(95vw, 1170px)}
+#match .topline {gap: 18px}
+#restart {margin-left: auto}
+.match-body {position: relative; isolation: isolate; overflow: hidden}
+.roster {position: absolute; width: 121%; top: 50%; right: -22%; transform: translateY(-50%); z-index: -1}
+.roster img {height: auto}
+.roster::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  background:
+    linear-gradient(90deg, #090c10 3%, #090c10ec 19%, #090c10bf 34%, transparent 45%),
+    linear-gradient(0deg, #090c10 3%, transparent 38%, transparent 80%, #090c10);
+}
+.roster ul {
+  list-style: none;
+  position: absolute;
+  z-index: 1;
+  width: 44%;
+  left: 37.5%;
+  top: 70%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 0;
+  margin: 0;
+}
+.roster li {
+  justify-self: center;
+  min-width: min(12vw, 124px);
+  background: #080b0ff0;
+  padding: 9px;
+  font: bold 16px/1.2 Arial, sans-serif;
+  text-align: center;
+  border-top: 2px solid currentColor;
+  color: #a1ecc1;
+}
+.roster li[data-status="Offline"] {color: #ff9177}
+.roster li[data-status="Waiting"] {color: var(--accent)}
+.roster span {display: block; text-transform: uppercase; font: bold 11px/1.5 var(--mono); letter-spacing: .08em; margin-top: 3px}
+.roster span svg {vertical-align: middle; margin-right: 4px}
+.match-controls {
+  padding: clamp(30px, 4vw, 64px);
+  padding-right: 0;
+  width: 45%;
+  min-height: min(48vw, 585px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+.match-controls .meta {display: flex; align-items: center; gap: 8px}
+#phase {margin: 18px 0 12px; font-size: clamp(34px, 4.4vw, 64px); outline: none; text-wrap: balance}
+#reason {color: #e5e9ef; margin-bottom: 26px; font-size: clamp(16px, 1.4vw, 18px)}
+#choices {gap: 10px}
+#choices .btn {font-size: 14px; min-height: 46px; padding-inline: 14px}
+.match-note {color: var(--muted); padding: 12px 22px; font-size: 13px; border-top: 1px solid var(--line); text-wrap: balance}
+@media (max-width: 900px) {
+  .match-controls {min-height: 425px; padding: 26px 0 26px 24px; width: 49%}
+  .match-controls .meta {font-size: 11px}
+  .roster li {font-size: 14px; padding: 6px}
+  .roster span {font-size: 10px}
+  .roster ul {top: 67%}
+}
+@media (max-width: 720px) {
+  #match .topline {padding: 8px 14px; gap: 14px}
+  #match-title {font-size: 18px}
+  #restart {font-size: 12px}
+  .roster {position: relative; width: 202%; margin-left: -70%; right: auto; transform: none; margin-top: -20%; margin-bottom: -24%}
+  .roster::after {background: linear-gradient(0deg, #090c10 21%, transparent 47%)}
+  .roster ul {top: 63%}
+  .roster li {min-width: 25vw}
+  .match-controls {padding: 12px 20px 20px; min-height: 0; width: 100%; background: #090c10}
+  #phase {font-size: 32px; margin-block: 10px}
+  #reason {font-size: 15px; line-height: 1.45; margin-bottom: 18px}
+  #choices {width: 100%; gap: 8px}
+  #choices .btn {padding-inline: 9px; min-height: 44px; font-size: 13px; flex: auto}
+  .match-note {padding: 10px 16px; font-size: 11px}
+}
+@media (max-width: 380px) {
+  #match .topline {gap: 8px; padding-inline: 10px}
+  #match-title {font-size: 16px}
+  .roster li {min-width: 27vw}
+  .match-controls {padding-inline: 14px}
+}
+@media (max-height: 540px) and (orientation: landscape) {
+  #match .topline {padding-block: 4px}
+  .match-controls {min-height: clamp(214px, 94dvh - 86px, 345px); padding: 16px; width: 54%}
+  #phase {font-size: 28px; margin: 9px 0}
+  #reason {font-size: 14px; margin-bottom: 12px; line-height: 1.4}
+  .roster {position: absolute; width: 110%; right: -20%; top: 0; bottom: 0; margin: 0; transform: none}
+  .roster img {position: absolute; top: 0; transform: translateY(-21%)}
+  .roster ul {top: auto; bottom: 12px}
+  .roster li {min-width: 13vw; padding: 5px}
+  .roster::after {background: linear-gradient(90deg, #090c10 30%, transparent 46%)}
+  #choices .btn {font-size: 12px; padding: 8px; min-height: 36px}
+  .match-note {padding-block: 6px}
+}
