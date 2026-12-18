@@ -26,7 +26,25 @@ main h2 {text-wrap: balance}
 .art-credit {bottom: 20px; right: max(6%, calc((100% - 1440px) / 2)); color: #d1d6dd}
 .art-credit i {font-style: normal}
 .btn.primary:hover {background: #ffe08b}
-#work {padding-top: clamp(36px, 3.6vw, 64px)}
+#screens, #work {padding-top: clamp(36px, 3.6vw, 64px)}
+#screens {border-bottom: 1px solid var(--line); padding-bottom: 44px}
+#screen-picker {display:flex; gap:6px; flex-wrap:wrap}
+#screen-picker button {flex:auto; text-align:center; padding:12px 9px; font-size:14px; font-weight:bold; background:#1a2026; border-bottom:2px solid transparent}
+#screen-picker button:hover {border-color:var(--accent)}
+#screen-picker [aria-pressed=true] {background:var(--accent); color:var(--ink)}
+#screens .pair a {font-size:14px; font-weight:bold}
+#screens .pair img {background:#06080a}
+#screens .pair a:hover img {border-color:var(--accent)}
+#decisions {display:grid; grid-template-columns:1fr 1fr; gap:2%; margin-top:20px}
+#decisions b {color:var(--accent); margin-right:6px}
+.quick button svg {transform:none}
+@media(max-width:760px){
+  #screens .heading {display:block}
+  #screens .heading h2 {font-size:clamp(26px,7.6vw,38px)}
+  #screen-picker button {font-size:12px}
+  #decisions {grid-template-columns:1fr; gap:12px}
+  .intro .actions .btn:first-child {flex-grow:1.5}
+}
 .case {gap: 7px}
 .case span:last-child {max-width: 47ch; font-size: clamp(15px, 1.1vw, 17px); color: #c5c9cd}
 .picture img {transition: transform .35s}
